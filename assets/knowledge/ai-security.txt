@@ -15,40 +15,28 @@ The current page, original recording transcript, historical synthesis, working n
     "color": "green",
     "symbol": "✳",
     "tagline": "Finding a bug ≠ completing an audit",
-    "status": "A proposed study",
-    "intro": "A competition on a new private codebase, followed by a human audit that can use every AI finding. Measure discovery honestly.",
+    "status": "An opportunity to evaluate autonomous audits",
+    "intro": "The group proposed a study on fresh, private code to understand what autonomous auditors find and what they miss.",
     "problem": "A plausible vulnerability report can be checked. What an autonomous audit missed is harder to establish. Prior exposure, different projects, and changing systems make comparisons difficult.",
     "proposals": [
       [
-        "Use fresh, private code",
-        "A willing project hosts a bounded competition. Multiple participants use autonomous AI agents to submit time-bounded reports. Proprietary pipelines may participate without mandatory agent releases."
+        "Fresh code and autonomous submissions",
+        "The proposed competition would invite agent builders to audit an unseen private codebase within a bounded submission window. Participants could keep their agent implementations proprietary."
       ],
       [
-        "AI first, then humans",
-        "All AI reports are submitted before the human audit starts. The host audit team sees every AI finding. Its final validated audit becomes the reference for measuring AI discovery."
-      ],
-      [
-        "Validate before scoring",
-        "The host validates reports and deduplicates root causes. Report coverage by severity, precision, run cost, and reviewer effort for triage."
-      ],
-      [
-        "Publish a study",
-        "Ask how well autonomous agents audit unseen code, which validated issues they miss, and whether their reports alone could have replaced the human audit on this engagement."
+        "A human audit informed by the AI findings",
+        "After submissions close, human auditors would review the project with access to every AI report. Validated findings in the final audit would provide the reference for comparing the agents’ results."
       ]
     ],
     "nextSteps": [
-      "Secure one fresh-code partner, a neutral organizer, and funded independent adjudication.",
-      "Agree on the environment, compute and time budgets, permitted human involvement, disclosure, autonomy checks, and submission rules.",
-      "Require reports to explain affected code, impact, preconditions, attacker capabilities, trust assumptions, and evidence.",
-      "Run one evaluation and release adjudicated results when disclosure permits. Continue only with consistent adjudication and a pipeline of suitable projects."
+      "The proposed format could become an evaluation with a willing project, agent builders, and funded review of the submitted findings.",
+      "Publishing the validated findings and omissions could give teams a clearer picture of where autonomous auditing helps and where human review still adds value."
     ],
     "caveats": [
-      "The final audit is a reference, not exhaustive ground truth. Humans and AI can both miss vulnerabilities.",
-      "The human audit is informed by the AI reports. It is not a blind competitor.",
-      "Host incentives, reputation risk, triage funding, prizes, and autonomy enforcement remain unresolved.",
-      "Changing codebases and participants prevent strict comparisons between rounds. This is a proposed study, not completed results."
+      "How would the study secure fresh code, fund triage, and establish clear rules for autonomous participation?",
+      "The final audit can still miss vulnerabilities. Results would describe that engagement, and different projects or systems would limit comparisons between rounds."
     ],
-    "sourceNote": "Presentation C7654 · 00:55–01:35 and 02:13–04:29. Supplemented by the supplied eight-slide AI × Security deck and its sequential study format. The table organizers said a proposal for concrete follow-up would be shared; that proposal is not included here.",
+    "sourceNote": "Based on presentation C7654 and the supplied eight-slide AI × Security deck. The deck develops the sequential AI-submission and human-audit format. Organizers mentioned a follow-up proposal; it is not included in the available material.",
     "sources": [
       {
         "label": "AI × Security presentation",
@@ -84,57 +72,33 @@ The current page, original recording transcript, historical synthesis, working n
         }
       ],
       "outcomes": [
-        "The presentation proposes a study format. It reports no completed competition, winning agent, discovery rate, or evidence that AI can replace a human audit.",
-        "The intended result is an adjudicated comparison of autonomous findings against the final human audit, including what was missed.",
-        "The detailed continuation plan includes rules, budgets, disclosure, report validation, and independent adjudication. Those are prerequisites and recommendations, not completed arrangements."
+        "The group proposed a study comparing autonomous findings with a subsequent AI-informed human audit on fresh code."
       ]
     },
     "context": {
-      "intro": "The eight-slide deck develops the roundtable idea into a proposed competition-based study of autonomous vulnerability discovery. The organizers also told Rick that a proposal for concrete follow-up work would be shared. That message records an intention; a finalized proposal or completed study is not supplied here.",
+      "intro": "The accompanying deck develops the roundtable idea into a competition-based study. Organizers also mentioned a proposal for follow-up work.",
       "sections": [
         {
-          "label": "PEOPLE LISTED IN THE SLIDES",
-          "title": "A discussion across audit teams and protocol builders",
+          "label": "THE PEOPLE",
+          "title": "Audit teams and protocol builders",
           "paragraphs": [
-            "The deck lists Mohamad Mansouri, Harsh Methwani, Irene, Federico, Dominic, Rishad Yamnoor, Bhargava, Clement, and Josh K. The organizations listed alongside them include DeDaub, QuillAudits, Diligence, Safe, ChainSecurity, Octane Security, the Ethereum Foundation, Doppler, and Sigma Prime. The deck does not assign individual ownership of the proposed study."
+            "The deck lists Mohamad Mansouri, Harsh Methwani, Irene, Federico, Dominic, Rishad Yamnoor, Bhargava, Clement, and Josh K. The organizations listed alongside them include DeDaub, QuillAudits, Diligence, Safe, ChainSecurity, Octane Security, the Ethereum Foundation, Doppler, and Sigma Prime."
           ]
         },
         {
-          "label": "THE RESEARCH QUESTION",
-          "title": "Measure omissions, not report volume",
+          "label": "THE COMPARISON",
+          "title": "What would the results tell us?",
           "paragraphs": [
-            "The group separates three problems: unknown vulnerabilities an agent missed, convincing reports that are incorrect, and comparisons distorted by prior exposure or different codebases. A large number of reports does not establish a good audit.",
-            "The slides use chess and an Elo-style comparison as motivation for measurement. The actual proposal is a bounded study on an unseen project, rather than a permanent leaderboard or a guarantee that every vulnerability was found."
+            "The proposed measure is validated AI findings divided by all validated findings in the final audit, with results broken down by severity. It would help describe which issues the autonomous submissions contained and what additional issues human review found.",
+            "The human audit would have access to every AI report. Its findings provide a practical reference, while leaving open the possibility that both humans and agents miss vulnerabilities."
           ]
         },
         {
-          "label": "THE PROPOSED FORMAT",
-          "title": "AI reports first, an informed human audit second",
-          "items": [
-            "Choose a new private codebase and invite multiple autonomous-agent participants.",
-            "Set a bounded AI submission window. Participants submit reports; publishing their proprietary agent implementation is optional.",
-            "Start the host's human audit after all AI reports have been submitted. Give the human team full access to the AI findings.",
-            "Have the host validate the reports, resolve duplicate root causes, and produce the final validated audit.",
-            "Compare each agent's validated findings with that final reference and publish the study when disclosure permits."
-          ],
+          "label": "MAKING THE STUDY POSSIBLE",
+          "title": "Hosts, rules, and review capacity",
           "paragraphs": [
-            "The order matters. The human audit is informed by the AI output, so the two are not blind competitors. The comparison asks which final findings the autonomous submissions already contained and what additional issues the human audit found."
-          ]
-        },
-        {
-          "label": "WHAT WOULD BE MEASURED",
-          "title": "Coverage has a defined denominator",
-          "paragraphs": [
-            "The deck defines AI coverage as validated AI findings divided by all validated findings in the final audit. It asks for coverage by severity, the capability of the best autonomous systems on unseen code, and whether the submitted reports alone could have replaced the human audit for that engagement.",
-            "The final audit is an empirical reference. Both humans and agents can miss vulnerabilities, so the ratio does not measure coverage of every vulnerability that exists. Precision, run cost, reviewer effort, and adjudication consistency are useful additional measures in the continuation plan."
-          ]
-        },
-        {
-          "label": "OPEN CONDITIONS AND FOLLOW-UP",
-          "title": "The study still needs hosts, rules, and funded review",
-          "paragraphs": [
-            "Autonomy checks, submission rules, prizes, and funded adjudication remain to be finalized. Hosts face extra triage work and reputation risk. Suitable fresh private projects and willing hosts may be scarce.",
-            "Once a codebase has been exposed, it cannot be assumed fresh for another round. Different projects, participants, and changing AI systems also prevent strict comparisons between rounds. The next concrete step is to turn the promised proposal into one agreed evaluation with a willing host. No study result or replacement claim is established yet."
+            "A willing host would need fresh, private code and capacity to validate the submissions. The discussion left autonomy checks, prizes, triage funding, and host incentives open.",
+            "A codebase loses its freshness after use. Different projects, participants, and changing AI systems would also make comparisons between rounds difficult."
           ]
         }
       ]
@@ -145,12 +109,10 @@ The current page, original recording transcript, historical synthesis, working n
     "lead": "",
     "summary": "Finding a bug is one thing. Knowing what was missed is another.",
     "points": [
-      "Run a bounded competition on fresh, private code.",
-      "Submit AI reports before the human audit starts.",
-      "Let human auditors use every AI finding.",
-      "Validate and deduplicate reports before scoring."
+      "Autonomous agents would submit findings on fresh, private code.",
+      "Human auditors would then use every AI report to help reveal omissions."
     ],
-    "next": "Coordinate one fresh-code evaluation with a willing project and independent judges."
+    "next": "Develop the study format with a willing project, agent builders, and funded review."
   },
   "presentation": {
     "media": {
@@ -161,13 +123,13 @@ The current page, original recording transcript, historical synthesis, working n
       "preview": "assets/media/full/presentations/C7654-preview.mp4",
       "captions": "assets/media/full/presentations/C7654.vtt",
       "sourceUrl": "https://drive.google.com/file/d/1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj/view",
-      "description": "Evaluate autonomous AI auditors on fresh code, then use a human audit informed by their findings as the reference.",
+      "description": "The group proposed testing autonomous auditors on fresh code, followed by a human audit informed by every AI finding to reveal what the agents missed.",
       "kind": "clip",
       "fullRecording": true,
       "transcript": "assets/media/full/presentations/C7654.txt"
     },
     "takeaway": "Show us what AI missed.",
-    "summary": "Evaluate autonomous AI auditors on fresh code, then use a human audit informed by their findings as the reference.",
+    "summary": "The group proposed testing autonomous auditors on fresh code, followed by a human audit informed by every AI finding to reveal what the agents missed.",
     "archivedHighlight": {
       "title": "AI × Security",
       "filename": "presentation-ai-security.mp4",

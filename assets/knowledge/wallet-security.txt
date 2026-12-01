@@ -15,39 +15,33 @@ The current page, original recording transcript, historical synthesis, working n
     "color": "pink",
     "symbol": "⌑",
     "tagline": "Time to intervene. A way to exit.",
-    "status": "Account policies to explore",
-    "intro": "Account policies that give users time to stop a transaction, preserve a recovery route, and explore private proof of compliance.",
+    "status": "Account policies and private authorization",
+    "intro": "The discussion explored time to intervene, a reliable way to recover funds, and a separate demonstration of private policy authorization.",
     "problem": "Protective rules can also freeze funds. The table explored who can cancel, who executes delayed transactions, and how users can leave.",
     "proposals": [
       [
-        "Give users time to respond",
-        "Explore account-level timelocks and notifications for pending transactions. The notes suggest a 24-hour delay for policy changes."
+        "Time to respond and a way to leave",
+        "The working notes explore transaction delays, notifications, and guardian cancellation. An exit kit could let users move funds to allowlisted addresses when protective rules create a deadlock."
       ],
       [
-        "Keep an exit route",
-        "Define guardian cancellation rights without creating deadlocks. An exit kit could send funds to allowlisted addresses."
+        "Who enforces and executes the policy?",
+        "Participants asked which protections belong on-chain and who submits a delayed transaction once it can execute. A notification service or executor would add its own availability requirements."
       ],
       [
-        "Make enforcement explicit",
-        "Identify on-chain guarantees, off-chain dependencies, and who submits transactions after a delay."
-      ],
-      [
-        "Prove a private policy",
-        "The existing presentation transcript describes rules, roles, and signatures as inputs to a proof that a transfer follows a policy. OCR and visual inspection identify SP1 in the projected guest program. Its implementation and security guarantees have not been independently verified."
+        "A private-policy demonstration",
+        "The recording also shows an SP1 demo involving policy rules, role membership, and signatures. It explores proving that a transfer follows a policy without exposing every policy detail."
       ]
     ],
     "nextSteps": [
-      "Specify a policy with delay, notification, cancellation, execution, and exit behavior.",
-      "Exercise guardian deadlocks, unavailable executors, and recovery without trapping funds.",
-      "Obtain and reproduce the SP1 demo repository, using the code readback to check the private and public inputs.",
-      "Reproduce one treasury policy and evaluate privacy, proving cost, and integration overhead."
+      "An account-policy prototype could explore delay, notification, cancellation, execution, and recovery together, including what happens when a guardian or service is unavailable.",
+      "The private-policy demo offers a separate opportunity to explore authorization privacy and integration costs. Access to the implementation would help establish what it proves and how it relates to the recovery ideas."
     ],
     "caveats": [
-      "The notes are brainstorming, not a validated design. Delays expose pending activity and conflict with fast execution.",
-      "Off-chain services can introduce trust and availability dependencies. Permissionless execution remains an open question.",
-      "The projected code identifies SP1, but the complete implementation has not been recovered or rerun. Speaker attribution and the relationship between the recovery discussion and proof demo remain provisional."
+      "How can a policy protect users without trapping funds or making time-sensitive activity impractical?",
+      "Which services and actors must remain available, and can users still recover when they disappear?",
+      "The recording begins mid-discussion. Speaker attribution and its relationship to the wallet notes remain provisional; the demo’s complete implementation has not been recovered or rerun."
     ],
-    "sourceNote": "Wallet table notes supplied by Rick, read in Fileverse, plus full presentation C7649 and OCR with visual inspection of its projected code. The demo readback is linked below. Next steps are proposed continuation work.",
+    "sourceNote": "Based on the supplied wallet working notes and presentation C7649. A visual readback of the projected SP1 code is linked below. The proof demo is distinct from the broader recovery discussion.",
     "sources": [
       {
         "label": "Wallet table notes",
@@ -82,52 +76,34 @@ The current page, original recording transcript, historical synthesis, working n
         }
       ],
       "outcomes": [
-        "The available clip supports two concrete topics: avoiding policy deadlocks through an exit route and demonstrating private policy compliance.",
-        "The fuller discussion of delays, notifications, and guardian recovery comes from the separately supplied wallet notes. It should not be attributed entirely to this short recording.",
-        "Table assignment remains provisional. A recoverable full source file establishes recording completeness, but does not establish the identity of every speaker or the correctness of the demo."
+        "The available material covers account-policy recovery and a separate private-authorization demonstration. Attribution remains provisional."
       ]
     },
     "context": {
-      "intro": "The working notes and the recorded demo cover related but different parts of wallet security. The notes explore policy and recovery design. OCR and visual inspection of C7649 add concrete detail about the private-policy proof demo.",
+      "intro": "The wallet notes and the recorded demo explore related questions about account policies. They do not describe one complete implementation.",
       "sections": [
         {
-          "label": "WORKING NOTES",
-          "title": "The discussion began with the signing and policy problem",
+          "label": "ACCOUNT POLICIES",
+          "title": "Where should a protective policy live?",
           "paragraphs": [
-            "The notes range across clear signing, post-quantum concerns, key storage, recovery, account delegation, transaction introspection, and native transaction assertions. They also mention FRAMES, Turnkey, Base, and SafeNet as reference points. These are discussion prompts, not evaluated product comparisons.",
-            "The recurring question is where a protective policy should live: inside an account, in an off-chain service, or in a more general enforcement layer. The group asks what must be enforced on-chain and which intermediaries the design would introduce. It does not settle a final architecture."
-          ]
-        },
-        {
-          "label": "POLICY DESIGN",
-          "title": "Give users a window to stop a transaction",
-          "paragraphs": [
-            "The table explores account-level timelocks and a delay on policy changes. The notes suggest a 24-hour delay for changing policies, but do not define a universal delay for every transfer. A pending action needs a notification channel so the user knows there is time to intervene.",
-            "The discussion asks where the pending transaction waits, whether a separate buffer or mempool is involved, and how the design affects financial applications. A delay reveals pending activity and conflicts with a trader's need for fast execution. Those tradeoffs remain open."
+            "The notes range across clear signing, key storage, recovery, account delegation, transaction introspection, and native transaction assertions. The recurring question was which protections belong in the account, which depend on services, and which need a broader enforcement layer.",
+            "The notes suggest a 24-hour delay for policy changes, rather than a universal delay on transfers. Pending actions would need notifications, while delays could reveal activity and make time-sensitive transactions harder."
           ]
         },
         {
           "label": "RECOVERY AND EXECUTION",
-          "title": "A guardian must not be able to trap the account",
+          "title": "Protection without a deadlock",
           "paragraphs": [
-            "Guardian cancellation is useful only if the cancellation rules do not create an indefinite deadlock. The notes describe an exit kit that can move funds to allowlisted addresses. The recording opens with this connection between timeouts, guardian cancellation, and an escape route.",
-            "Permissionless execution is another unresolved requirement. A delay expiring does not itself submit a transaction. The notes mention an off-chain indexer or another actor to trigger execution, then ask what trust and availability that actor adds. Recovery must still work when a guardian, notification service, or executor is unavailable."
+            "Guardian cancellation could stop an unwanted action, but it could also create a deadlock. The exit-kit discussion explored moving funds to allowlisted addresses when normal policy execution becomes blocked.",
+            "The group also asked who executes a transaction after its delay expires. An indexer or executor would need to remain available, and recovery would need to account for a missing guardian or service."
           ]
         },
         {
-          "label": "DEMO OCR AND VISUAL READBACK",
-          "title": "What the SP1 policy demo actually shows",
+          "label": "PRIVATE AUTHORIZATION",
+          "title": "A separate SP1 demonstration",
           "paragraphs": [
-            "The projected Rust code identifies an SP1 guest program. PolicyInput includes a roles root, a role, a transfer, a signature, and a Merkle proof. The displayed comments describe role membership using a leaf containing a signer and role, with sibling hashes up to the roles root.",
-            "The guest reads the input, calls evaluate, rejects a failed policy evaluation, and commits ABI-encoded public values. A displayed comment says the signature and Merkle proof stay with the prover. The terminal labels the demo as private-policy transfer authorization and reports successful proof generation and verification.",
-            "That establishes what was shown on screen. It does not independently establish the full privacy guarantees, replay protection, timelock behavior, on-chain enforcement, proving speed, or production readiness. The complete implementation has not been recovered or rerun. The proof demo should not be read as an implementation of every recovery idea in the notes."
-          ]
-        },
-        {
-          "label": "WHAT REMAINS TO DEFINE",
-          "title": "Turn the policy ideas into an explicit account lifecycle",
-          "paragraphs": [
-            "A concrete follow-up would define proposal, notification, delay, cancellation, execution, policy update, and exit as separate actions. It would specify who can perform each action, what is enforced on-chain, and what happens if a required actor disappears. This is a continuation recommendation, not an agreed design."
+            "The projected program takes policy inputs, a signature, and a Merkle proof of role membership. It evaluates the policy and commits public values. The terminal reports proof generation and verification.",
+            "This shows the direction of the demo, rather than a full implementation of the recovery discussion. The linked code readback preserves the technical detail; privacy guarantees, replay protection, and integration costs still need investigation."
           ]
         }
       ]
@@ -138,12 +114,10 @@ The current page, original recording transcript, historical synthesis, working n
     "lead": "polymutex and 0xMattmatt, Walletbeat",
     "summary": "Give users time to intervene and a way to exit.",
     "points": [
-      "Explore transaction delays, notifications, and cancellation.",
-      "Avoid guardian deadlocks and preserve recovery routes.",
-      "Clarify who executes transactions after a delay.",
-      "Inspect the SP1 policy demo and reproduce its signature and role checks."
+      "The notes explore delays, cancellation, and reliable recovery.",
+      "A separate SP1 demo explores proving private policy authorization."
     ],
-    "next": "Specify and exercise one treasury policy, including cancellation, execution, and recovery."
+    "next": "Explore account-policy recovery and private authorization as related, distinct workstreams."
   },
   "presentation": {
     "media": {
@@ -152,7 +126,7 @@ The current page, original recording transcript, historical synthesis, working n
       "filename": "presentation-wallet-security.mp4",
       "poster": "assets/media/full/presentations/C7649-poster.jpg",
       "sourceUrl": "https://drive.google.com/file/d/1HBWq58_4AcP_p9Ift6Wtubxs-fGJkJB5/view",
-      "description": "Explore account policies, transaction delays, and recovery alongside a private policy proof demo.",
+      "description": "The discussion explored delays, cancellation, and recovery. A separate SP1 demonstration showed private policy authorization for a transfer.",
       "fullRecording": true,
       "src": "assets/media/full/presentations/C7649.mp4",
       "preview": "assets/media/full/presentations/C7649-preview.mp4",
@@ -160,7 +134,7 @@ The current page, original recording transcript, historical synthesis, working n
       "transcript": "assets/media/full/presentations/C7649.txt"
     },
     "takeaway": "Time to intervene. A way to exit.",
-    "summary": "Explore account policies, transaction delays, and recovery alongside a private policy proof demo.",
+    "summary": "The discussion explored delays, cancellation, and recovery. A separate SP1 demonstration showed private policy authorization for a transfer.",
     "assignment": "Recording attribution remains provisional"
   },
   "recording": {

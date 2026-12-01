@@ -15,35 +15,29 @@ The current page, original recording transcript, historical synthesis, working n
     "color": "purple",
     "symbol": "∀",
     "tagline": "A correct proof starts with the right specification.",
-    "status": "A public-good priority",
-    "intro": "A reviewed library of security properties that connects human intent to executable checks and real examples.",
+    "status": "Specifications, guidance, and tooling",
+    "intro": "Participants explored how to create specifications people can trust, challenge existing properties, and reuse reviewed examples across projects.",
     "problem": "A specification can be formally valid and still omit the requirement that matters. The challenge is deciding whether it captures the intended behavior.",
     "proposals": [
       [
-        "Begin with human intent",
-        "Write readable requirements, decompose them into smaller properties, and validate their translation into formal statements."
+        "Creating and reviewing specifications",
+        "The table split into two groups. One developed a cycle from readable human intent to smaller properties and formal statements. The other explored ways to test whether existing specifications are useful and complete."
       ],
       [
-        "Test the specifications too",
-        "Use mutation testing and checks involving negated invariants to challenge an existing specification."
-      ],
-      [
-        "Reuse carefully",
-        "Categorize behaviors such as transfers and deposits. Use historical exploits and their fixes as examples, while testing whether specification blocks compose safely."
+        "Reusable specifications",
+        "Transfers, deposits, historical exploits, and their fixes could provide examples for a shared library. Participants also asked whether properties remain sufficient when combined."
       ]
     ],
     "nextSteps": [
-      "Create 5–10 reviewed properties for one narrowly defined contract family.",
-      "Pair each with plain-language intent, assumptions, a vulnerable example, a corrected example, and an executable invariant.",
-      "Ask two independent teams to apply the examples using their existing testing tools.",
-      "Check combinations explicitly and fund ongoing curation. Continue when teams reuse the material and understand its assumptions."
+      "Practical guidance for in-house formal verification could help developers apply the methods discussed at the table. Thomas’s follow-up conversation explored an article and concrete tooling workstreams.",
+      "A collection of reviewed specification examples could connect plain-language intent to executable properties, assumptions, and vulnerable and corrected implementations.",
+      "Developer tooling could make specification writing and proof-quality review easier within teams’ existing workflows."
     ],
     "caveats": [
-      "Passing a property suite does not establish that every relevant requirement has been captured.",
-      "Individually useful properties are not automatically sufficient when combined.",
-      "The source recommends integration with existing test infrastructure, including Recon, rather than another general testing engine."
+      "How can teams tell whether a specification captures the requirements that matter?",
+      "Which properties can be reused safely, and what changes when they are combined?"
     ],
-    "sourceNote": "Presentation C7653 · 01:06–04:48 and 05:08–07:54. Supplemented by the 24 November follow-up meeting with Thomas Marchand. The reviewed-library pilot is a separate continuation recommendation.",
+    "sourceNote": "Based on presentation C7653, particularly 01:06–04:48 and 05:08–07:54, and the 24 November follow-up meeting with Thomas Marchand.",
     "sources": [
       {
         "label": "Follow-up meeting notes · 24 November",
@@ -84,71 +78,41 @@ The current page, original recording transcript, historical synthesis, working n
         }
       ],
       "outcomes": [
-        "The table produced a specification-development cycle and a set of methods for reviewing existing properties.",
-        "A reusable collection of properties is a proposed public-good direction. The recording does not present a finished library or prove that its components compose safely.",
-        "The continuation plan below turns that direction into a small reviewed set with vulnerable and corrected examples, executable checks, and explicit assumptions."
+        "The table developed approaches to creating and reviewing specifications, with reusable examples as a shared direction."
       ]
     },
     "context": {
-      "intro": "The roundtable recording is supplemented by a 24 November follow-up meeting with Thomas Marchand. The meeting revisits the table, adds practical tooling workstreams, and records named follow-up actions. Statements about funding, readiness, and timeframes below are reports from that meeting, not independently verified project status.",
+      "intro": "A follow-up meeting with Thomas Marchand on 24 November expanded the discussion into practical guidance and tooling opportunities.",
       "sections": [
         {
-          "label": "HOW THE TABLE WORKED",
-          "title": "Two groups approached the specification problem from different directions",
+          "label": "PRACTICAL GUIDANCE",
+          "title": "Helping teams use formal verification in-house",
           "paragraphs": [
-            "The meeting recap describes one group asking how to trust specifications, especially when code is AI-generated. The other asks how to create specifications semi-autonomously from existing or new code. The SAFE team is credited with methodology recommendations for in-house formal verification.",
-            "The shared position is that AI will remain part of development. The proposed response is to make intended behavior explicit and use AI to help establish trust. The recording's practical cycle starts with readable intent, decomposes it into properties, validates the formal translation, and challenges the result through testing and review."
+            "The follow-up explored an article by Thomas with practical guidance for developers, alongside scoped workstreams and rough timeframes. The meeting also credited Safe with methodology recommendations for in-house formal verification.",
+            "A developer tool could guide engineers through the process using their existing AI subscriptions and testing workflows. MetaMask and Aave were examples of intended users, rather than confirmed partners."
           ]
         },
         {
-          "label": "SHARED CONCLUSION",
-          "title": "A standard library of audited, composable specifications",
+          "label": "TOOLING DIRECTIONS",
+          "title": "Modeling, faster proofs, and useful proof checks",
           "paragraphs": [
-            "The meeting uses OpenZeppelin's implementation libraries as an analogy for a library of specifications. The goal is to reuse reviewed descriptions of behavior such as transfers and deposits, with clear assumptions and ways to check implementations against them.",
-            "Participants connect this to interoperability, AI-assisted optimization, and writing code against an agreed specification. The ambition is a workflow in which generated implementations must satisfy the intended properties. A proof remains relative to those properties and assumptions; the meeting does not establish that a complete, safely composable library already exists."
+            "The meeting described Verity as a funded modeling project in development and discussed Turboline work on proof-generation speed. A further opportunity was automated proof-quality analysis.",
+            "Proof-quality review asks whether a passing proof meaningfully establishes the intended claim. Preconditions that never occur or statements that omit the important behavior can make a result misleading."
           ]
         },
         {
-          "label": "TOOLING WORKSTREAMS REPORTED IN THE MEETING",
-          "title": "Modeling, faster proofs, and proof-quality analysis",
-          "items": [
-            "Verity addresses the modeling step. The meeting describes it as already funded and in development.",
-            "Turboline addresses proof-generation speed, with Thomas's team working on it. Faster proofs would shorten the feedback cycle when developers change code or properties.",
-            "A second Turboline workstream concerns automated proof-quality analysis. The meeting describes manual checks for vacuous or LLM-cheated proofs and sees potential to automate that review."
-          ],
+          "label": "LONGER-TERM RESEARCH",
+          "title": "Assertions and verified compilation",
           "paragraphs": [
-            "A proof-quality check asks whether a proof meaningfully establishes the intended claim. For example, a property can pass because its preconditions never occur or because the statement omits the behavior people wanted. Tooling must help developers inspect the claim and assumptions as well as the proof result."
+            "The conversation also explored transaction assertions for clearer signing and formally verified compilation of off-chain Rust or C code. The exact name and status of the assertion proposal were unclear in the notes. These directions extend beyond the specification-library idea."
           ]
         },
         {
-          "label": "LONGER-TERM DIRECTIONS",
-          "title": "Transaction assertions and verified off-chain compilation",
+          "label": "FOLLOW-UP CONVERSATION",
+          "title": "Connecting ideas with practical work",
           "paragraphs": [
-            "The meeting discusses a transaction-assertion proposal called \"Higota\" in the notes. It draws a comparison with Lighthouse on Solana and an ambition for trustless clear signing on Ledger. Thomas's team is described as having advocated this direction for two years and wanting to review the proposal early. At the time of the meeting, the notes say it was not yet on devnet. The proposal's exact name and current status are not independently confirmed here.",
-            "A formally verified compiler for off-chain Rust or C code is another longer-term direction. The meeting reports better results on basic code than on heavily optimized builds. The aim is to preserve stronger guarantees when moving from source to executable behavior. This is a research direction, not a delivered compiler."
-          ]
-        },
-        {
-          "label": "EXPERIMENTAL TOOLING",
-          "title": "Opt-in research jobs using otherwise unused AI capacity",
-          "paragraphs": [
-            "The notes describe an experimental \"token recycling\" tool that connects expiring Claude or Codex subscriptions to VMs running automated research tasks, including formal verification and optimization. Thomas's team reportedly built it, was not using it, and was open to sharing or collaboration.",
-            "This is recorded as a separate experiment, not an agreed summit deliverable. The notes' claim about terms-of-service compliance has not been independently checked."
-          ]
-        },
-        {
-          "label": "FOLLOW-UP ACTIONS RECORDED ON 24 NOVEMBER",
-          "title": "An article, scoped workstreams, and a possible grant",
-          "items": [
-            "Rick sends Thomas the event photo and media link for the article. The archive does not mark that action complete.",
-            "Thomas writes a recap and practical guidance for in-house formal verification. The meeting records an end-of-year target as feasible.",
-            "Thomas reviews the transaction-assertion proposal and sends bullet points with practical workstreams and rough timeframes. The notes mention 24 or 25 November as the requested timing for those bullets; delivery is not confirmed here.",
-            "A priority idea is a developer tool that guides Web3 engineers through formal verification using their existing AI subscriptions. MetaMask and Aave are examples of intended engineering users, not confirmed partners.",
-            "Rick matches the proposed workstreams against the call and explores potential Ethereum Foundation grant support. A possible grant is not an award or a funding commitment.",
-            "Rick publishes a broader event summary covering the presentations and clips."
-          ],
-          "paragraphs": [
-            "These actions describe the follow-up discussed in the meeting. They are separate from the archive's suggested specification-library pilot below and do not imply that the article, proposal, or tools have already shipped."
+            "The meeting discussed media for Thomas’s article, a review of the transaction-assertion proposal, and bullet points describing practical workstreams. Rick would explore how those ideas fit potential Ethereum Foundation grant support.",
+            "These conversations provide directions to explore. The available notes do not establish delivery of the article or workstreams, or a grant award."
           ]
         }
       ]
@@ -159,12 +123,10 @@ The current page, original recording transcript, historical synthesis, working n
     "lead": "Ben and Thomas, Verity",
     "summary": "The proof is only useful if the specification says the right thing.",
     "points": [
-      "Start from plain-language intent and small properties.",
-      "Challenge specifications with mutation testing and negated invariants.",
-      "Build reusable properties for transfers and deposits.",
-      "Check whether properties compose safely."
+      "Two groups explored creating specifications and challenging existing ones.",
+      "Reusable examples could make reviewed properties available across projects."
     ],
-    "next": "Scope practical workstreams with Thomas, publish in-house verification guidance, and develop reviewed specification examples."
+    "next": "Practical guidance, developer tooling, and reviewed specification examples offer directions to take further."
   },
   "presentation": {
     "media": {
@@ -173,7 +135,7 @@ The current page, original recording transcript, historical synthesis, working n
       "filename": "presentation-formal-verification.mp4",
       "poster": "assets/media/full/presentations/C7653-poster.jpg",
       "sourceUrl": "https://drive.google.com/file/d/1aiA2hljE2BUmmJ_Dk7zPSNbWcNi0Z72x/view",
-      "description": "A proof is only useful when its specification captures the behavior people intended.",
+      "description": "The table explored how to create trustworthy specifications, challenge existing properties, and build reusable examples for other teams.",
       "fullRecording": true,
       "src": "assets/media/full/presentations/C7653.mp4",
       "preview": "assets/media/full/presentations/C7653-preview.mp4",
@@ -181,7 +143,7 @@ The current page, original recording transcript, historical synthesis, working n
       "transcript": "assets/media/full/presentations/C7653.txt"
     },
     "takeaway": "Start with trustworthy specifications.",
-    "summary": "A proof is only useful when its specification captures the behavior people intended."
+    "summary": "The table explored how to create trustworthy specifications, challenge existing properties, and build reusable examples for other teams."
   },
   "recording": {
     "group": "presentations",

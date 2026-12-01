@@ -1,67 +1,74 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.200
-I think the hottest take I can take
+00:00:00.400 --> 00:00:01.700
+What's up? I'm Austin Griffith.
 
-00:00:02.200 --> 00:00:04.200
-is that hot keys are a huge mistake.
+00:00:01.700 --> 00:00:03.433
+We're here at the Ethereum Forward Defense Summit.
 
-00:00:08.800 --> 00:00:10.700
-What's up? I'm Austin Griffith,
-
-00:00:10.700 --> 00:00:12.800
-and I'm here at the Ethereum Forward Defense
-Summit.
-
-00:00:12.800 --> 00:00:15.200
+00:00:03.733 --> 00:00:06.133
 It's going to get worse, and I think that
 
-00:00:15.200 --> 00:00:19.160
-people are going to have to focus a lot on the
-off-chain infrastructure first.
+00:00:06.133 --> 00:00:08.333
+people are going to have to focus a lot
 
-00:00:21.600 --> 00:00:23.700
-It is still that human factor.
+00:00:08.333 --> 00:00:10.100
+on the off-chain infrastructure first.
 
-00:00:23.700 --> 00:00:26.000
-It's still that device security.
+00:00:10.533 --> 00:00:12.733
+I think the hottest take I can take
 
-00:00:29.200 --> 00:00:32.000
-I would say that there's many lines of
-defense,
+00:00:12.733 --> 00:00:14.733
+is that hot keys are a huge mistake.
 
-00:00:32.000 --> 00:00:34.120
-but the first line of defense should be at the
-code level.
+00:00:15.067 --> 00:00:18.033
+You should put money in a vault or something.
 
-00:00:34.260 --> 00:00:35.920
-Make sure you have no bugs at the code level.
+00:00:18.367 --> 00:00:21.167
+I would say that there's many lines of defense,
 
-00:00:35.920 --> 00:00:38.840
-And formal verification is, to me, the best
-weapon we have to do that.
+00:00:21.167 --> 00:00:23.300
+but the first line of defense should be at the code level.
 
-00:00:42.400 --> 00:00:44.440
-Everything is downstream of security
+00:00:23.667 --> 00:00:26.633
+And formal verification is, to me,
+the best weapon we have to do that.
 
-00:00:44.440 --> 00:00:47.300
-and everybody's committed to kind of working
-on this
+00:00:27.100 --> 00:00:29.000
+It feels like a lot of AI auditing is almost
 
-00:00:47.300 --> 00:00:48.960
-and building this together.
+00:00:29.000 --> 00:00:30.633
+like a DevOps problem, almost.
 
-00:00:50.000 --> 00:00:50.840
+00:00:32.300 --> 00:00:34.300
+So I think we need frame transactions,
+
+00:00:34.300 --> 00:00:36.100
+but also still more to get account-level
+
+00:00:36.100 --> 00:00:38.267
+spending policies actually implemented on EOAs.
+
+00:00:39.900 --> 00:00:41.300
 The tech's not the problem.
 
-00:00:51.040 --> 00:00:52.240
-It's user awareness.
+00:00:41.300 --> 00:00:43.400
+It's user awareness. It's market demand.
 
-00:00:52.520 --> 00:00:53.320
-It's market demand.
-
-00:00:53.740 --> 00:00:55.760
+00:00:43.400 --> 00:00:46.367
 It's about getting people to actually care.
 
-00:00:56.000 --> 00:00:56.400
-We care.
+00:00:48.567 --> 00:00:50.667
+But if it's not secure,
+
+00:00:50.667 --> 00:00:52.767
+everything is downstream of security
+
+00:00:52.767 --> 00:00:55.167
+and everybody's committed to kind of working on this
+
+00:00:55.167 --> 00:00:57.067
+and building this together
+
+00:00:57.067 --> 00:00:58.633
+because, yeah, we better.

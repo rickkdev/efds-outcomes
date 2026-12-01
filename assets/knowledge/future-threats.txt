@@ -20,42 +20,29 @@ The current page, original recording transcript, historical synthesis, working n
     "problem": "What happens to Ethereum consensus, and to applications such as Lido and Aave, when connectivity fragments into disconnected regions for an unknown amount of time?",
     "proposals": [
       [
-        "Simulate the break",
-        "Explore different internet partitions, disrupted finality, and broken consensus on real Ethereum nodes. Show transaction replay attacks and compare cases and potential solutions."
+        "A network split with consequences for applications",
+        "The group imagined disconnected regions, impaired finality, long-lived forks, and replayed transactions. It also explored stale oracle prices, thin local markets, and different valuations of the same collateral."
       ],
       [
-        "Explore backup connectivity",
-        "Investigate supernodes that help with alternate consensus using satellites and alternate peer-to-peer radio networks. These are brainstorming proposals, not validated designs."
+        "Connectivity and local operation",
+        "Backup relays using alternate communication paths and regional L2s were possible responses. Local transaction ordering could continue while settlement waited for connectivity and finality to return."
       ],
       [
-        "Test replay and oracle failures",
-        "On forks sharing a chain ID, a signed transaction may be replayed if its nonce and balance permit. Explore frozen oracle prices, thin local markets that are easier to manipulate, and divergent prices for the same collateral."
-      ],
-      [
-        "Protect wallet users",
-        "Distinguish an unreachable RPC from a reachable RPC with impaired finality. If the wallet can connect, show prominent warnings discouraging trading and most activity."
-      ],
-      [
-        "Rehearse application responses",
-        "Aave-like applications could pause through their multisigs when oracle prices diverge. A geographically distributed multisig may need presigned pause transactions if its signers cannot communicate."
-      ],
-      [
-        "Plan for degraded operation",
-        "Moon and Mars L2s may need to buffer settlement while local sequencers keep ordering transactions. Withdrawal and forced-inclusion windows would need to outlast outages. Lido could fail to report until consensus repairs."
+        "Wallet warnings and application responses",
+        "Participants discussed warnings when a chain remains reachable but finality is impaired. They also asked how applications could pause when geographically separated multisig signers cannot communicate."
       ]
     ],
     "nextSteps": [
-      "Build a scenario pack covering different partition durations, replay attacks, finality, and consensus outcomes.",
-      "Run a wallet exercise that distinguishes connection loss from impaired finality.",
-      "Run a protocol pause exercise across disconnected regions, including signer availability and oracle failure.",
-      "Test assumptions on isolated real-node networks before investing in regional infrastructure."
+      "The scenario could develop into exercises with real Ethereum nodes to explore how partition duration, stake distribution, and reconnection affect finality and replay.",
+      "Wallet and application exercises could explore warnings, oracle failures, and pause coordination across disconnected regions.",
+      "Backup connectivity and regional operation remain research opportunities, with operator independence and recovery after reconnection central to the discussion."
     ],
     "caveats": [
-      "The 2027 setting is a fictional scenario for the exercise, not a forecast.",
-      "Alternate consensus, supernodes, and pause mechanisms require further threat modeling. Backup relays can become targets and points of failure, so independent operators matter. The PDF’s simulator claim has not been independently verified here.",
-      "The full local original was machine-transcribed and contains uncertainty. Names and garbled technical details have been omitted."
+      "The 2027 setting is fictional. It gives the group a scenario to explore rather than a forecast.",
+      "How would backup relays avoid becoming concentrated targets or points of failure?",
+      "The scenario PDF reports a simulator result, but the code and configuration were not supplied. The proposed responses still need testing."
     ],
-    "sourceNote": "Presentation C7651, supplemented and corrected with the supplied Future Threats notes and PDF. Suggested exercises are continuation recommendations.",
+    "sourceNote": "Based on presentation C7651, the supplied Future Threats notes, and the scenario PDF. A supplementary automatic transcript marks uncertain passages.",
     "sources": [
       {
         "label": "Watch the original presentation",
@@ -104,59 +91,34 @@ The current page, original recording transcript, historical synthesis, working n
         }
       ],
       "outcomes": [
-        "The table produced a resilience scenario and a set of failure modes spanning consensus, wallets, oracles, and application operations.",
-        "Alternate links, regional systems, and prepared pause transactions are ideas for investigation. The recording does not validate them as safe solutions.",
-        "The next useful artifact is an exercise that records partition duration, finality, replay conditions, signer availability, and application behavior. The proposed scenario pack below makes those questions testable."
+        "The group developed a network-partition scenario and explored consequences and responses across Ethereum and its applications."
       ]
     },
     "context": {
-      "intro": "The local folder adds a separate Whisper retranscription dated 26 November 2026, with uncertain phrases explicitly marked. The scenario PDF supplies the clearest written outline of the exercise. Its fictional setting is 2027; the year is part of the scenario, not a forecast.",
+      "intro": "The scenario PDF gives the clearest written account of the exercise. Its fictional 2027 setting makes room to explore disruptions beyond ordinary outages.",
       "sections": [
         {
-          "label": "THE TABLE AND THE EXERCISE",
-          "title": "Start with a world that no longer has one reliable network",
+          "label": "THE EXERCISE",
+          "title": "What if the network stays split?",
           "paragraphs": [
             "The PDF lists Adam of Exfun.app, Bogdan K and Yuri T of Lido, Anmol, Tomer G of Tomer Security, Josselin F of Aave, and George K of Consensys Diligence. Adam presents the group's discussion.",
-            "The scenario combines Moon and Mars L2s, clients with 100 million lines of AI-produced code, and agent swarms attacking nodes. A cable cut, firewall, attack, or client failure then splits the network for an unknown period. The off-planet examples emphasize the difference between local ordering and settlement across long communication delays."
-          ]
-        },
-        {
-          "label": "CONSENSUS AND ASSET RISKS",
-          "title": "A reachable chain can still be unsafe to treat as final",
-          "paragraphs": [
-            "The discussion asks which isolated regions can retain finality, how stake participation and penalties change over time, and whether the split remains recoverable. The important variables are the stake distribution, connectivity, and duration of the partition. The archive does not treat every split as the same consensus failure.",
-            "The PDF illustrates replay with one signed transfer broadcast on two forks sharing a chain ID. If the nonce, balance, and other validity conditions allow execution on both, the user can pay on both branches. A signature accepted locally is not evidence that the wider network agrees."
+            "The setting includes Moon and Mars L2s, clients with 100 million lines of AI-produced code, and agent swarms attacking nodes. A cable cut, firewall, attack, or client failure then splits the network for an unknown period."
           ]
         },
         {
           "label": "ORACLES AND LENDING",
-          "title": "The same collateral can have different prices on different islands",
-          "items": [
-            "A region without enough oracle participation can keep a stale price while outside markets move. Loans can look healthy until liquidations are too late.",
-            "Thin local markets can make price manipulation cheaper. An application can read a distorted local price as if it represented a broader market.",
-            "The same lending position can exist on both forks with different collateral valuations. The PDF asks how an attacker could borrow where that collateral appears most valuable."
-          ],
+          "title": "One position, different prices",
           "paragraphs": [
-            "These failures connect the network exercise to application losses. Restoring an RPC connection does not by itself resolve stale prices, disagreement about finality, or inconsistent positions."
+            "An isolated region could retain stale oracle prices while outside markets move. Thin local markets could make manipulation cheaper, and the same collateral could receive different valuations on different forks.",
+            "These failures connect the network scenario to potential application losses. A working RPC connection would not resolve disagreement about finality, prices, or positions."
           ]
         },
         {
-          "label": "FOUR RESPONSE IDEAS",
-          "title": "The table considered infrastructure, regional operation, wallets, and applications",
-          "items": [
-            "Backup relays: well-connected nodes could use satellite links or HF radio mesh to move consensus votes and headers over alternate paths. The table also identifies the danger of concentrating connectivity in targets that attackers can disable.",
-            "Regional L2s: a local sequencer could keep ordering while settlement waits for L1 finality. Withdrawal and forced-inclusion windows would need to account for the outage.",
-            "Wallets: show a clear finality warning and discourage trades, bridges, and large transfers when a split is detected. Distinguish an unreachable RPC from a reachable chain with impaired finality.",
-            "Application circuit breakers: explore pausing lending and liquidations when prices go stale or finality is lost. The PDF contrasts this with a Lido reporting delay until finality returns."
-          ]
-        },
-        {
-          "label": "REHEARSAL AND EVIDENCE",
-          "title": "Test the response before relying on it",
+          "label": "RESPONSE IDEAS",
+          "title": "Continuing locally and recovering together",
           "paragraphs": [
-            "The presentation asks how a geographically distributed multisig could coordinate a pause when its own signers cannot communicate. Prepared pause transactions and independent regional responses are questions for an exercise, with their own authorization and replay risks.",
-            "The PDF reports that a thin relay kept one chain in its simulator's split cases. No simulator code, configuration, or reproducible results were supplied, so the archive preserves that as a source claim. It does not establish that backup relays prevent forks in general.",
-            "A useful exercise would record partition topology, duration, finality, oracle freshness, transaction replay conditions, signer availability, and application behavior before and after reconnection. That makes the table's questions testable without presenting the brainstorming as a validated resilience design."
+            "The group considered backup relays carrying consensus votes and headers over alternate links. Regional L2s could keep ordering transactions while waiting to settle, with withdrawal and forced-inclusion windows accounting for the outage.",
+            "Wallet warnings and application circuit breakers could reduce exposure. A geographically distributed multisig raises another question: how could signers coordinate a pause when they cannot communicate? The discussion explored prepared responses, whose authorization and replay risks would also need testing."
           ]
         }
       ]
@@ -167,12 +129,10 @@ The current page, original recording transcript, historical synthesis, working n
     "lead": "Adam Domurad",
     "summary": "What happens to Ethereum when the internet splits?",
     "points": [
-      "Explore impaired finality, forks, and transaction replay.",
-      "Test oracle failures and divergent local prices.",
-      "Warn wallet users when finality is impaired.",
-      "Rehearse protocol pauses across disconnected regions."
+      "The scenario connects impaired finality to replay, oracle, and lending risks.",
+      "Participants explored backup links, regional operation, warnings, and pauses."
     ],
-    "next": "Build a partition scenario pack and run wallet and protocol response exercises."
+    "next": "Develop network-partition exercises for nodes, wallets, and application teams."
   },
   "presentation": {
     "media": {
@@ -181,7 +141,7 @@ The current page, original recording transcript, historical synthesis, working n
       "filename": "presentation-future-threats.mp4",
       "poster": "assets/media/full/presentations/C7651-poster.jpg",
       "sourceUrl": "https://drive.google.com/file/d/18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL/view",
-      "description": "A fictional 2027 scenario asks how Ethereum and its applications could respond when the network splits.",
+      "description": "The group imagined a partitioned internet and explored the consequences for Ethereum finality, wallets, oracles, and application operations.",
       "fullRecording": true,
       "src": "assets/media/full/presentations/C7651.mp4",
       "preview": "assets/media/full/presentations/C7651-preview.mp4",
@@ -189,7 +149,7 @@ The current page, original recording transcript, historical synthesis, working n
       "transcript": "assets/media/full/presentations/C7651.txt"
     },
     "takeaway": "When the internet breaks.",
-    "summary": "A fictional 2027 scenario asks how Ethereum and its applications could respond when the network splits."
+    "summary": "The group imagined a partitioned internet and explored the consequences for Ethereum finality, wallets, oracles, and application operations."
   },
   "recording": {
     "group": "presentations",

@@ -1,3 +1,14 @@
+Current aftermovie music
+
+"Faster Does It" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons Attribution 4.0.
+https://creativecommons.org/licenses/by/4.0/
+Source: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100794
+Edited excerpt starts at 00:08.0341. Original tempo, loudness normalization,
+fade, and dialogue ducking. Original synthesized click effects.
+
+Earlier aftermovie music, retained in the source archive
+
 "George Street Shuffle" Kevin MacLeod (incompetech.com)
 Licensed under Creative Commons: By Attribution 4.0 License
 https://creativecommons.org/licenses/by/4.0/

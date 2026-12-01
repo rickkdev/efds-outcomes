@@ -15,35 +15,28 @@ The current page, original recording transcript, historical synthesis, working n
     "color": "blue",
     "symbol": "⌘",
     "tagline": "You cannot protect what you cannot see.",
-    "status": "An inventory to investigate",
-    "intro": "A live map of what a protocol has deployed, what it depends on, and where a new incident could reach.",
+    "status": "An opportunity for better incident response",
+    "intro": "The group explored how AI-assisted discovery could give teams a live view of their deployed contracts, dependencies, and exposure.",
     "problem": "A few familiar contract addresses are not a complete picture of a deployed system. During an incident, teams need a reliable answer to “Are we affected?”",
     "proposals": [
       [
-        "Start with what is known",
-        "Use known contracts, tokens, and treasuries as starting points. Follow deployers, factories, proxies, and their relationships."
+        "A live view of deployed systems",
+        "The group proposed starting with known contracts, tokens, and treasuries, then following deployers, factories, and proxies to discover the rest. AI could help connect those relationships."
       ],
       [
-        "Map behavior and dependencies",
-        "Inspect deployed behavior, maintain an on-chain inventory, and connect the estate to a severity-ranked threat model."
-      ],
-      [
-        "Make the map useful in an incident",
-        "Expose evidence, freshness, and unresolved relationships so responders can distinguish a confirmed dependency from a guess."
+        "An inventory connected to a threat model",
+        "The intended result was a maintained inventory and a severity-ranked threat model. Together, they could help teams answer whether a new incident affects them."
       ]
     ],
     "nextSteps": [
-      "Compare existing inventory tools against a manually reconciled deployment inventory for one chain and three volunteer protocols.",
-      "Record missed assets, false ownership links, stale relationships, and the time needed to answer one incident question.",
-      "Build only a demonstrated gap, such as exportable discovery with provenance or protocol-specific recovery context.",
-      "Continue if at least two teams identify a consequential unmet need and the prototype improves an incident exercise."
+      "One opportunity is to compare this discovery approach with existing tools and see where teams still struggle to identify their deployments and dependencies.",
+      "An incident-response exercise could show whether a maintained map helps teams answer “Are we affected?” and where better evidence or recovery context would help."
     ],
     "caveats": [
-      "Ownership and interaction are different. Discovery must account for indirect dependencies and upgrades.",
-      "The source notes overlap with Forta Risk’s advertised capabilities. Those descriptions were not independently tested.",
-      "A graph alone does not establish complete coverage. Maintaining the inventory must cost less than the uncertainty it removes."
+      "A contract interaction does not establish ownership. Upgrades and indirect dependencies make the map harder to maintain.",
+      "The open question is how much teams can trust the inventory, how they identify gaps, and who keeps it current."
     ],
-    "sourceNote": "Presentation C7650 · 00:30–03:40. Continuation steps are source-document recommendations, not presenter commitments.",
+    "sourceNote": "Based on presentation C7650, particularly 00:30–03:40. The opportunities below build on the discussion and source notes.",
     "sources": [
       {
         "label": "Summaries & recommendations",
@@ -75,9 +68,7 @@ The current page, original recording transcript, historical synthesis, working n
         }
       ],
       "outcomes": [
-        "The table presented a discovery workflow with two outputs: an on-chain inventory and a severity-ranked threat model.",
-        "The recording describes a proposal. It does not demonstrate a complete discovery tool or establish its accuracy.",
-        "The practical handoff is an incident question: can a team use the map to identify which assets and dependencies are affected? The comparative pilot below is suggested continuation work."
+        "The group proposed AI-assisted discovery linked to a maintained inventory and a severity-ranked threat model."
       ]
     }
   },
@@ -86,12 +77,10 @@ The current page, original recording transcript, historical synthesis, working n
     "lead": "@AugmentedMode, Blockaid",
     "summary": "Know the whole deployment, not just a few contract addresses.",
     "points": [
-      "Start from known contracts, tokens, and treasuries.",
-      "Follow deployers, factories, and proxies to find the rest.",
-      "Map dependencies and rank threats.",
-      "Answer “Are we affected?” quickly during an incident."
+      "AI-assisted discovery would connect contracts, dependencies, and threats.",
+      "A maintained inventory could help teams assess exposure during an incident."
     ],
-    "next": "Compare existing tools on three protocols. Build only what is missing."
+    "next": "Explore where better discovery and incident context could help teams beyond their existing tools."
   },
   "presentation": {
     "media": {
@@ -102,13 +91,13 @@ The current page, original recording transcript, historical synthesis, working n
       "preview": "assets/media/full/presentations/C7650-preview.mp4",
       "captions": "assets/media/full/presentations/C7650.vtt",
       "sourceUrl": "https://drive.google.com/file/d/1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg/view",
-      "description": "A live deployment inventory helps teams see their dependencies and answer whether an incident affects them.",
+      "description": "The group proposed AI-assisted discovery of deployed contracts and dependencies, connected to an inventory and a severity-ranked threat model.",
       "kind": "clip",
       "fullRecording": true,
       "transcript": "assets/media/full/presentations/C7650.txt"
     },
     "takeaway": "Know your state.",
-    "summary": "A live deployment inventory helps teams see their dependencies and answer whether an incident affects them.",
+    "summary": "The group proposed AI-assisted discovery of deployed contracts and dependencies, connected to an inventory and a severity-ranked threat model.",
     "archivedHighlight": {
       "title": "Security Developer Tooling",
       "filename": "presentation-developer-tooling.mp4",

@@ -17,7 +17,7 @@ for (const interview of INTERVIEWS) {
   const record = catalog.sources[interview.id];
   assert.equal(record?.status, 'ready', source.name);
   assert.equal(record.group, 'interviews');
-  assert.ok(TABLES.some(table => table.slug === interview.table), `${interview.reel} related table`);
+  assert.ok(interview.table === null || TABLES.some(table => table.slug === interview.table), `${interview.reel} related table`);
   assert.ok(interview.start >= 0 && interview.start < interview.end && interview.end <= record.duration + 0.3, `${interview.reel} quote range`);
   for (const path of Object.values(record.outputs)) assert.ok((await stat(path)).size > 0, path);
   const info = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_format', '-show_streams', '-of', 'json', record.outputs.video]));

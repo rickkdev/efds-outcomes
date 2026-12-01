@@ -15,35 +15,32 @@ The current page, original recording transcript, historical synthesis, working n
     "color": "orange",
     "symbol": "◎",
     "tagline": "Make operational security visible and accountable.",
-    "status": "Start with the review standard",
-    "intro": "An evidence-based way to review how organizations actually operate, with clear accountability for the assessment.",
+    "status": "Review standards and accountability",
+    "intro": "The group explored shared review standards, independent assessments, and on-chain attestations to make operational security more visible.",
     "problem": "Technical controls cannot tell the whole story. Treasury operations, workspaces, policies, and training all shape an organization’s security.",
     "proposals": [
       [
-        "Review the organization",
-        "Assess treasury operations, workspaces, policies, and training through a repeatable evidence and review workflow."
+        "Security beyond the contracts",
+        "Treasury operations, workspaces, policies, and training were central to the discussion. Participants asked how organizations could demonstrate that these practices are in place."
       ],
       [
-        "Make assessments interpretable",
-        "The table discussed on-chain attestations, grades from multiple assessors, and potential transaction-system integration."
+        "Independent reviews and visible evidence",
+        "The group discussed multiple assessors issuing ratings and on-chain attestations. They also explored whether transaction systems could use that information."
       ],
       [
-        "Align incentives",
-        "Financial stakes for assessors were discussed alongside transparency and avoiding a single central assessor."
+        "Accountability and incentives",
+        "Financial stakes for assessors were one idea for making reviewers accountable. How to define responsibility and handle disputed failures remained open."
       ]
     ],
     "nextSteps": [
-      "Define an evidence checklist and a precise scope for each review.",
-      "Record reviewer identity, evidence date, expiry, and a revocation process.",
-      "Pilot the review workflow before introducing financial stakes for assessors.",
-      "Use attestations to describe reviewed controls, with explicit limitations."
+      "A shared review framework could help organizations explain which controls were assessed, by whom, and how recently.",
+      "There is room to explore how independent assessments could be compared and used by protocols, without treating an organizational rating as a guarantee about every transaction."
     ],
     "caveats": [
-      "An organizational review does not certify that every transaction is safe.",
-      "Staking creates unresolved questions about responsibility and disputed failures.",
-      "Exact certification names and integration details are unclear in the recording."
+      "Who defines the review standard, and how can different assessors make their judgments comparable?",
+      "What responsibility would assessors take for a rating, and how would disputes or outdated evidence be handled?"
     ],
-    "sourceNote": "Presentation C7655 · 00:59–02:45 and 03:24–05:49. The evidence-first continuation is a source-document recommendation.",
+    "sourceNote": "Based on presentation C7655, particularly 00:59–02:45 and 03:24–05:49. Some certification names and integration details are unclear in the recording.",
     "sources": [
       {
         "label": "Summaries & recommendations",
@@ -80,9 +77,7 @@ The current page, original recording transcript, historical synthesis, working n
         }
       ],
       "outcomes": [
-        "The table produced an organizational-assurance proposal involving review standards, attestations, independent ratings, and possible assessor stakes.",
-        "The presenters explicitly describe the design as unfinished. The recording contains no implemented standard, agreed staking mechanism, or demonstrated transaction integration.",
-        "A review workflow with scope, dated evidence, expiry, and revocation is the recommended starting point below. It is a continuation recommendation, not an announced program."
+        "The table explored review standards, independent assessments, attestations, and incentives for operational-security accountability."
       ]
     }
   },
@@ -91,12 +86,10 @@ The current page, original recording transcript, historical synthesis, working n
     "lead": "Pablo Sabbatella, Opsek",
     "summary": "The people and processes behind a protocol need security too.",
     "points": [
-      "Review treasury operations, workspaces, policies, and training.",
-      "Make evidence, scope, and reviewer accountability visible.",
-      "Explore attestations from multiple assessors.",
-      "Test the review workflow before introducing financial stakes."
+      "The group explored review standards, independent ratings, and attestations.",
+      "Accountability and incentives were central questions for assessors and organizations."
     ],
-    "next": "Define an evidence checklist, review scope, expiry, and revocation process."
+    "next": "Explore a shared review framework that makes evidence and assessor responsibility clear."
   },
   "presentation": {
     "media": {
@@ -107,13 +100,13 @@ The current page, original recording transcript, historical synthesis, working n
       "preview": "assets/media/full/presentations/C7655-preview.mp4",
       "captions": "assets/media/full/presentations/C7655.vtt",
       "sourceUrl": "https://drive.google.com/file/d/1tFjRInzBKf1oDy8Ahk2opK0VTcBGfVXy/view",
-      "description": "Review the people, policies, and everyday operations behind a protocol, with evidence and clear accountability.",
+      "description": "Participants explored shared review standards, independent ratings, and on-chain attestations to make operational security more visible and accountable.",
       "kind": "clip",
       "fullRecording": true,
       "transcript": "assets/media/full/presentations/C7655.txt"
     },
     "takeaway": "Make operational assurance visible.",
-    "summary": "Review the people, policies, and everyday operations behind a protocol, with evidence and clear accountability.",
+    "summary": "Participants explored shared review standards, independent ratings, and on-chain attestations to make operational security more visible and accountable.",
     "archivedHighlight": {
       "title": "OpSec & Human Security",
       "filename": "presentation-opsec.mp4",

@@ -15,36 +15,33 @@ The current page, original recording transcript, historical synthesis, working n
     "color": "orange",
     "symbol": "⌕",
     "tagline": "Cheap submissions. Expensive decisions.",
-    "status": "The first product pilot",
-    "intro": "A better triage workflow that helps reviewers find valid reports without closing the door to legitimate researchers.",
+    "status": "An opportunity to improve triage",
+    "intro": "Participants explored how clearer program rules, manageable intake, and dedicated review time could keep valid reports visible as submissions grow.",
     "problem": "Generating submissions has become cheaper. Determining whether a report is in scope, reproducible, original, and severe still takes expert time.",
     "proposals": [
       [
-        "Make the rules clear",
-        "Publish explicit scope, severity, and payout guidance. Offer templates or skills that align reports with the program’s requirements."
+        "Clearer rules and reasoning",
+        "The group called for explicit scope, severity, and payout guidance that stays aligned with deployed contracts. Records of decisions could help researchers understand how reports are assessed."
       ],
       [
-        "Improve intake and triage",
-        "Use a two-stage submission workflow with dedicated triage capacity. The table also discussed an adjustable fee for escalation."
+        "Manageable intake",
+        "A two-stage submission process and an adjustable escalation fee were discussed. Templates and agent skills could also help researchers submit evidence that matches a program’s requirements."
       ],
       [
-        "Preserve researcher access",
-        "Keep any fee experiment separate from the core workflow. Fees might reduce noise, but can also discourage valid reports and newcomers."
+        "Triage as an engineering responsibility",
+        "The presentation called for dedicated engineering time for triage, rather than relying on whoever has spare capacity. Protocols, platforms, and researchers each have a part in keeping reports actionable."
       ]
     ],
     "nextSteps": [
-      "Build structured intake, scope checks, isolated proof reproduction, evidence capture, duplicate detection, and a reviewer queue inside an existing workflow.",
-      "Recruit two protocol teams. Replay roughly 50–100 historical reports with independently confirmed outcomes and hidden labels.",
-      "Compare reviewer handling time, valid high-severity escalations, and reviewer corrections. Then run alongside live triage without controlling decisions.",
-      "Proposed continuation gate: at least 30% lower median reviewer time, no known valid high-severity report incorrectly filtered in the evaluation set, and both teams requesting continued use."
+      "Assisted intake, report reproduction, and duplicate detection could help reviewers focus their time on valid findings within existing bounty workflows.",
+      "Clearer reporting guidance and dedicated triage ownership offer opportunities for protocols and platforms to improve the process together.",
+      "Any escalation-fee experiment could be explored separately, with attention to access for newcomers and researchers with valid reports."
     ],
     "caveats": [
-      "Final severity and rejection decisions stay with reviewers during a pilot.",
-      "The proposed sample cannot establish a real-world miss rate.",
-      "Another report template alone is unlikely to be enough. Manual corrections and existing platform capabilities can erase the benefit.",
-      "The pilot and thresholds are analysis in the source document, not presenter commitments or demonstrated demand."
+      "How can programs reduce reviewer workload while keeping valid reports and new researchers welcome?",
+      "Would escalation fees improve review quality, or discourage the people a bounty program wants to hear from?"
     ],
-    "sourceNote": "Presentation C7656 · 01:34–02:26 and 02:45–07:12. Triage assistance is the source document’s recommended first product experiment.",
+    "sourceNote": "Based on presentation C7656, particularly 01:34–02:26 and 02:45–07:12. Assisted triage is an opportunity developed from the discussion and source synthesis.",
     "sources": [
       {
         "label": "Summaries & recommendations",
@@ -81,9 +78,7 @@ The current page, original recording transcript, historical synthesis, working n
         }
       ],
       "outcomes": [
-        "The table presented workflow changes for protocols, bounty platforms, and researchers. It did not demonstrate a working triage product or a measured reduction in workload.",
-        "A fee-based escalation mechanism was discussed, but no fee level, appeal rule, or evidence of effectiveness was established.",
-        "The assisted-triage pilot and success thresholds below are synthesis recommendations. They keep reviewer decisions in human hands and need evaluation before claims of benefit."
+        "The table proposed clearer program rules, manageable submissions, and dedicated engineering responsibility for triage."
       ]
     }
   },
@@ -92,12 +87,10 @@ The current page, original recording transcript, historical synthesis, working n
     "lead": "Eugene Mamin, Lido",
     "summary": "AI made reports cheap to write. Triage is still expensive.",
     "points": [
-      "Clearer rules on scope, severity, and payouts.",
-      "Two-stage submissions and dedicated triage capacity.",
-      "Templates and agent skills that shape reports to the program.",
-      "Keep fee experiments separate from the core workflow."
+      "The group proposed clearer rules and a two-stage submission process.",
+      "Dedicated engineering time and better reporting guidance could help triage."
     ],
-    "next": "Pilot assisted intake and reproduction with two protocol teams."
+    "next": "Explore assisted triage within existing bounty workflows while preserving researcher access."
   },
   "presentation": {
     "media": {
@@ -106,7 +99,7 @@ The current page, original recording transcript, historical synthesis, working n
       "filename": "presentation-bug-bounties.mp4",
       "poster": "assets/media/full/presentations/C7656-poster.jpg",
       "sourceUrl": "https://drive.google.com/file/d/1mnToZQwKRkGxfZeaEQ7Xew8sRUF7EvSp/view",
-      "description": "Help reviewers find valid reports as AI makes submissions cheaper and expert triage remains costly.",
+      "description": "Participants proposed clearer program rules, a two-stage submission process, and dedicated engineering time for triage.",
       "fullRecording": true,
       "src": "assets/media/full/presentations/C7656.mp4",
       "preview": "assets/media/full/presentations/C7656-preview.mp4",
@@ -114,7 +107,7 @@ The current page, original recording transcript, historical synthesis, working n
       "transcript": "assets/media/full/presentations/C7656.txt"
     },
     "takeaway": "Cheap submissions. Expensive triage.",
-    "summary": "Help reviewers find valid reports as AI makes submissions cheaper and expert triage remains costly."
+    "summary": "Participants proposed clearer program rules, a two-stage submission process, and dedicated engineering time for triage."
   },
   "recording": {
     "group": "presentations",

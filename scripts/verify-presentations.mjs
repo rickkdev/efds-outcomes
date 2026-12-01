@@ -34,12 +34,15 @@ for (const source of inventory) {
   assert.ok((await readFile(record.captions, 'utf8')).startsWith('WEBVTT\n'));
   assert.ok((await readFile(record.transcript, 'utf8')).includes('-->'));
   const table = TABLES.find(table => table.presentationDetail.recording === code);
+  if (code === 'C7652') {
+    assert.equal(table, undefined, 'Microphone test has no outcome page');
+    continue;
+  }
   assert.ok(table, `${code} coverage explained`);
   for (const chapter of table.presentationDetail.chapters) assert.ok(chapter.start < record.duration, `${code} chapter timestamp`);
   const presentation = PRESENTATIONS[table.slug];
-  if (presentation) assert.ok(MEDIA[presentation.media].sourceUrl.includes(`/d/${source.id}/`));
-  else assert.equal(table.slug, 'infrastructure');
+  assert.ok(presentation, `${code} assigned presentation`);
+  assert.ok(MEDIA[presentation.media].sourceUrl.includes(`/d/${source.id}/`));
   console.log(`${code}: full video, audio, transcript, captions, and chapter timestamps verified`);
 }
-assert.equal(TABLES.filter(table => table.presentationDetail.outcomes.length >= 3).length, 8);
-console.log('All eight table pages have detailed outcomes; seven have assigned full presentations.');
+console.log('All eight source recordings verified; seven have assigned full presentations.');

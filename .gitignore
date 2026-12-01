@@ -8,3 +8,7 @@ __pycache__/
 .env
 .env.*
 !.env.example
+
+film/public/
+film/out/
+film/audio-filter.txt

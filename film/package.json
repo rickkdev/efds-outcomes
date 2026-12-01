@@ -1,0 +1,15 @@
+{
+  "name": "efds-aftermovie",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prerender": "python3 prepare.py",
+    "render": "remotion render src.jsx SummitFilm out/aftermovie.mp4 --public-dir=public --codec=h264 --crf=17 --concurrency=6"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  }
+}
