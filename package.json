@@ -9,6 +9,10 @@
     "media:import": "python3 scripts/import-media.py",
     "film:render": "python3 scripts/edit-aftermovie.py",
     "test:media": "python3 -m unittest discover -s scripts -p test_import_media.py -v",
-    "film:transcribe": "python3 scripts/transcribe-spoken-sources.py"
+    "film:transcribe": "python3 scripts/transcribe-spoken-sources.py",
+    "presentations:publish": "python3 scripts/publish-presentation-transcripts.py",
+    "test:presentations": "node scripts/verify-presentations.mjs",
+    "interviews:import": "python3 scripts/import-interviews.py",
+    "test:interviews": "node scripts/verify-interviews.mjs"
   }
 }

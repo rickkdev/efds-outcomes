@@ -6,9 +6,10 @@
     "bytes": 6241404537,
     "url": "https://drive.google.com/file/d/1mnToZQwKRkGxfZeaEQ7Xew8sRUF7EvSp/view?usp=drivesdk"
   },
-  "audioFormat": "Drive playback format 140 (AAC)",
-  "durationSeconds": 476.21805,
-  "model": "whisper.cpp large-v3-turbo",
+  "audioFormat": "Local original recording",
+  "durationSeconds": 476.16,
+  "model": "ggml-large-v3-turbo.bin",
+  "engine": "whisper.cpp",
   "language": "en",
   "automaticTranscript": true,
   "complete": true,
@@ -36,22 +37,22 @@
     {
       "startSeconds": 240,
       "endSeconds": 300,
-      "segments": 15
+      "segments": 9
     },
     {
       "startSeconds": 300,
       "endSeconds": 360,
-      "segments": 4
+      "segments": 3
     },
     {
       "startSeconds": 360,
       "endSeconds": 420,
-      "segments": 5
+      "segments": 6
     },
     {
       "startSeconds": 420,
-      "endSeconds": 476.21805,
-      "segments": 10
+      "endSeconds": 476.16,
+      "segments": 9
     }
   ],
   "segments": [
@@ -68,12 +69,12 @@
     {
       "startMs": 8000,
       "endMs": 12000,
-      "text": "XM compound is in AI era. So, what it is about?"
+      "text": "fixing compounding in AI era. So what it is about?"
     },
     {
       "startMs": 12000,
       "endMs": 16000,
-      "text": "Basically, we depart from this task."
+      "text": "Basically, we depart from these stats."
     },
     {
       "startMs": 16000,
@@ -88,17 +89,17 @@
     {
       "startMs": 24000,
       "endMs": 28000,
-      "text": "our properties via limited resources, via pretty"
+      "text": "compounding by limited resources, by pretty"
     },
     {
       "startMs": 28000,
       "endMs": 32000,
-      "text": "sensitive process of response, and"
+      "text": "sensitive process of response, and we"
     },
     {
       "startMs": 32000,
       "endMs": 36000,
-      "text": "we have no issue to respond timely, to respond carefully,"
+      "text": "have no issue to respond timely, to respond carefully,"
     },
     {
       "startMs": 36000,
@@ -118,42 +119,42 @@
     {
       "startMs": 48000,
       "endMs": 52000,
-      "text": "through triage. So, that's why we raised"
+      "text": "through triage. So that's why we raised"
     },
     {
       "startMs": 52000,
       "endMs": 56000,
-      "text": "this topic for today's discussion."
+      "text": "this topic for today's discussion. Following"
     },
     {
       "startMs": 56000,
       "endMs": 60000,
-      "text": "Following, the slider starts for the all-time"
+      "text": "inside the Stats for the all-time bad barons here."
     },
     {
       "startMs": 60000,
-      "endMs": 87000,
-      "text": "started from 2021. We have a decent amount of payments made. However, as you see, initially it was proclaimed that 180 words were critical, but after trying to reason about the impact, we paid three critical payments for our bounties ever."
+      "endMs": 86980,
+      "text": "started from 2021. We have a decent amount of payments made. However, as you see, initially it was proclaimed that 180 words were critical, but after trying to reason about impact, we paid three critical payments for our bounties ever."
     },
     {
-      "startMs": 87000,
-      "endMs": 114000,
-      "text": "However, we pay regularly for other securities, even goodwill payments and all this stuff. So, what's the goal? The goal is to have the most of the security that you can buy. We tried to break down this goal into two pieces. The first one is incentives alignment. So nowadays it's much cheaper to submit funding rather than proper money."
+      "startMs": 86980,
+      "endMs": 113960,
+      "text": "However, we pay regularly for other securities, even goodwill payments and all this stuff. So, what's the goal? The goal is to have the most of the security that you can buy. We try to break down this goal into two pieces. The first one is incentives alignment. So, nowadays it's much cheaper to submit funding rather than properly in the future."
     },
     {
-      "startMs": 114000,
+      "startMs": 113960,
       "endMs": 120000,
-      "text": "And this was time there."
+      "text": "So, this is a good idea."
     },
     {
       "startMs": 120000,
       "endMs": 146000,
-      "text": "The other issue is that confidence and efficiency of the process is more or less diluted by means of the same bugs, like valid, invalid, staying in the same queue, it loses the focus, same people try to survive the triage and material finding, get lost."
+      "text": "The other issue is that confidence and efficiency of the process is more or less diluted by means of the same bugs, like valid, invalid, stay in the same queue, it loses the focus, same people try to survive the triage and material finding get lost."
     },
     {
       "startMs": 146000,
       "endMs": 155000,
-      "text": "So, root calls AI made fine and cheap, deciding remain quite possible."
+      "text": "So, root calls AI made fine and cheap, deciding remain quite costly."
     },
     {
       "startMs": 155000,
@@ -163,12 +164,12 @@
     {
       "startMs": 165000,
       "endMs": 180000,
-      "text": "The first one is about making the rules legible in the call for protocols, to maintain their scopes, to align with deployed concepts, to publish the formula, how do you access the rules?"
+      "text": "The first one is about, like, making the rules legible, in the call for protocols, to maintain their scopes, to align with deployed contracts, to publish the formula, how do you assess the rules?"
     },
     {
       "startMs": 180000,
       "endMs": 187000,
-      "text": "assess impact. How do you assess severity? How do you assess payment? Keep track of records."
+      "text": "assess impact, how do you assess severity, how do you assess payment, keep track of records."
     },
     {
       "startMs": 187000,
@@ -178,7 +179,7 @@
     {
       "startMs": 192000,
       "endMs": 199000,
-      "text": "but on the other side of things, like, if you do buy them, if you report about them,"
+      "text": "but on the other side of things, like, if you do price them, if you report about them,"
     },
     {
       "startMs": 199000,
@@ -193,17 +194,17 @@
     {
       "startMs": 216000,
       "endMs": 221000,
-      "text": "like, what is the best way to make some kind of cheaper retryage."
+      "text": "like, what is the best way to make some kind of cheaper retriage."
     },
     {
       "startMs": 221000,
       "endMs": 229000,
-      "text": "So, it's a whole slide that comes, and it can basically submit tons of findings,"
+      "text": "So, suppose Whitehead comes, and you can basically submit tons of findings,"
     },
     {
       "startMs": 229000,
       "endMs": 234000,
-      "text": "trying the best across multiple protocols."
+      "text": "trying the best to work across multiple protocols."
     },
     {
       "startMs": 234000,
@@ -212,148 +213,113 @@
     },
     {
       "startMs": 240000,
-      "endMs": 244000,
-      "text": "denial of service for triage in process"
+      "endMs": 249000,
+      "text": "denial of service for the triage process, what we see might be a way forward."
     },
     {
-      "startMs": 244000,
-      "endMs": 248000,
-      "text": "what we see might be a way forward"
-    },
-    {
-      "startMs": 248000,
-      "endMs": 252000,
-      "text": "suppose we switch from"
-    },
-    {
-      "startMs": 252000,
+      "startMs": 249000,
       "endMs": 256000,
-      "text": "simple submission to two step process"
+      "text": "Suppose we switch from simple submission to two-step process."
     },
     {
       "startMs": 256000,
-      "endMs": 260000,
-      "text": "so initial retriage can basically"
-    },
-    {
-      "startMs": 260000,
       "endMs": 264000,
-      "text": "try to decide whether the submission should go through"
+      "text": "So initial retriage can basically try to decide whether the submission should go through"
     },
     {
       "startMs": 264000,
-      "endMs": 268000,
-      "text": "or if the submission looks too noisy, too low quality"
+      "endMs": 269000,
+      "text": "or if the submission looks too noisy, too low quality,"
     },
     {
-      "startMs": 268000,
-      "endMs": 272000,
-      "text": "but still instead of denying it, the way to"
-    },
-    {
-      "startMs": 272000,
+      "startMs": 269000,
       "endMs": 276000,
-      "text": "proceed is basically request some reasonable fee"
+      "text": "but still instead of denying, the way to proceed is basically request some reasonable fee."
     },
     {
       "startMs": 276000,
-      "endMs": 280000,
-      "text": "ideally this fee should be adjustable"
+      "endMs": 282000,
+      "text": "Ideally this fee should be adjustable, so based on the triage results,"
     },
     {
-      "startMs": 280000,
-      "endMs": 284000,
-      "text": "so based on the triage results, you can expect that"
-    },
-    {
-      "startMs": 284000,
+      "startMs": 282000,
       "endMs": 288000,
-      "text": "fee might be less prohibitive or more prohibitive"
+      "text": "you can expect that fee might be less prohibitive or more prohibitive,"
     },
     {
       "startMs": 288000,
-      "endMs": 292000,
-      "text": "but anyways, white hat can insist"
+      "endMs": 298000,
+      "text": "but anyways, White Hat can insist and should insist on valid submission and the easy way."
     },
     {
-      "startMs": 292000,
-      "endMs": 296000,
-      "text": "and should insist on valid submission and there is a way"
-    },
-    {
-      "startMs": 296000,
+      "startMs": 298000,
       "endMs": 300000,
-      "text": "Fix number 3"
+      "text": "example 3."
     },
     {
       "startMs": 300000,
-      "endMs": 318000,
-      "text": "that's mostly for engineering teams and protocols, previously the duty of charge was like something for specific people or guys who have like spare time or something"
+      "endMs": 321160,
+      "text": "So that's mostly for engineering teams and protocols. Previously the duty of charge was like something for specific people, for guys who have like spare time or something, nowadays it's not the case anymore."
     },
     {
-      "startMs": 318000,
-      "endMs": 328000,
-      "text": "nowadays it's not the case anymore, so when you run an engineering team you should allocate some exact amount of time"
+      "startMs": 321160,
+      "endMs": 351140,
+      "text": "So when you run an engineering team, you should allocate some exact amount of time, some exact amount of like their job duties to charge and to have this process continuous. Otherwise, like you miss this cadence of vulnerability records and like you switch to reactive mode of work, however, you should be always trying to be proactive."
     },
     {
-      "startMs": 328000,
-      "endMs": 352000,
-      "text": "their job duties to charge and to have this process continuous otherwise you miss this cadence of vulnerability records and you switch to reactive mode of work, however you should always try to be proactive"
-    },
-    {
-      "startMs": 352000,
+      "startMs": 351160,
       "endMs": 360000,
-      "text": "so who does what? 3 actors, 3 lists of items"
+      "text": "So who does what? Three actors, three lists of items."
     },
     {
       "startMs": 360000,
       "endMs": 372000,
-      "text": "Protocols, as I said, they basically need to publish that formula, publish that about reasoning, provide more transparency."
+      "text": "As I said, they basically need to publish the formula, publish the about reasoning, provide more transparency."
     },
     {
       "startMs": 372000,
-      "endMs": 384000,
-      "text": "Platforms should encourage webcasts to participate, to inform new people, implement this two-step submission,"
+      "endMs": 379000,
+      "text": "Platforms should encourage White House to participate, to inform new people."
     },
     {
-      "startMs": 384000,
+      "startMs": 379000,
       "endMs": 396000,
-      "text": "with dynamic feeds, with additional mechanisms that make the inbound flux manageable."
+      "text": "We implement this two-step submission with dynamic fields, with additional mechanisms that make the inbound flux manageable."
     },
     {
       "startMs": 396000,
-      "endMs": 406000,
-      "text": "And researchers, researchers should try to make their reports as much as close to the scope rules for that."
+      "endMs": 405000,
+      "text": "And researchers. Researchers should try to make the records as much as close to the scope rules."
     },
     {
-      "startMs": 406000,
+      "startMs": 405000,
+      "endMs": 410000,
+      "text": "And for that, once again, platforms can provide some ready-to-use skills."
+    },
+    {
+      "startMs": 410000,
       "endMs": 420000,
-      "text": "Once again, platforms can provide some ready-to-use skills, so if I want to submit a part of the library, I can pre-structure my submission"
+      "text": "So, if I want to submit a part of the Liden, I can really pre-structure my submission against skills."
     },
     {
       "startMs": 420000,
-      "endMs": 431000,
-      "text": "skills and scope requirements on that, it will get better triage, it will get better reasoning, and SLA also won't be hit."
+      "endMs": 427000,
+      "text": "and scope of wireless, so that it will get better triage, it will get better reasoning,"
     },
     {
-      "startMs": 431000,
-      "endMs": 440000,
-      "text": "So, three simple rules: show formula, rise the noise, and make triage a duty to the teams."
+      "startMs": 427000,
+      "endMs": 437000,
+      "text": "and SLA also won't be hit. So, three simple rules: show formula, prize the noise, and"
     },
     {
-      "startMs": 440000,
+      "startMs": 437000,
       "endMs": 442000,
-      "text": "That's probably it. Thank you."
+      "text": "make triage a duty with the teams. That's probably it. Thank you."
     },
     {
       "startMs": 446000,
-      "endMs": 449000,
-      "text": "Okay, that was the roundtables."
-    },
-    {
-      "startMs": 449000,
       "endMs": 453000,
-      "text": "So, I believe we still have some snacks outside."
+      "text": "Okay, that was the roundtables. So, I believe we still have some snacks outside."
     },
     {
       "startMs": 453000,
@@ -363,22 +329,22 @@
     {
       "startMs": 457000,
       "endMs": 463000,
-      "text": "I think we're trying to get the AC also down, or like, turn it off, maybe?"
-    },
-    {
-      "startMs": 463000,
-      "endMs": 464000,
-      "text": "Okay."
+      "text": "I think we're trying to get the AC also down, or like turning it off in three days."
     },
     {
       "startMs": 466000,
-      "endMs": 472000,
-      "text": "Yeah, take five minutes, grab a snack, and then afterwards we'll have the last roundtable, or just a drink,"
+      "endMs": 470000,
+      "text": "Yeah, take five minutes, grab a snack, and then afterwards we'll have the last roundtable,"
     },
     {
-      "startMs": 472000,
-      "endMs": 474220,
-      "text": "And a few people talked about our clothes."
+      "startMs": 470000,
+      "endMs": 475000,
+      "text": "or just a drink, and a few people talking about running loads."
+    },
+    {
+      "startMs": 476000,
+      "endMs": 476120,
+      "text": "Thank you."
     }
   ]
 }

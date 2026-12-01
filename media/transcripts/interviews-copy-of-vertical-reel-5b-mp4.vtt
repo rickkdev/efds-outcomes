@@ -1,34 +1,43 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.460
-With AI coming in, we have to rip off the Band-Aid, security.
+00:00:00.000 --> 00:00:03.420
+With AI coming in, we have to rip off the band-aid, security.
 
-00:00:04.000 --> 00:00:06.560
+00:00:03.800 --> 00:00:06.520
 What are your hot takes on security right now?
 
-00:00:06.660 --> 00:00:10.520
+00:00:06.620 --> 00:00:10.480
 So my hot take would be probably like following what Justin Drake said,
 
-00:00:10.580 --> 00:00:15.340
-is that you should like go in bunker mode and on your code you should like
+00:00:10.540 --> 00:00:14.540
+is that you should like go in bunker mode and on your code,
 
-00:00:15.340 --> 00:00:19.780
-formally verify everything because it's free compared to what it used to be
+00:00:14.600 --> 00:00:17.840
+you should like formally verify everything because it's free
 
-00:00:19.780 --> 00:00:24.740
-and maybe rewrite everything in Lean because it's free compared to what it used to be.
+00:00:17.840 --> 00:00:19.760
+compared to what it used to be.
 
-00:00:24.740 --> 00:00:30.700
-So that's free, but yeah, it's like two on the code on the formal application
+00:00:20.400 --> 00:00:23.000
+And maybe rewrite everything in Lean because it's free
 
-00:00:30.700 --> 00:00:34.160
-and one on the overall security and the OPSEC and everything.
+00:00:23.000 --> 00:00:24.720
+compared to what it used to be.
 
-00:00:34.500 --> 00:00:37.700
+00:00:24.940 --> 00:00:26.020
+So that's free.
+
+00:00:26.020 --> 00:00:30.680
+But yeah, it's like two on the code, on the formal application,
+
+00:00:30.840 --> 00:00:34.120
+and one on the overall security and OPSEC and everything.
+
+00:00:34.460 --> 00:00:37.680
 Formally verify all the things and write everything in Lean.
 
-00:00:37.840 --> 00:00:38.200
+00:00:37.800 --> 00:00:38.160
 Exactly.
 
-00:00:38.380 --> 00:00:38.600
+00:00:38.340 --> 00:00:38.560
 Great.

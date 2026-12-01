@@ -1,38 +1,31 @@
-[00:00:00.000 --> 00:00:03.080] What's up? I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit.
-[00:00:03.520 --> 00:00:05.800] I'm with the number one Griff in the space, Griff Green.
-[00:00:05.820 --> 00:00:08.160] That's so, you are so the number one Griff in the space.
-[00:00:08.280 --> 00:00:08.640] No, you, no you.
-[00:00:08.640 --> 00:00:09.740] I guess you go by Austin.
-[00:00:09.860 --> 00:00:10.540] Yeah, that's right.
-[00:00:10.660 --> 00:00:10.880] It's true.
-[00:00:11.220 --> 00:00:14.300] Yes, so we're talking security. We're talking defense.
-[00:00:14.740 --> 00:00:18.400] Any hot takes on security in the Web3 space and beyond?
-[00:00:18.920 --> 00:00:23.100] I think the hottest take I can take is that hot keys are a huge mistake.
-[00:00:23.100 --> 00:00:30.320] In fact, private keys in general are the worst foundation for security that I can imagine.
-[00:00:30.660 --> 00:00:37.400] It's imagine your house has a button on it that you push the button and it just the whole house explodes.
-[00:00:37.720 --> 00:00:37.840] Right.
-[00:00:38.020 --> 00:00:38.900] Anyone can push it.
-[00:00:39.020 --> 00:00:43.120] Yeah. No, no. You have the thing is the button exists, but you guard the button really well.
-[00:00:43.260 --> 00:00:43.400] Yeah.
-[00:00:43.500 --> 00:00:44.980] You know, you design the house with a button.
-[00:00:45.080 --> 00:00:45.420] But why is there a button?
-[00:00:45.580 --> 00:00:46.820] There should not be a button.
-[00:00:47.100 --> 00:00:50.080] You should put money in a vault or something.
-[00:00:50.080 --> 00:00:55.500] I mean, you can still have private keys for access control logic and things, but the private keys should not hold value.
-[00:00:55.500 --> 00:01:13.140] You need, you should have some kind of, you know, security vault that holds value with daily limits, an escape hatch location, time delays, standard things that anyone who would design a security system from scratch and from first principles would put in.
-[00:01:13.520 --> 00:01:15.740] And that should be the default for onboarding.
-[00:01:15.940 --> 00:01:20.180] But then also we need to somehow transition from where we are.
-[00:01:20.240 --> 00:01:21.300] We already have EOAs.
-[00:01:21.580 --> 00:01:27.300] So we need to find a way to transition people in mainstream wallets into vaults.
-[00:01:27.380 --> 00:01:30.460] You can do all the things that you just explained with the safe and pass keys.
-[00:01:30.700 --> 00:01:31.020] Absolutely.
-[00:01:31.260 --> 00:01:32.400] And I think it's coming, hopefully.
-[00:01:32.660 --> 00:01:36.740] I mean, in 2017, Giveth had a vault that we launched.
-[00:01:36.900 --> 00:01:39.160] Like early 2017 is a response to the DAO.
-[00:01:39.760 --> 00:01:41.440] I mean, this is easy tech.
-[00:01:41.540 --> 00:01:42.380] The tech's not the problem.
-[00:01:42.580 --> 00:01:43.780] It's user awareness.
-[00:01:44.060 --> 00:01:44.860] It's market demand.
-[00:01:45.280 --> 00:01:47.300] It's about getting people to actually care.
-[00:01:47.580 --> 00:01:49.320] So I'm happy to give that hot take.
-[00:01:49.560 --> 00:01:49.940] We care.
+[00:00:00.000 --> 00:00:03.040] What's up? I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit.
+[00:00:03.480 --> 00:00:05.760] I'm with the number one Griff in the space, Griff Green.
+[00:00:05.780 --> 00:00:08.120] You are so the number one Griff in the space.
+[00:00:08.240 --> 00:00:08.600] No, you.
+[00:00:08.600 --> 00:00:09.720] I guess you go by Austin.
+[00:00:09.840 --> 00:00:10.500] Yeah, that's right.
+[00:00:10.580 --> 00:00:10.860] It's true.
+[00:00:11.220 --> 00:00:14.260] Yes. So we're talking security. We're talking defense.
+[00:00:14.700 --> 00:00:18.340] Any hot takes on security in the Web3 space and beyond?
+[00:00:18.880 --> 00:00:23.060] I think the hottest take I can take is that hot keys are a huge mistake.
+[00:00:23.060 --> 00:00:30.280] In fact, private keys in general are the worst foundation for security that I can imagine.
+[00:00:30.700 --> 00:00:37.460] It's imagine your house has a button on it that you push the button and it just the whole house explodes.
+[00:00:37.680 --> 00:00:37.800] Right.
+[00:00:37.980 --> 00:00:38.860] Anyone can push it.
+[00:00:39.000 --> 00:00:43.100] Yeah. No, no. You have. The thing is, the button exists, but you guard the button really well.
+[00:00:43.200 --> 00:00:43.360] Yeah.
+[00:00:43.460 --> 00:00:44.960] You know, you design the house with a button.
+[00:00:45.040 --> 00:00:45.380] But why is there a button?
+[00:00:45.560 --> 00:00:46.780] There should not be a button.
+[00:00:47.080 --> 00:00:50.060] You should put money in a vault or something.
+[00:00:50.060 --> 00:00:55.480] You can still have private keys for access control logic and things, but the private key should not hold value.
+[00:00:55.780 --> 00:01:00.000] You need, you should have some kind of, you know, security vault.
+[00:01:00.000 --> 00:01:07.320] that holds value with daily limits, an escape hatch location, time delays, standard things that
+[00:01:07.320 --> 00:01:13.120] anyone who would design a security system from scratch and from first principles would put in.
+[00:01:13.520 --> 00:01:19.180] And that should be the default for onboarding. But then also we need to somehow transition from
+[00:01:19.180 --> 00:01:24.400] where we are. We already have EOAs. So we need to find a way to transition people in mainstream
+[00:01:24.400 --> 00:01:29.480] wallets into vaults. You can do all the things that you just explained with a safe
+[00:01:29.480 --> 00:01:35.700] and pass keys. Absolutely. And I think it's coming, hopefully. I mean, in 2017, Giveth had a vault
+[00:01:35.700 --> 00:01:41.840] that we launched. Like early 2017 is a response to the DAO. I mean, this is easy tech. The tech's
+[00:01:41.840 --> 00:01:46.940] not the problem. It's user awareness. It's market demand. It's about getting people to actually
+[00:01:46.940 --> 00:01:49.980] care. So I'm happy to give that hot take. We care. We care.

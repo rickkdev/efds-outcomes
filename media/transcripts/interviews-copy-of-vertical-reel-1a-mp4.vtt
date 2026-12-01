@@ -1,31 +1,31 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:04.000
+00:00:00.000 --> 00:00:03.980
 What's up? I'm Austin Griffith, and I'm here at the Ethereum Forward Defense Summit.
 
-00:00:04.500 --> 00:00:06.280
+00:00:04.460 --> 00:00:06.240
 I'm here with Michael. Michael, how you doing?
 
-00:00:06.480 --> 00:00:07.260
+00:00:06.460 --> 00:00:07.240
 I'm doing pretty good.
 
-00:00:07.360 --> 00:00:09.660
+00:00:07.320 --> 00:00:09.620
 Any hot takes on security right now?
 
-00:00:10.400 --> 00:00:16.780
+00:00:10.380 --> 00:00:16.760
 It's going to get worse, and I think that people are going to have to focus a lot on the off-chain infrastructure first
 
-00:00:16.780 --> 00:00:20.200
+00:00:16.760 --> 00:00:20.160
 before focusing on on-chain, just because as soon as you go cross-chain, you're going to need that as well.
 
-00:00:20.260 --> 00:00:24.860
+00:00:20.220 --> 00:00:24.820
 So I've been kind of pushing that narrative of, I love account abstraction and everything I could bring,
 
-00:00:24.960 --> 00:00:28.340
+00:00:24.940 --> 00:00:28.300
 but off-chain infrastructure is where we're likely going to start with the majority of users.
 
-00:00:28.340 --> 00:00:31.060
+00:00:28.300 --> 00:00:31.000
 - The Web 2 hacks rather than the Web 3 hacks.
 
-00:00:31.060 --> 00:00:31.765
+00:00:31.000 --> 00:00:31.700
 - Exactly.

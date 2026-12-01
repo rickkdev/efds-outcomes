@@ -6,16 +6,17 @@
     "bytes": 224092529,
     "url": "https://drive.google.com/file/d/1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ/view?usp=drivesdk"
   },
-  "audioFormat": "Drive playback format 140 (AAC)",
-  "durationSeconds": 29.373243,
-  "model": "whisper.cpp large-v3-turbo",
+  "audioFormat": "Local original recording",
+  "durationSeconds": 29.333333,
+  "model": "ggml-large-v3-turbo.bin",
+  "engine": "whisper.cpp",
   "language": "en",
   "automaticTranscript": true,
   "complete": true,
   "chunks": [
     {
       "startSeconds": 0,
-      "endSeconds": 29.373243,
+      "endSeconds": 29.333333,
       "segments": 9
     }
   ],
@@ -52,17 +53,17 @@
     },
     {
       "startMs": 19040,
-      "endMs": 23280,
+      "endMs": 23360,
       "text": "but there's no verification at the account level of having policies at that level yet."
     },
     {
-      "startMs": 23280,
-      "endMs": 25040,
+      "startMs": 23360,
+      "endMs": 25120,
       "text": "So I think we need frame transactions,"
     },
     {
-      "startMs": 25040,
-      "endMs": 29360,
+      "startMs": 25120,
+      "endMs": 29320,
       "text": "but also still more to get account-level spending policies actually implemented on EOS."
     }
   ]

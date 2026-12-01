@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "sources": {
+    "17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM": {
+      "source_id": "17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 1A.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-1A.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-1A-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-1A-preview.mp4"
+      },
+      "start": 0,
+      "duration": 31.708333,
+      "source_has_audio": true,
+      "fingerprint": "2cb990e488a1a53480cd6df5d6b8e4d023accd90570c792cc69dfa0fb0d14221",
+      "status": "ready",
+      "sha256": {
+        "video": "238903dbd94538736ffee3083e7143884a2ed2db5ff267f1cc4a7036e937c2cf",
+        "poster": "e679148eb43a71835ad61f1857695b9308e7aee7d8f193cc1c2696cb148026cd",
+        "preview": "2269cad43926814478cc6408e6f94fb41e8073cd077a276f28955e6616079e12"
+      },
+      "bytes": {
+        "video": 3103466,
+        "poster": 51591,
+        "preview": 535703
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-1A.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-1A.txt",
+      "originalSha256": "aca8dd5c513ebf6e7475c3512d345e9ba14b83f1375a3103e961e4159cbd9c14",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-002.zip",
+        "member": "Interviews/Vertical reel 1A.mp4",
+        "bytes": 242691091
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 10.9
+    },
+    "1dNQwZHXoRWeVt7Zpdc8sC2LTKCD9rPcV": {
+      "source_id": "1dNQwZHXoRWeVt7Zpdc8sC2LTKCD9rPcV",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 1B.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-1B.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-1B-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-1B-preview.mp4"
+      },
+      "start": 0,
+      "duration": 75.75,
+      "source_has_audio": true,
+      "fingerprint": "643e90589f3fb749da143dd2fbd548a0ed048af3a35e6fab4b57279a9920798d",
+      "status": "ready",
+      "sha256": {
+        "video": "57f0adaeb955bace34698a9cec009f924a2e9c463ddd0c057d1293188e16403c",
+        "poster": "c59f49984ad432b6083e721e79903356c6725d52c30e6b6b2ed118d392e4f4e4",
+        "preview": "3a9b92fc23bcb76bede87039c71f83ce1fb00199bbb81ef7e90e290ff1f17352"
+      },
+      "bytes": {
+        "video": 7901445,
+        "poster": 51555,
+        "preview": 353854
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-1B.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-1B.txt",
+      "originalSha256": "e8bfb7e5d4b362ae5697e0bc2ee26656b9ad2d1a6c25b58823c773b71a0a30e1",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-003.zip",
+        "member": "Interviews/Vertical reel 1B.mp4",
+        "bytes": 577128824
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 51.5
+    },
+    "1ieqJqN9pfGFzQFAW2TE5X3WFJ1sHlgQ5": {
+      "source_id": "1ieqJqN9pfGFzQFAW2TE5X3WFJ1sHlgQ5",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 2.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-2.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-2-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-2-preview.mp4"
+      },
+      "start": 0,
+      "duration": 44.416667,
+      "source_has_audio": true,
+      "fingerprint": "0dd76d30caa2d229ff3769ed0f7a9ace2bca54bf418859df6730c57187f3c167",
+      "status": "ready",
+      "sha256": {
+        "video": "a2c6c7366fbfdad2c21074682c19fa3d4b949778478518ccfc8c2941658ed137",
+        "poster": "a3b43180e90a66fe7def2a7db22d4c8ebb96739e1edf5e5cc3c3c61b9161001e",
+        "preview": "9c3eb11d2a3ad45ec1ac031901e2eeb8efba93f66c09dfd2ae4c376842b25670"
+      },
+      "bytes": {
+        "video": 3818708,
+        "poster": 37758,
+        "preview": 453058
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-2.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-2.txt",
+      "originalSha256": "5e10694f6fb52885110700c4b1e7049463ea9a736935ee0c5d6e43e86c72a796",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-003.zip",
+        "member": "Interviews/Vertical reel 2.mp4",
+        "bytes": 338535166
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 24.5
+    },
+    "1O9aWLmlGpWCA3xvOeSHOSwdl9Ao5ARf7": {
+      "source_id": "1O9aWLmlGpWCA3xvOeSHOSwdl9Ao5ARf7",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 3A.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-3A.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-3A-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-3A-preview.mp4"
+      },
+      "start": 0,
+      "duration": 33.958333,
+      "source_has_audio": true,
+      "fingerprint": "4570216b12a3fb24777aecf3705cc7a15c5c4ae0cb8c3516a99c2b2767bd9a3b",
+      "status": "ready",
+      "sha256": {
+        "video": "519fc8fff31c6b4ffa1d4331bc0d93424d0e51f2599477c0e62675dbfc17b06f",
+        "poster": "91907a49488785254de9b8b53afaf98bbb1255f41798d27aceb871f5c2f3b044",
+        "preview": "4d7d6313da2ee9db4da183ac72fc398c45cdc6f4c9ace12554de7e2c6bd92465"
+      },
+      "bytes": {
+        "video": 3137813,
+        "poster": 39748,
+        "preview": 484484
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-3A.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-3A.txt",
+      "originalSha256": "2b29df3644af628ebac1a22cf19d03b843fa5f7f9a2bc97d22fe98f7b9d1fee8",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-003.zip",
+        "member": "Interviews/Vertical reel 3A.mp4",
+        "bytes": 257564768
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 27.7
+    },
+    "1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ": {
+      "source_id": "1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 3B.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-3B.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-3B-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-3B-preview.mp4"
+      },
+      "start": 0,
+      "duration": 29.333333,
+      "source_has_audio": true,
+      "fingerprint": "ff6acd7486a2286c43fdd2d985d6e6d1a6ee73edf0ecb7a180d85a5c9b7e8993",
+      "status": "ready",
+      "sha256": {
+        "video": "bddc10752561ad9a81cb2b4c966eb2c74ed9ac99bdb3636904e262e817016427",
+        "poster": "cd4d14ad07bab081731c91b3e493979a4fe16ec6f5a79a52e2f55f9481211d3c",
+        "preview": "ff27400f8909533b5408f072961aec2f24ad6fd0e83c0a1a2905fae104d057d1"
+      },
+      "bytes": {
+        "video": 2354860,
+        "poster": 55742,
+        "preview": 318550
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-3B.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-3B.txt",
+      "originalSha256": "76986581aeb12bdf7b53f3857eebc693b56635547720373a16caaa52806cae4f",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-001.zip",
+        "member": "Interviews/Vertical reel 3B.mp4",
+        "bytes": 224092529
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 23.8
+    },
+    "1PDQmE-dL8FTXp4u80vUplFbRvLSCbenk": {
+      "source_id": "1PDQmE-dL8FTXp4u80vUplFbRvLSCbenk",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 4.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-4.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-4-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-4-preview.mp4"
+      },
+      "start": 0,
+      "duration": 78.125,
+      "source_has_audio": true,
+      "fingerprint": "86b6b7d26b2824fb11d480cb775f1f7d63c2eac76004390d75e94311c6b29992",
+      "status": "ready",
+      "sha256": {
+        "video": "624a09441421c990041b65cd21671903614ae52ef65fa70682d8cb751323f321",
+        "poster": "1612e2cc864566b8961ad6e85af7f6c7e8ecc3b8741712f1b27c21f6fb81dc8a",
+        "preview": "0c55a7b29deb40031c33f75f30e795d461497c65684a75eb2044ea81bc7dcb67"
+      },
+      "bytes": {
+        "video": 6444178,
+        "poster": 43663,
+        "preview": 594679
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-4.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-4.txt",
+      "originalSha256": "3a8459c9b93656fc7f3c5873b810b036c889352608b4c2972b694c92e263918f",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-004.zip",
+        "member": "Interviews/Vertical reel 4.mp4",
+        "bytes": 596174309
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 27.7
+    },
+    "1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi": {
+      "source_id": "1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 5A.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-5A.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-5A-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-5A-preview.mp4"
+      },
+      "start": 0,
+      "duration": 58.791667,
+      "source_has_audio": true,
+      "fingerprint": "4ef4d4789251e58e3dc4649c37a846d5f515ef50628df7e378b732781d6dae3e",
+      "status": "ready",
+      "sha256": {
+        "video": "984133e3f2f4c6a3868dee0c6c0f10cf2b72030874e12c2ae26f243442c4bc3c",
+        "poster": "d658855a4564c2d257e90e130dac7c23a3cab12629a77699f57d55d51ab60ef2",
+        "preview": "d12bc7e30172e859e21d7208cc11815cc2dad71a7d5ea41030741f77aa531af3"
+      },
+      "bytes": {
+        "video": 5225353,
+        "poster": 40726,
+        "preview": 521981
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-5A.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-5A.txt",
+      "originalSha256": "84572348f991b14bc93cbca769ff421b576c2e8ba4ebe8dcc62ec6a2ff993e55",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-001.zip",
+        "member": "Interviews/Vertical reel 5A.mp4",
+        "bytes": 448576379
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 18.3
+    },
+    "1zZ5XpWd58Ijtu52SgcaYgV14QXFloZJP": {
+      "source_id": "1zZ5XpWd58Ijtu52SgcaYgV14QXFloZJP",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 5B.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-5B.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-5B-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-5B-preview.mp4"
+      },
+      "start": 0,
+      "duration": 38.875,
+      "source_has_audio": true,
+      "fingerprint": "fb0975b907be9617a7552022b79f4907417b2b345eded63ddeaa18121ce86c50",
+      "status": "ready",
+      "sha256": {
+        "video": "f7d50fe9c063a8d9c983481df40c60149c6ab39a58d6330c5e089192591c911c",
+        "poster": "3cc2c6e24eed9cde4a9f093322f0a82db170bfb54875cfc9798bd0b8beec1316",
+        "preview": "6baff26d5289bc02afef20e4df957aa776c1134ecece5194729288b35faf36e2"
+      },
+      "bytes": {
+        "video": 3504895,
+        "poster": 38764,
+        "preview": 498641
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-5B.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-5B.txt",
+      "originalSha256": "ad94de335e36927663a465c75c63b2fe61cea0b1d455b2f010dad7782d120401",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-002.zip",
+        "member": "Interviews/Vertical reel 5B.mp4",
+        "bytes": 296721833
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 11.0
+    },
+    "1ciMVdKLICdU_Ya5rXsS0mQxJwn_KFcCo": {
+      "source_id": "1ciMVdKLICdU_Ya5rXsS0mQxJwn_KFcCo",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 6.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-6.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-6-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-6-preview.mp4"
+      },
+      "start": 0,
+      "duration": 79.5,
+      "source_has_audio": true,
+      "fingerprint": "43e6e041dc259afb640025c06e89410b5673b3fadd4269815788e85e2df2b8fd",
+      "status": "ready",
+      "sha256": {
+        "video": "bd0156cb695f63c49dfee20f415c13455c022bbea3674526f32117bac5d6edf3",
+        "poster": "f98359d1d26c7304ae7e45662cf5f7d0216e0fc3cefbc0ef5960b59388df4f4a",
+        "preview": "206e0ad62e17712ce215101d30f3d40973f3f727a93c9c7f86535d4dcf456a20"
+      },
+      "bytes": {
+        "video": 6411767,
+        "poster": 46294,
+        "preview": 499312
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-6.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-6.txt",
+      "originalSha256": "cce9bcb8800b773c30d685721140d5f08038ac73db77a8cec34955e263b5c36d",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-002.zip",
+        "member": "Interviews/Vertical reel 6.mp4",
+        "bytes": 607442566
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 53.2
+    },
+    "17h1ZvtMH6yLOaF8ZDaPEfqR4Hxcyumb0": {
+      "source_id": "17h1ZvtMH6yLOaF8ZDaPEfqR4Hxcyumb0",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 7A.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-7A.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-7A-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-7A-preview.mp4"
+      },
+      "start": 0,
+      "duration": 74.25,
+      "source_has_audio": true,
+      "fingerprint": "1e53111100ba1d99654f9b2e095518ee2a694b1b213e00e8d5e4ff7c6f6f9416",
+      "status": "ready",
+      "sha256": {
+        "video": "1039eeaf630ce582ca4a96ef75e4961e423ce6fb95f4bacabf2743dc0bcdb4fe",
+        "poster": "193b08bde9b9a88921335f10132725f8106ca50b4132178d66f392e6efd1d03d",
+        "preview": "0d3cba39c0742dc3a7e15db1729ba2be3ef63d48efcee511485e919d3c9eca69"
+      },
+      "bytes": {
+        "video": 5225290,
+        "poster": 43146,
+        "preview": 476107
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-7A.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-7A.txt",
+      "originalSha256": "ff463b9900e2e395d11502c9b501295fd248fce4fe5ccfe888678a8c10dcbcba",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-003.zip",
+        "member": "Interviews/Vertical reel 7A.mp4",
+        "bytes": 566523622
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 35.3
+    },
+    "1kAeK7ccKJEmk2vJJqhiu1e_noOD1ce0V": {
+      "source_id": "1kAeK7ccKJEmk2vJJqhiu1e_noOD1ce0V",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 7B.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-7B.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-7B-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-7B-preview.mp4"
+      },
+      "start": 0,
+      "duration": 71.5,
+      "source_has_audio": true,
+      "fingerprint": "a9b9c75f2c9919e9ac04c62594c5445d1eb75434759c9d515188428d4d76a452",
+      "status": "ready",
+      "sha256": {
+        "video": "cf0770f48dfe9f98b99bb49516df094fe8893f26c2d0e94b44c15c27af02b1a1",
+        "poster": "3a256b7051923e1f93ab38a542b1e2a5b482667a0262d593ee337450aaaef6cd",
+        "preview": "47ad894bd8b4081a1ff2235dda5aa405f11aa7c8a491348dd0be1a2ae3ff5329"
+      },
+      "bytes": {
+        "video": 5411297,
+        "poster": 42817,
+        "preview": 397162
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-7B.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-7B.txt",
+      "originalSha256": "5582aff726e3768b643fd05f3cfc78a8a326574f42bd607107e1fb2683d77026",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-001.zip",
+        "member": "Interviews/Vertical reel 7B.mp4",
+        "bytes": 547150656
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 27.9
+    },
+    "1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6": {
+      "source_id": "1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 8A.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-8A.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-8A-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-8A-preview.mp4"
+      },
+      "start": 0,
+      "duration": 47.166667,
+      "source_has_audio": true,
+      "fingerprint": "be6b18216abf99c02beb57e8ad50117be37680ddc68e093c0e9170f746a7dff6",
+      "status": "ready",
+      "sha256": {
+        "video": "ff31ebd10cbfa39dcce91278c5ab142e2405a90c1f6f197c476ef36b871eab7f",
+        "poster": "f10ad361922fe41d7b4ccde814ab22a5559bd0eb3e4fcd9d2237657ad3f928fb",
+        "preview": "b61c1af4d9bebe360f7c99be3cfcf991bf7f14f64651b97eb5cadfa15cf095c0"
+      },
+      "bytes": {
+        "video": 4270523,
+        "poster": 40216,
+        "preview": 476978
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-8A.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-8A.txt",
+      "originalSha256": "10ad2dd66bb1faf6b54ec7ba0be2e58d16e2b45effc0851000683cbd3373ab66",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-002.zip",
+        "member": "Interviews/Vertical reel 8A.mp4",
+        "bytes": 361310428
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 41.3
+    },
+    "1PqfWc05tKmS09XnNVQ9_SiUE_66bplPz": {
+      "source_id": "1PqfWc05tKmS09XnNVQ9_SiUE_66bplPz",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 8B.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-8B.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-8B-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-8B-preview.mp4"
+      },
+      "start": 0,
+      "duration": 80.416667,
+      "source_has_audio": true,
+      "fingerprint": "2413869af6584a4daeaf6c193008e27ffd4afdc863ea8b3cb034c225044f24df",
+      "status": "ready",
+      "sha256": {
+        "video": "cd05b3410ca3decf6b44f082186d3edf2931fc0d6a8cadcde5fa49ccf4d8a619",
+        "poster": "7c0a505bd2bcd42c60544e1e8737b866a9cb953fcc73bfdb5edf3b415c63aed1",
+        "preview": "015bc78369c3c4867c865f1c99d187c3cec93fb6dbfbb5ec869efa3932fb0ff4"
+      },
+      "bytes": {
+        "video": 7541533,
+        "poster": 41417,
+        "preview": 412868
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-8B.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-8B.txt",
+      "originalSha256": "0ecffc942ac5a697b3fffd7d97dcd65388a3d8cedd9000516d1fb9f5f7deaabf",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-002.zip",
+        "member": "Interviews/Vertical reel 8B.mp4",
+        "bytes": 615444134
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 13.7
+    },
+    "1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk": {
+      "source_id": "1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 9.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-9.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-9-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-9-preview.mp4"
+      },
+      "start": 0,
+      "duration": 110.208333,
+      "source_has_audio": true,
+      "fingerprint": "9a01ef48f51e8df5cc1c5d2f1193c8da1db9bbd1e1ccc9643175634462ab01f0",
+      "status": "ready",
+      "sha256": {
+        "video": "edf7512a88c650cd434a3f9d982741326e92aabd9ff04ad60eb08ff72c112e5c",
+        "poster": "10ea022441f789f25d7af606620c1b8c04fce2b6b41dbc2ccbf9460648ea5a28",
+        "preview": "9f466676995fe8d576ae30e388ea88ac98f574307b107e61b08046cb925bf6c2"
+      },
+      "bytes": {
+        "video": 10355523,
+        "poster": 40211,
+        "preview": 479996
+      },
+      "captions": "assets/media/full/interviews/Vertical-reel-9.vtt",
+      "transcript": "assets/media/full/interviews/Vertical-reel-9.txt",
+      "originalSha256": "46554f6847b960247a43c60cfd7f6ea6b674118182698f3d94e756945287b088",
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-001.zip",
+        "member": "Interviews/Vertical reel 9.mp4",
+        "bytes": 842310932
+      },
+      "transcriptEngine": "whisper.cpp",
+      "transcriptModel": "ggml-large-v3-turbo.bin",
+      "posterAt": 19.4
+    }
+  }
+}

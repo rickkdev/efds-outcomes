@@ -1,65 +1,58 @@
 [00:00:00.000 --> 00:00:04.000] Yes, that's it. Thank you for coming.
 [00:00:04.000 --> 00:00:08.000] Last but not least,
-[00:00:08.000 --> 00:00:12.000] XM compound is in AI era. So, what it is about?
-[00:00:12.000 --> 00:00:16.000] Basically, we depart from this task.
+[00:00:08.000 --> 00:00:12.000] fixing compounding in AI era. So what it is about?
+[00:00:12.000 --> 00:00:16.000] Basically, we depart from these stats.
 [00:00:16.000 --> 00:00:20.000] Every protocol should have seen this
 [00:00:20.000 --> 00:00:24.000] during the past years. Initially, we were paying attention to
-[00:00:24.000 --> 00:00:28.000] our properties via limited resources, via pretty
-[00:00:28.000 --> 00:00:32.000] sensitive process of response, and
-[00:00:32.000 --> 00:00:36.000] we have no issue to respond timely, to respond carefully,
+[00:00:24.000 --> 00:00:28.000] compounding by limited resources, by pretty
+[00:00:28.000 --> 00:00:32.000] sensitive process of response, and we
+[00:00:32.000 --> 00:00:36.000] have no issue to respond timely, to respond carefully,
 [00:00:36.000 --> 00:00:40.000] to respond to every kind of submission that we have.
 [00:00:40.000 --> 00:00:44.000] But starting from 2025, the landscape started to change.
 [00:00:44.000 --> 00:00:48.000] Many protocols should have been drawn
-[00:00:48.000 --> 00:00:52.000] through triage. So, that's why we raised
-[00:00:52.000 --> 00:00:56.000] this topic for today's discussion.
-[00:00:56.000 --> 00:01:00.000] Following, the slider starts for the all-time
-[00:01:00.000 --> 00:01:27.000] started from 2021. We have a decent amount of payments made. However, as you see, initially it was proclaimed that 180 words were critical, but after trying to reason about the impact, we paid three critical payments for our bounties ever.
-[00:01:27.000 --> 00:01:54.000] However, we pay regularly for other securities, even goodwill payments and all this stuff. So, what's the goal? The goal is to have the most of the security that you can buy. We tried to break down this goal into two pieces. The first one is incentives alignment. So nowadays it's much cheaper to submit funding rather than proper money.
-[00:01:54.000 --> 00:02:00.000] And this was time there.
-[00:02:00.000 --> 00:02:26.000] The other issue is that confidence and efficiency of the process is more or less diluted by means of the same bugs, like valid, invalid, staying in the same queue, it loses the focus, same people try to survive the triage and material finding, get lost.
-[00:02:26.000 --> 00:02:35.000] So, root calls AI made fine and cheap, deciding remain quite possible.
+[00:00:48.000 --> 00:00:52.000] through triage. So that's why we raised
+[00:00:52.000 --> 00:00:56.000] this topic for today's discussion. Following
+[00:00:56.000 --> 00:01:00.000] inside the Stats for the all-time bad barons here.
+[00:01:00.000 --> 00:01:26.980] started from 2021. We have a decent amount of payments made. However, as you see, initially it was proclaimed that 180 words were critical, but after trying to reason about impact, we paid three critical payments for our bounties ever.
+[00:01:26.980 --> 00:01:53.960] However, we pay regularly for other securities, even goodwill payments and all this stuff. So, what's the goal? The goal is to have the most of the security that you can buy. We try to break down this goal into two pieces. The first one is incentives alignment. So, nowadays it's much cheaper to submit funding rather than properly in the future.
+[00:01:53.960 --> 00:02:00.000] So, this is a good idea.
+[00:02:00.000 --> 00:02:26.000] The other issue is that confidence and efficiency of the process is more or less diluted by means of the same bugs, like valid, invalid, stay in the same queue, it loses the focus, same people try to survive the triage and material finding get lost.
+[00:02:26.000 --> 00:02:35.000] So, root calls AI made fine and cheap, deciding remain quite costly.
 [00:02:35.000 --> 00:02:45.000] So, let's jump to the fixes that we found within the table. Thank you folks for your ideas and inspiration.
-[00:02:45.000 --> 00:03:00.000] The first one is about making the rules legible in the call for protocols, to maintain their scopes, to align with deployed concepts, to publish the formula, how do you access the rules?
-[00:03:00.000 --> 00:03:07.000] assess impact. How do you assess severity? How do you assess payment? Keep track of records.
+[00:02:45.000 --> 00:03:00.000] The first one is about, like, making the rules legible, in the call for protocols, to maintain their scopes, to align with deployed contracts, to publish the formula, how do you assess the rules?
+[00:03:00.000 --> 00:03:07.000] assess impact, how do you assess severity, how do you assess payment, keep track of records.
 [00:03:07.000 --> 00:03:12.000] I mean, on one side, it's pretty scary to say that you have abilities, you need to price them,
-[00:03:12.000 --> 00:03:19.000] but on the other side of things, like, if you do buy them, if you report about them,
+[00:03:12.000 --> 00:03:19.000] but on the other side of things, like, if you do price them, if you report about them,
 [00:03:19.000 --> 00:03:25.000] it creates better runway for your protocol, for your trust with your customer.
 [00:03:25.000 --> 00:03:36.000] The next thing is, like, price the noise, so that nowadays many platforms still try to figure,
-[00:03:36.000 --> 00:03:41.000] like, what is the best way to make some kind of cheaper retryage.
-[00:03:41.000 --> 00:03:49.000] So, it's a whole slide that comes, and it can basically submit tons of findings,
-[00:03:49.000 --> 00:03:54.000] trying the best across multiple protocols.
+[00:03:36.000 --> 00:03:41.000] like, what is the best way to make some kind of cheaper retriage.
+[00:03:41.000 --> 00:03:49.000] So, suppose Whitehead comes, and you can basically submit tons of findings,
+[00:03:49.000 --> 00:03:54.000] trying the best to work across multiple protocols.
 [00:03:54.000 --> 00:04:00.000] And after that, we see the DOS.
-[00:04:00.000 --> 00:04:04.000] denial of service for triage in process
-[00:04:04.000 --> 00:04:08.000] what we see might be a way forward
-[00:04:08.000 --> 00:04:12.000] suppose we switch from
-[00:04:12.000 --> 00:04:16.000] simple submission to two step process
-[00:04:16.000 --> 00:04:20.000] so initial retriage can basically
-[00:04:20.000 --> 00:04:24.000] try to decide whether the submission should go through
-[00:04:24.000 --> 00:04:28.000] or if the submission looks too noisy, too low quality
-[00:04:28.000 --> 00:04:32.000] but still instead of denying it, the way to
-[00:04:32.000 --> 00:04:36.000] proceed is basically request some reasonable fee
-[00:04:36.000 --> 00:04:40.000] ideally this fee should be adjustable
-[00:04:40.000 --> 00:04:44.000] so based on the triage results, you can expect that
-[00:04:44.000 --> 00:04:48.000] fee might be less prohibitive or more prohibitive
-[00:04:48.000 --> 00:04:52.000] but anyways, white hat can insist
-[00:04:52.000 --> 00:04:56.000] and should insist on valid submission and there is a way
-[00:04:56.000 --> 00:05:00.000] Fix number 3
-[00:05:00.000 --> 00:05:18.000] that's mostly for engineering teams and protocols, previously the duty of charge was like something for specific people or guys who have like spare time or something
-[00:05:18.000 --> 00:05:28.000] nowadays it's not the case anymore, so when you run an engineering team you should allocate some exact amount of time
-[00:05:28.000 --> 00:05:52.000] their job duties to charge and to have this process continuous otherwise you miss this cadence of vulnerability records and you switch to reactive mode of work, however you should always try to be proactive
-[00:05:52.000 --> 00:06:00.000] so who does what? 3 actors, 3 lists of items
-[00:06:00.000 --> 00:06:12.000] Protocols, as I said, they basically need to publish that formula, publish that about reasoning, provide more transparency.
-[00:06:12.000 --> 00:06:24.000] Platforms should encourage webcasts to participate, to inform new people, implement this two-step submission,
-[00:06:24.000 --> 00:06:36.000] with dynamic feeds, with additional mechanisms that make the inbound flux manageable.
-[00:06:36.000 --> 00:06:46.000] And researchers, researchers should try to make their reports as much as close to the scope rules for that.
-[00:06:46.000 --> 00:07:00.000] Once again, platforms can provide some ready-to-use skills, so if I want to submit a part of the library, I can pre-structure my submission
-[00:07:00.000 --> 00:07:11.000] skills and scope requirements on that, it will get better triage, it will get better reasoning, and SLA also won't be hit.
-[00:07:11.000 --> 00:07:20.000] So, three simple rules: show formula, rise the noise, and make triage a duty to the teams.
-[00:07:20.000 --> 00:07:22.000] That's probably it. Thank you.
-[00:07:26.000 --> 00:07:29.000] Okay, that was the roundtables.
-[00:07:29.000 --> 00:07:33.000] So, I believe we still have some snacks outside.
+[00:04:00.000 --> 00:04:09.000] denial of service for the triage process, what we see might be a way forward.
+[00:04:09.000 --> 00:04:16.000] Suppose we switch from simple submission to two-step process.
+[00:04:16.000 --> 00:04:24.000] So initial retriage can basically try to decide whether the submission should go through
+[00:04:24.000 --> 00:04:29.000] or if the submission looks too noisy, too low quality,
+[00:04:29.000 --> 00:04:36.000] but still instead of denying, the way to proceed is basically request some reasonable fee.
+[00:04:36.000 --> 00:04:42.000] Ideally this fee should be adjustable, so based on the triage results,
+[00:04:42.000 --> 00:04:48.000] you can expect that fee might be less prohibitive or more prohibitive,
+[00:04:48.000 --> 00:04:58.000] but anyways, White Hat can insist and should insist on valid submission and the easy way.
+[00:04:58.000 --> 00:05:00.000] example 3.
+[00:05:00.000 --> 00:05:21.160] So that's mostly for engineering teams and protocols. Previously the duty of charge was like something for specific people, for guys who have like spare time or something, nowadays it's not the case anymore.
+[00:05:21.160 --> 00:05:51.140] So when you run an engineering team, you should allocate some exact amount of time, some exact amount of like their job duties to charge and to have this process continuous. Otherwise, like you miss this cadence of vulnerability records and like you switch to reactive mode of work, however, you should be always trying to be proactive.
+[00:05:51.160 --> 00:06:00.000] So who does what? Three actors, three lists of items.
+[00:06:00.000 --> 00:06:12.000] As I said, they basically need to publish the formula, publish the about reasoning, provide more transparency.
+[00:06:12.000 --> 00:06:19.000] Platforms should encourage White House to participate, to inform new people.
+[00:06:19.000 --> 00:06:36.000] We implement this two-step submission with dynamic fields, with additional mechanisms that make the inbound flux manageable.
+[00:06:36.000 --> 00:06:45.000] And researchers. Researchers should try to make the records as much as close to the scope rules.
+[00:06:45.000 --> 00:06:50.000] And for that, once again, platforms can provide some ready-to-use skills.
+[00:06:50.000 --> 00:07:00.000] So, if I want to submit a part of the Liden, I can really pre-structure my submission against skills.
+[00:07:00.000 --> 00:07:07.000] and scope of wireless, so that it will get better triage, it will get better reasoning,
+[00:07:07.000 --> 00:07:17.000] and SLA also won't be hit. So, three simple rules: show formula, prize the noise, and
+[00:07:17.000 --> 00:07:22.000] make triage a duty with the teams. That's probably it. Thank you.
+[00:07:26.000 --> 00:07:33.000] Okay, that was the roundtables. So, I believe we still have some snacks outside.
 [00:07:33.000 --> 00:07:37.000] I know it's also freezing a bit, so you guys can go outside and open it up again.
-[00:07:37.000 --> 00:07:43.000] I think we're trying to get the AC also down, or like, turn it off, maybe?
-[00:07:43.000 --> 00:07:44.000] Okay.
-[00:07:46.000 --> 00:07:52.000] Yeah, take five minutes, grab a snack, and then afterwards we'll have the last roundtable, or just a drink,
-[00:07:52.000 --> 00:07:54.220] And a few people talked about our clothes.
+[00:07:37.000 --> 00:07:43.000] I think we're trying to get the AC also down, or like turning it off in three days.
+[00:07:46.000 --> 00:07:50.000] Yeah, take five minutes, grab a snack, and then afterwards we'll have the last roundtable,
+[00:07:50.000 --> 00:07:55.000] or just a drink, and a few people talking about running loads.
+[00:07:56.000 --> 00:07:56.120] Thank you.

@@ -6,108 +6,109 @@
     "bytes": 448576379,
     "url": "https://drive.google.com/file/d/1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi/view?usp=drivesdk"
   },
-  "audioFormat": "Drive playback format 140 (AAC)",
-  "durationSeconds": 58.839365,
-  "model": "whisper.cpp large-v3-turbo",
+  "audioFormat": "Local original recording",
+  "durationSeconds": 58.791667,
+  "model": "ggml-large-v3-turbo.bin",
+  "engine": "whisper.cpp",
   "language": "en",
   "automaticTranscript": true,
   "complete": true,
   "chunks": [
     {
       "startSeconds": 0,
-      "endSeconds": 58.839365,
+      "endSeconds": 58.791667,
       "segments": 18
     }
   ],
   "segments": [
     {
       "startMs": 40,
-      "endMs": 3180,
+      "endMs": 3140,
       "text": "What's up? I'm Austin Griffith. We're at the Ethereum Forward Defense Summit."
     },
     {
-      "startMs": 3520,
-      "endMs": 6080,
+      "startMs": 3480,
+      "endMs": 6040,
       "text": "I'm here with Ben from Verity."
     },
     {
-      "startMs": 6180,
-      "endMs": 8920,
+      "startMs": 6160,
+      "endMs": 8900,
       "text": "How's it going? What table? Were you at the formal verification table in there?"
     },
     {
       "startMs": 8940,
-      "endMs": 9580,
+      "endMs": 9540,
       "text": "Yes, of course."
     },
     {
-      "startMs": 10000,
-      "endMs": 16580,
+      "startMs": 9980,
+      "endMs": 16540,
       "text": "Formal verification could be our last line of defense in terms of combating AI and creating asymmetric defenses."
     },
     {
-      "startMs": 16740,
-      "endMs": 17240,
+      "startMs": 16700,
+      "endMs": 17200,
       "text": "Is that true?"
     },
     {
-      "startMs": 17840,
-      "endMs": 22760,
+      "startMs": 17820,
+      "endMs": 22720,
       "text": "I would say that there's many lines of defense, but the first line of defense should be at the code level."
     },
     {
-      "startMs": 22900,
-      "endMs": 24540,
+      "startMs": 22860,
+      "endMs": 24520,
       "text": "Make sure you have no bugs at the code level."
     },
     {
-      "startMs": 25360,
-      "endMs": 28280,
+      "startMs": 25340,
+      "endMs": 28240,
       "text": "And formal verification is, to me, the best weapon we have to do that."
     },
     {
-      "startMs": 28420,
-      "endMs": 32280,
+      "startMs": 28380,
+      "endMs": 32240,
       "text": "Great. And what kinds of things are you discovering in there at the formal verification table?"
     },
     {
-      "startMs": 32440,
-      "endMs": 33420,
+      "startMs": 32400,
+      "endMs": 33380,
       "text": "How is the discussion going?"
     },
     {
-      "startMs": 33560,
-      "endMs": 39560,
+      "startMs": 33520,
+      "endMs": 39520,
       "text": "I think for us, it's more a way to understand people that do not use formal verification so much,"
     },
     {
-      "startMs": 39940,
-      "endMs": 41220,
+      "startMs": 39900,
+      "endMs": 41180,
       "text": "to understand where they're at."
     },
     {
-      "startMs": 41680,
-      "endMs": 43720,
+      "startMs": 41620,
+      "endMs": 43680,
       "text": "In general, they heard about it on X."
     },
     {
-      "startMs": 44520,
-      "endMs": 46860,
+      "startMs": 44480,
+      "endMs": 46840,
       "text": "They don't really understand where it is."
     },
     {
-      "startMs": 46940,
-      "endMs": 49840,
+      "startMs": 46900,
+      "endMs": 49800,
       "text": "And here we have some pretty advanced people, but we have also beginners."
     },
     {
-      "startMs": 50200,
-      "endMs": 54200,
+      "startMs": 50160,
+      "endMs": 54180,
       "text": "And it permits us to understand where they're at and how we can reach them"
     },
     {
-      "startMs": 54200,
-      "endMs": 58620,
+      "startMs": 54180,
+      "endMs": 58780,
       "text": "and how we can make them use formal application in all of their code going forward."
     }
   ]

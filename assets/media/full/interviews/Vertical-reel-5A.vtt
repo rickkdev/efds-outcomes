@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:03.140
+What's up? I'm Austin Griffith. We're at the Ethereum Forward Defense Summit.
+
+00:00:03.480 --> 00:00:06.040
+I'm here with Ben from Verity.
+
+00:00:06.160 --> 00:00:08.900
+How's it going? What table? Were you at the formal verification table in there?
+
+00:00:08.940 --> 00:00:09.540
+Yes, of course.
+
+00:00:09.980 --> 00:00:16.540
+Formal verification could be our last line of defense in terms of combating AI and creating asymmetric defenses.
+
+00:00:16.700 --> 00:00:17.200
+Is that true?
+
+00:00:17.820 --> 00:00:22.720
+I would say that there's many lines of defense, but the first line of defense should be at the code level.
+
+00:00:22.860 --> 00:00:24.520
+Make sure you have no bugs at the code level.
+
+00:00:25.340 --> 00:00:28.240
+And formal verification is, to me, the best weapon we have to do that.
+
+00:00:28.380 --> 00:00:32.240
+Great. And what kinds of things are you discovering in there at the formal verification table?
+
+00:00:32.400 --> 00:00:33.380
+How is the discussion going?
+
+00:00:33.520 --> 00:00:39.520
+I think for us, it's more a way to understand people that do not use formal verification so much,
+
+00:00:39.900 --> 00:00:41.180
+to understand where they're at.
+
+00:00:41.620 --> 00:00:43.680
+In general, they heard about it on X.
+
+00:00:44.480 --> 00:00:46.840
+They don't really understand where it is.
+
+00:00:46.900 --> 00:00:49.800
+And here we have some pretty advanced people, but we have also beginners.
+
+00:00:50.160 --> 00:00:54.180
+And it permits us to understand where they're at and how we can reach them
+
+00:00:54.180 --> 00:00:58.780
+and how we can make them use formal application in all of their code going forward.

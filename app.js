@@ -1,6 +1,7 @@
 import { TABLES, MEDIA, PRESENTATIONS, SOURCE_DOC, TABLE_OVERVIEWS, ROOM_SOURCE } from './data.js';
 import { PARTICIPANTS } from './participants.js';
 import { COMPANIES, COMPANY_BY_ID } from './companies.js';
+import { INTERVIEWS } from './interviews.js';
 const main = document.querySelector('main');
 const dialog = document.querySelector('#media-dialog');
 const RECORDINGS = [];
@@ -23,26 +24,94 @@ function tablePresentation(t) {
   const presentation = PRESENTATIONS[t.slug];
   if (!presentation) return '';
   const media = MEDIA[presentation.media];
-  return `<section class="table-presentation" aria-label="Presentation highlight">${videoWindow(presentation.media, 'presentation-video')}<div class="presentation-summary"><span class="eyebrow">TABLE TAKEAWAY</span><h2>${presentation.takeaway}</h2><p>${presentation.summary}</p><span class="excerpt-label">${media.excerpt ? `Presentation highlight · 25 seconds · ${media.excerpt}` : media.src ? 'Full recording' : 'Original recording · Google Drive'}</span>${presentation.assignment ? `<p class="assignment-note">${presentation.assignment}. The recording’s table name could not be confirmed.</p>` : ''}${media.fullMediaKey ? `<button class="text-link full-recording-button" data-media="${media.fullMediaKey}">Watch the full recording</button>` : `<a class="text-link" href="${media.sourceUrl}" target="_blank" rel="noreferrer">Watch the full recording <span aria-hidden="true">↗</span></a>`}</div></section>`;
+  return `<section class="table-presentation" aria-label="Full presentation">${videoWindow(presentation.media, 'presentation-video')}<div class="presentation-summary"><span class="eyebrow">TABLE TAKEAWAY</span><h2>${presentation.takeaway}</h2><p>${presentation.summary}</p><span class="excerpt-label">${media.excerpt ? `Presentation highlight · 25 seconds · ${media.excerpt}` : media.src ? 'Full recording' : 'Original recording · Google Drive'}</span>${presentation.assignment ? `<p class="assignment-note">${presentation.assignment}. The recording’s table name could not be confirmed.</p>` : ''}${media.fullMediaKey ? `<button class="text-link full-recording-button" data-media="${media.fullMediaKey}">Watch the full recording</button>` : `<a class="text-link" href="${media.sourceUrl}" target="_blank" rel="noreferrer">Watch the full recording <span aria-hidden="true">↗</span></a>`}</div></section>`;
+}
+function presentationEvidence(t) {
+  const detail = t.presentationDetail;
+  if (!detail) return '';
+  const presentation = PRESENTATIONS[t.slug];
+  const media = presentation && MEDIA[presentation.media];
+  return `<section id="presentation-detail"><span class="eyebrow">INSIDE THE PRESENTATION</span><h2>${detail.chapters.length ? 'Follow the argument.' : 'What the recording contains.'}</h2><p class="section-context">${detail.recording} · Summarized from the full recording. Automatic transcription can mishear room audio. Unclear names and implementation claims remain unconfirmed.</p>${detail.chapters.map(chapter => `<div class="presentation-chapter"><h3>${media?.src ? `<button class="text-link" data-media="${presentation.media}" data-start="${chapter.start}"><span class="chapter-time">${Math.floor(chapter.start / 60)}:${String(chapter.start % 60).padStart(2, '0')}</span>${chapter.title}</button>` : chapter.title}</h3><p>${chapter.body}</p></div>`).join('')}<p><a class="text-link" href="#/recordings/presentations">Browse the full source recordings</a></p><div class="knowledge-copy"><button class="button secondary" data-copy-table="${t.slug}">Copy table content for AI</button><p class="section-context">The full page, presentation and related interview transcripts, source notes, follow-ups, and recording links in one knowledge dump.</p><p class="copy-status" role="status" aria-live="polite"></p><textarea class="knowledge-copy-fallback" aria-label="Complete table content for AI" readonly hidden></textarea></div></section><section id="outcomes"><span class="eyebrow">WHAT CAME OUT OF THE TABLE</span><h2>Outcomes and their limits.</h2>${detail.outcomes.map(outcome => `<p>${outcome}</p>`).join('')}</section>`;
+}
+function tableContext(t) {
+  if (!t.context) return '';
+  return `<section id="table-context"><span class="eyebrow">TABLE NOTES AND FOLLOW-UP</span><h2>More from the table.</h2><p>${escapeText(t.context.intro)}</p>${t.context.sections.map(section => `<div class="context-section"><span class="eyebrow">${escapeText(section.label)}</span><h3>${escapeText(section.title)}</h3>${(section.paragraphs || []).map(paragraph => `<p>${escapeText(paragraph)}</p>`).join('')}${section.items ? `<ul class="context-items">${section.items.map(item => `<li>${escapeText(item)}</li>`).join('')}</ul>` : ''}</div>`).join('')}</section>`;
+}
+async function copyTableContent(button) {
+  const section = button.closest('.knowledge-copy');
+  const status = section.querySelector('.copy-status');
+  const fallback = section.querySelector('textarea');
+  const slug = button.dataset.copyTable;
+  button.disabled = true;
+  fallback.hidden = true;
+  status.textContent = 'Preparing the complete table content…';
+  const content = fetch(`assets/knowledge/${slug}.txt`).then(async response => {
+    if (!response.ok) throw new Error('Knowledge dump unavailable');
+    return `Website: ${location.origin}/\nTable page: ${location.origin}/#/tables/${slug}\n\n${await response.text()}`;
+  });
+  try {
+    if (navigator.clipboard?.write && typeof ClipboardItem !== 'undefined') {
+      await navigator.clipboard.write([new ClipboardItem({ 'text/plain': content.then(text => new Blob([text], { type: 'text/plain' })) })]);
+    } else {
+      await navigator.clipboard.writeText(await content);
+    }
+    status.textContent = 'Copied. Paste the complete knowledge dump into your AI chat.';
+  } catch {
+    try {
+      fallback.value = await content;
+      fallback.hidden = false;
+      fallback.focus();
+      fallback.select();
+      if (document.execCommand('copy')) {
+        fallback.hidden = true;
+        status.textContent = 'Copied. Paste the complete knowledge dump into your AI chat.';
+      } else {
+        status.textContent = 'Clipboard access is unavailable. Copy the selected text below.';
+      }
+    } catch {
+      status.textContent = 'The table content could not be loaded. Try again.';
+    }
+  } finally {
+    button.disabled = false;
+  }
+}
+function interviewCard(interview) {
+  const key = `recording-${interview.id}`;
+  const media = MEDIA[key];
+  if (!media) return '';
+  const table = TABLES.find(table => table.slug === interview.table);
+  return `<article class="interview-card" data-interview="${interview.reel}">${videoWindow(key, 'interview-video', `reel ${interview.reel.toLowerCase()} · ${Math.floor(media.duration / 60)}:${String(Math.floor(media.duration % 60)).padStart(2, '0')}`)}<div class="interview-copy"><span class="take-label">${escapeText(interview.topic)}</span><blockquote>“${escapeText(interview.quote)}”</blockquote><p class="interview-speaker">${escapeText(interview.speaker)}</p><p class="interview-context">${escapeText(interview.context)}</p><button class="text-link quote-play" data-media="${key}" data-start="${interview.start}">Hear the quote <span aria-hidden="true">↗</span></button><a class="interview-table" href="#/tables/${table.slug}">${escapeText(table.name)} ↗</a><a class="interview-transcript" href="${media.transcript}" download>Save transcript</a></div></article>`;
+}
+function interviewBand(placement) {
+  const entries = INTERVIEWS.filter(interview => interview.placement === placement && MEDIA[`recording-${interview.id}`]);
+  if (!entries.length) return '';
+  const titles = { opening: 'Small windows. Strong opinions.', policies: 'Who controls the account?', proofs: 'Start with the code.', people: 'The people behind the protocols.', next: 'Keep the conversation going.' };
+  return `<section ${placement === 'opening' ? 'id="takes"' : ''} class="interview-band section-wrap interview-band-${placement}" aria-labelledby="interviews-${placement}"><div class="interview-band-heading"><div><span class="eyebrow">VOICES FROM THE ROOM</span><h2 id="interviews-${placement}">${titles[placement]}</h2></div><a class="text-link" href="#/recordings/interviews">All ${INTERVIEWS.length} interviews ↗</a></div><div class="interview-grid ${entries.length === 2 ? 'interview-pair' : ''}">${entries.map(interviewCard).join('')}</div>${placement === 'opening' ? '<p class="archive-note">Excerpts from the adjacent interviews with Austin Griffith. Speaker views, separate from the roundtable outcomes. Full clips include automatic captions and downloadable transcripts.</p>' : ''}</section>`;
+}
+function tableInterviews(t) {
+  const entries = INTERVIEWS.filter(interview => interview.table === t.slug && MEDIA[`recording-${interview.id}`]);
+  if (!entries.length) return '';
+  return `<section id="related-interviews" class="table-interviews"><span class="eyebrow">ANOTHER PERSPECTIVE</span><h2>Voices from the room.</h2><p class="section-context">Related summit interviews with Austin Griffith. These are the speakers’ views, separate from the table’s proposals.</p>${entries.map(interviewCard).join('')}</section>`;
 }
 function roomPerson(person) {
   const company = COMPANY_BY_ID[person.companyId];
-  return `<article class="room-person" data-person-name="${escapeText(person.name)}"><div class="room-person-identity">${company ? `<span class="person-company-mark company-mark ${company.background === 'dark' ? 'company-mark-dark' : ''}"><img src="${escapeText(company.logo)}" alt="" loading="lazy" width="40" height="32"></span>` : ''}<div><h4>${escapeText(person.name)}</h4><span class="room-organization">${escapeText(person.organization)}</span></div></div>${person.table ? `<span class="contact-role lead-label">Table lead</span><p class="room-table">${escapeText(person.table)}</p>` : person.role ? `<span class="contact-role">${escapeText(person.role)}</span>` : ''}</article>`;
+  return `<article class="room-person" data-person-name="${escapeText(person.name)}"><div class="room-person-identity">${company ? `<span class="person-company-mark company-mark ${company.background === 'dark' ? 'company-mark-dark' : ''}"><img src="${escapeText(company.logo)}" alt="" loading="lazy" width="40" height="32"></span>` : ''}<div><h4>${escapeText(person.name)}</h4><span class="room-organization">${escapeText(person.organization)}</span></div></div>${person.role ? `<span class="contact-role">${escapeText(person.role)}</span>` : ''}${person.table ? `<span class="contact-role lead-label">Table lead</span><p class="room-table">${escapeText(person.table)}</p>` : ''}</article>`;
 }
 function roomSection() {
   return `<section id="room" class="room-section section-wrap" aria-labelledby="room-title"><div class="section-intro"><span class="eyebrow">THE ROOM</span><h2 id="room-title">In the room.<br><span>Behind the ideas.</span></h2><p>Protocol engineers. Security specialists.<br>The people building Ethereum’s next line of defense.</p></div>
-    <div class="contacts-window window"><div class="titlebar">${dots}<span>the-room.contacts</span><span class="window-expand" aria-hidden="true">⌗</span></div><div class="contacts-toolbar"><h3>Featured participants</h3><span>A few names from the room</span></div><div class="contacts-content"><div id="featured-participants" class="participant-grid" role="region" tabindex="0" aria-label="Featured participants. Scroll to see more people.">${PARTICIPANTS.map(roomPerson).join('')}</div></div><div class="contacts-status"><span class="more-participants">+100 more</span></div></div>
-    <p class="archive-note room-source">Featured names and roles from the approved guest list and the <a href="${escapeText(ROOM_SOURCE)}" target="_blank" rel="noreferrer">summit recap ↗</a>.</p>
+    <div class="contacts-window window"><div class="titlebar">${dots}<span>the-room.contacts</span><span class="window-expand" aria-hidden="true">⌗</span></div><div class="contacts-toolbar"><h3>Featured participants</h3><span>Table leads, then one person per organization</span></div><div class="contacts-content"><div id="featured-participants" class="participant-grid" role="region" tabindex="0" aria-label="Featured participants. Scroll to see more people.">${PARTICIPANTS.map(roomPerson).join('')}</div></div><div class="contacts-status"><span class="more-participants">+100 more</span></div></div>
+    <p class="archive-note room-source">A selection from the approved guest list and the <a href="${escapeText(ROOM_SOURCE)}" target="_blank" rel="noreferrer">summit recap ↗</a>. Positions are self-reported where available.</p>
+    ${interviewBand('people')}
     <section class="room-companies" aria-labelledby="room-companies-title"><div class="companies-heading"><div><span class="eyebrow">THE ORGANIZATIONS</span><h3 id="room-companies-title">Companies represented</h3></div><p>50 companies in the address book.</p></div><div class="company-grid">${COMPANIES.map(company => `<a class="company-tile" href="${escapeText(company.website)}" target="_blank" rel="noreferrer"><span class="company-mark ${company.background === 'dark' ? 'company-mark-dark' : ''}"><img src="${escapeText(company.logo)}" alt="" loading="lazy" width="112" height="48"></span><span>${escapeText(company.name)}</span><span class="company-link-arrow" aria-hidden="true">↗</span></a>`).join('')}</div></section></section>`;
 }
 function home() {
   return `<section class="hero" aria-labelledby="hero-title">
     <div class="desktop-label">a summit ends. a movement doesn't.</div>
-    ${videoWindow('take1', 'floating float-one', 'voices-from-the-room.mov')}
+    ${videoWindow(MEDIA['recording-17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM'] ? 'recording-17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM' : 'take1', 'floating float-one', 'voices-from-the-room.mov')}
     ${videoWindow('presentation-ai-security', 'floating float-two', 'AI × security.mov')}
     ${videoWindow('presentation-developer-tooling', 'floating float-three', 'ideas-in-progress.mov')}
-    ${videoWindow('take2', 'floating float-four', 'another-perspective.mov')}
-    ${videoWindow('take3', 'floating float-five', 'one-more-thing.mov')}
+    ${videoWindow(MEDIA['recording-1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ'] ? 'recording-1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ' : 'take2', 'floating float-four', 'another-perspective.mov')}
+    ${videoWindow(MEDIA['recording-1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6'] ? 'recording-1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6' : 'take3', 'floating float-five', 'one-more-thing.mov')}
     <a class="desktop-folder folder-one" href="#/tables/future-threats">${folder('blue', '☄')}<span>future threats</span></a>
     <a class="desktop-folder folder-two" href="#/section/tables">${folder('purple', '⟠')}<span>good ideas inside</span></a>
     <div class="sticker eth-sticker" aria-hidden="true">⟠</div><div class="sticker star-sticker" aria-hidden="true">✳</div>
@@ -51,16 +120,19 @@ function home() {
     
   </section>
   <section id="film" class="film-section"><div class="film-heading"><span class="eyebrow">THE AFTERMOVIE</span><p>You had to be there.<br>But this is a pretty good start.</p></div>${videoWindow('aftermovie', 'main-film', 'the-work-continues.mov · sound on, world off')}<div class="film-under"><span>People who care. Problems worth solving.</span><span>EFDS / THE RECAP</span></div></section>
+  ${interviewBand('opening')}
   <section id="tables" class="tables-section section-wrap"><div class="section-intro"><span class="eyebrow">THE OUTCOMES</span><h2>Big questions.<br><span>Open folders.</span></h2><p>Eight tables took on Ethereum's next security challenges.<br>Open a folder. Find the ideas, the questions, and the next step.</p></div><div class="finder window"><div class="titlebar">${dots}<span>summit-outcomes</span><span class="window-expand" aria-hidden="true">⌗</span></div><div class="finder-toolbar"><span>All outcomes</span><span>8 folders · ideas in progress</span><span aria-hidden="true">▦ &nbsp; ☰</span></div><div class="folder-grid">${TABLES.map(t => `<a class="table-folder" href="#/tables/${t.slug}">${folder(t.color, t.symbol)}<span class="folder-name">${t.name}</span><span class="folder-subtitle">${t.short}</span>${t.slug === 'infrastructure' ? '<span class="folder-note">Notes to come</span>' : ''}</a>`).join('')}</div><div class="finder-status"><span>Good ideas are better when they're shared.</span><span>8 items</span></div></div><p class="archive-note">A working record, not a finished roadmap. Proposals and follow-up recommendations are marked on each page.</p></section>
-  <section id="presentations" class="presentations-section section-wrap"><div class="section-intro"><span class="eyebrow">FROM THE TABLES</span><h2>Ideas from the room.<br><span>Press play.</span></h2><p>Seven presentations. A small window into each discussion.<br><span class="preview-hint">Hover to preview. Click to hear the whole idea.</span></p></div><div class="presentation-desktop">${TABLES.filter(t => PRESENTATIONS[t.slug]).map(presentationCard).join('')}</div><p class="archive-note">${Object.values(PRESENTATIONS).filter(p => MEDIA[p.media].kind !== 'source').length} highlights play here. Each table folder includes the full recording and outcomes. Infrastructure’s recording is still to be identified.</p></section>
+  ${interviewBand('policies')}
+  <section id="presentations" class="presentations-section section-wrap"><div class="section-intro"><span class="eyebrow">FROM THE TABLES</span><h2>Ideas from the room.<br><span>Press play.</span></h2><p>Seven presentations. A small window into each discussion.<br><span class="preview-hint">Hover to preview. Click to hear the whole idea.</span></p></div><div class="presentation-desktop">${TABLES.filter(t => PRESENTATIONS[t.slug]).map(presentationCard).join('')}</div><p class="archive-note">${Object.values(PRESENTATIONS).filter(p => MEDIA[p.media].fullRecording).length} full presentations play here. Each table folder includes timestamped detail, transcripts, and outcomes. The unmatched microphone-test clip is in the recordings library; Infrastructure’s substantive presentation is still to be identified.</p></section>
+  ${interviewBand('proofs')}
   ${roomSection()}
-  <section id="takes" class="takes-section section-wrap"><div class="section-intro"><span class="eyebrow">HOT TAKES & OPEN QUESTIONS</span><h2>Small windows.<br><span>Strong opinions.</span></h2><p>A few voices from the room, and a few ideas that stayed with us.</p></div><div class="take-row">${videoWindow('take1', 'take-video', 'voices-from-the-summit.mov')}<div class="take-copy"><span class="take-label">OFF-CHAIN SECURITY / MICHAEL × AUSTIN GRIFFITH</span><blockquote>“It’s going<br>to get worse.”</blockquote><p>The conversation turns to off-chain infrastructure, and the security work that needs more attention.</p><a class="text-link" href="#/tables/infrastructure">Open the table folder <span aria-hidden="true">↗</span></a></div></div><div class="take-row reverse">${videoWindow('take2', 'take-video portrait-take', 'another-perspective.mov')}<div class="take-copy"><span class="take-label">WALLET & TRANSACTION SECURITY / AUSTIN GRIFFITH</span><blockquote>“The number one use<br>for 7702 is<br>sweeper contracts.”</blockquote><p>A pointed take on account delegation, in a conversation about spending policies. This is the speaker’s view.</p><a class="text-link" href="#/tables/wallet-security">Explore wallet security <span aria-hidden="true">↗</span></a></div></div><div class="take-row">${videoWindow('take3', 'take-video', 'one-more-thing.mov')}<div class="take-copy"><span class="take-label">OPERATIONAL SECURITY / SUMMIT INTERVIEW</span><blockquote>“Let’s sort out<br>our OpSec.”</blockquote><p>Behind the contracts are people, processes, and everyday decisions. Operational security belongs in the conversation.</p><a class="text-link" href="#/tables/opsec">Read the table outcomes <span aria-hidden="true">↗</span></a></div></div><p class="archive-note">Quotes are excerpts from the adjacent summit interviews. The table pages collect the separate roundtable outcomes.</p></section>
-  <section class="next-section section-wrap"><div class="note-window window"><div class="titlebar">${dots}<span>what-happens-next.txt</span><span aria-hidden="true">⌗</span></div><div class="next-content"><span class="eyebrow">THE WORK CONTINUES</span><h2>Close the laptop.<br><span>Open a conversation.</span></h2><p>The next chapter is a small set of measurable pilots.<br>Start with something useful. Find people to test it with.</p><div class="next-links"><a href="#/tables/bug-bounties"><span class="next-file" aria-hidden="true">▤</span><span><b>A better triage workflow</b><small>Proposed first product pilot</small></span></a><a href="#/tables/formal-verification"><span class="next-file" aria-hidden="true">▤</span><span><b>Specifications worth reusing</b><small>Proposed public-good priority</small></span></a></div><p class="next-caveat">These are recommended directions from the synthesis, not commitments from the tables.</p><a class="button primary" href="${SOURCE_DOC}" target="_blank" rel="noreferrer">read the full synthesis</a></div></div><span class="closing-doodle" aria-hidden="true">⟠ + ☺</span></section>`;
+  ${interviewBand('next')}
+`;
 }
 function tablePage(t) {
   const index = TABLES.indexOf(t);
   const next = TABLES[(index + 1) % TABLES.length];
-  return `<article class="table-page"><div class="table-breadcrumb"><a href="#/section/tables">All outcomes</a><span>/</span><span>${t.name}</span></div><header class="table-hero">${folder(t.color, t.symbol)}<span class="eyebrow">${t.name}</span><h1>${t.short}</h1><p class="table-intro">${t.intro}</p><span class="status-pill ${t.color}">${t.status}</span></header>${tablePresentation(t)}<div class="article-layout"><aside class="article-sidebar"><span class="eyebrow">IN THIS FOLDER</span><a href="#question">The question</a><a href="#proposals">What the table proposed</a><a href="#next-steps">Suggested next steps</a><a href="#open-questions">Open questions</a><a href="#sources">The source material</a><span class="sidebar-note">Ideas in progress.<br>Build on them.</span></aside><div class="article-body"><section id="question"><span class="eyebrow">THE QUESTION</span><h2>${t.tagline}</h2><p>${t.problem}</p></section><section id="proposals"><span class="eyebrow">PRESENTED IDEAS</span><h2>What the table proposed.</h2><div class="proposal-list">${t.proposals.map(([title, body]) => `<div class="proposal"><span class="proposal-check" aria-hidden="true">✳</span><div><h3>${title}</h3><p>${body}</p></div></div>`).join('')}</div></section><section id="next-steps" class="next-steps-box"><span class="eyebrow">CONTINUATION RECOMMENDATIONS</span><h2>A useful next step.</h2><p class="section-context">Suggested follow-up from the synthesis. These are proposals, not commitments or completed work.</p><ol>${t.nextSteps.map(item => `<li>${item}</li>`).join('')}</ol></section><section id="open-questions"><span class="eyebrow">KEEP THE QUESTIONS OPEN</span><h2>What still needs care.</h2><ul class="caveats">${t.caveats.map(item => `<li>${item}</li>`).join('')}</ul></section><section id="sources" class="sources-box"><span class="eyebrow">THE SOURCE MATERIAL</span><p>${t.sourceNote}</p><div class="source-links">${t.sources.map(external).join('')}</div></section><a class="next-table" href="#/tables/${next.slug}"><span class="eyebrow">OPEN ANOTHER FOLDER</span><span>${folder(next.color, next.symbol)}<b>${next.name}</b></span></a></div></div></article>`;
+  return `<article class="table-page"><div class="table-breadcrumb"><a href="#/section/tables">All outcomes</a><span>/</span><span>${t.name}</span></div><header class="table-hero">${folder(t.color, t.symbol)}<span class="eyebrow">${t.name}</span><h1>${t.short}</h1><p class="table-intro">${t.intro}</p><span class="status-pill ${t.color}">${t.status}</span></header>${tablePresentation(t)}<div class="article-layout"><aside class="article-sidebar"><span class="eyebrow">IN THIS FOLDER</span><a href="#question">The question</a><a href="#presentation-detail">The full presentation</a><a href="#outcomes">Outcomes and limits</a><a href="#proposals">What the table proposed</a>${t.context ? '<a href="#table-context">Notes and follow-up</a>' : ''}${INTERVIEWS.some(interview => interview.table === t.slug && MEDIA[`recording-${interview.id}`]) ? '<a href="#related-interviews">Related interviews</a>' : ''}<a href="#next-steps">Suggested next steps</a><a href="#open-questions">Open questions</a><a href="#sources">The source material</a><span class="sidebar-note">Ideas in progress.<br>Build on them.</span></aside><div class="article-body"><section id="question"><span class="eyebrow">THE QUESTION</span><h2>${t.tagline}</h2><p>${t.problem}</p></section>${presentationEvidence(t)}<section id="proposals"><span class="eyebrow">PRESENTED IDEAS</span><h2>What the table proposed.</h2><div class="proposal-list">${t.proposals.map(([title, body]) => `<div class="proposal"><span class="proposal-check" aria-hidden="true">✳</span><div><h3>${title}</h3><p>${body}</p></div></div>`).join('')}</div></section>${tableContext(t)}${tableInterviews(t)}<section id="next-steps" class="next-steps-box"><span class="eyebrow">CONTINUATION RECOMMENDATIONS</span><h2>A useful next step.</h2><p class="section-context">Suggested follow-up from the synthesis. These are proposals, not commitments or completed work.</p><ol>${t.nextSteps.map(item => `<li>${item}</li>`).join('')}</ol></section><section id="open-questions"><span class="eyebrow">KEEP THE QUESTIONS OPEN</span><h2>What still needs care.</h2><ul class="caveats">${t.caveats.map(item => `<li>${item}</li>`).join('')}</ul></section><section id="sources" class="sources-box"><span class="eyebrow">THE SOURCE MATERIAL</span><p>${t.sourceNote}</p><div class="source-links">${t.sources.map(external).join('')}</div></section><a class="next-table" href="#/tables/${next.slug}"><span class="eyebrow">OPEN ANOTHER FOLDER</span><span>${folder(next.color, next.symbol)}<b>${next.name}</b></span></a></div></div></article>`;
 }
 function pausePreviews() {
   main.querySelectorAll('.window-preview').forEach(video => {
@@ -99,7 +171,7 @@ main.addEventListener('focusout', event => {
   queueMicrotask(() => endPreview(file));
 });
 document.addEventListener('visibilitychange', () => { if (document.hidden) pausePreviews(); });
-function openMedia(key) {
+function openMedia(key, start = 0) {
   const media = MEDIA[key];
   if (!media) return;
   pausePreviews();
@@ -109,19 +181,24 @@ function openMedia(key) {
     if (!dialog.open) dialog.showModal();
     return;
   }
-  document.querySelector('#media-content').innerHTML = `<div class="titlebar dialog-titlebar">${dots}<span>${media.filename}</span></div><div class="dialog-body"><span class="eyebrow">${media.excerpt ? `Presentation highlight · 25 seconds · ${media.excerpt}` : 'FROM THE SUMMIT'}</span><h2 id="media-title">${media.title}</h2><video controls playsinline preload="metadata" poster="${media.poster}"><source src="${media.src}" type="video/mp4">${media.captions ? `<track kind="captions" src="${media.captions}" srclang="en" label="${media.captionLabel || 'Auto captions'}" ${media.captionsDefault ? 'default' : ''}>` : ''}</video><p>${media.description}</p>${media.sourceUrl ? `${media.fullMediaKey ? `<button class="text-link full-recording-button" data-media="${media.fullMediaKey}">Watch the full recording</button>` : `<a class="text-link" href="${media.sourceUrl}" target="_blank" rel="noreferrer">Watch the full recording <span aria-hidden="true">↗</span></a>`}` : ''}<p class="video-error" role="status" hidden>This clip could not be loaded. ${media.sourceUrl ? 'You can still watch the full recording using the link above.' : 'Please try again.'}</p></div>`;
+  document.querySelector('#media-content').innerHTML = `<div class="titlebar dialog-titlebar">${dots}<span>${media.filename}</span></div><div class="dialog-body"><span class="eyebrow">${media.excerpt ? `Presentation highlight · 25 seconds · ${media.excerpt}` : media.fullRecording ? 'FULL RECORDING' : 'FROM THE SUMMIT'}</span><h2 id="media-title">${media.title}</h2><video controls playsinline preload="metadata" poster="${media.poster}"><source src="${media.src}" type="video/mp4">${media.captions ? `<track kind="captions" src="${media.captions}" srclang="en" label="${media.captionLabel || 'Auto captions'}" ${media.captionsDefault ? 'default' : ''}>` : ''}</video><p>${media.description}</p>${media.sourceUrl ? `${media.fullMediaKey && !media.fullRecording ? `<button class="text-link full-recording-button" data-media="${media.fullMediaKey}">Watch the full recording</button>` : `<a class="text-link" href="${media.sourceUrl}" target="_blank" rel="noreferrer">${media.fullRecording ? 'Original recording on Drive' : 'Watch the full recording'} <span aria-hidden="true">↗</span></a>`}` : ''}<p class="video-error" role="status" hidden>This clip could not be loaded. ${media.sourceUrl ? 'You can still watch the full recording using the link above.' : 'Please try again.'}</p></div>`;
   const video = dialog.querySelector('video');
   const errorMessage = dialog.querySelector('.video-error');
   const showError = () => { errorMessage.hidden = false; };
   video.addEventListener('error', showError, { once: true });
   video.querySelector('source').addEventListener('error', showError, { once: true });
+  if (Number.isFinite(start) && start > 0) video.addEventListener('loadedmetadata', () => {
+    video.currentTime = Math.min(start, Math.max(0, video.duration - 0.1));
+  }, { once: true });
   if (!dialog.open) dialog.showModal();
   video.play().catch(() => { /* Native controls remain available if playback is blocked. */ });
 }
 document.querySelector('.skip-link').addEventListener('click', event => { event.preventDefault(); main.focus(); main.scrollIntoView(); });
 main.addEventListener('click', event => {
+  const copyButton = event.target.closest('[data-copy-table]');
+  if (copyButton) copyTableContent(copyButton);
   const button = event.target.closest('[data-media]');
-  if (button) openMedia(button.dataset.media);
+  if (button) openMedia(button.dataset.media, Number(button.dataset.start || 0));
   const anchor = event.target.closest('.article-sidebar a');
   if (anchor) { event.preventDefault(); document.querySelector(anchor.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth' }); }
 });
@@ -137,7 +214,7 @@ dialog.addEventListener('click', event => { if (event.target === dialog) { const
 function recordingsPage(group) {
   const selected = RECORDING_GROUPS[group] ? group : 'all';
   const entries = RECORDINGS.filter(record => selected === 'all' || record.group === selected);
-  return `<section class="recordings-page section-wrap"><a class="text-link" href="#/">Back to the summit</a><div class="section-intro"><span class="eyebrow">THE RECORDINGS</span><h1>The whole conversation.</h1><p>Full presentations, interviews, and moments from the summit.</p></div><nav class="recording-filters" aria-label="Recording categories">${[['all', 'All recordings'], ...Object.entries(RECORDING_GROUPS)].map(([key, label]) => `<a href="#/recordings/${key}" ${selected === key ? 'aria-current="page"' : ''}>${label}</a>`).join('')}</nav><p class="recording-count">${entries.length} recording${entries.length === 1 ? '' : 's'} available</p><div class="presentation-grid">${entries.map(record => `<article class="presentation-card">${videoWindow(record.key, 'recording-video')}<div class="presentation-card-copy"><span class="take-label">${RECORDING_GROUPS[record.group]}</span><h3>${record.title}</h3><span class="excerpt-label">Full recording · ${Math.floor(record.duration / 60)}:${Math.floor(record.duration % 60).toString().padStart(2, '0')}</span></div></article>`).join('')}</div>${entries.length ? '' : '<p class="archive-note">No full recordings have been imported in this category yet.</p>'}</section>`;
+  return `<section class="recordings-page section-wrap"><a class="text-link" href="#/">Back to the summit</a><div class="section-intro"><span class="eyebrow">THE RECORDINGS</span><h1>The whole conversation.</h1><p>Full presentations, interviews, and moments from the summit.</p></div><nav class="recording-filters" aria-label="Recording categories">${[['all', 'All recordings'], ...Object.entries(RECORDING_GROUPS)].map(([key, label]) => `<a href="#/recordings/${key}" ${selected === key ? 'aria-current="page"' : ''}>${label}</a>`).join('')}</nav><p class="recording-count">${entries.length} recording${entries.length === 1 ? '' : 's'} available</p><div class="presentation-grid">${entries.map(record => record.interview ? interviewCard(record.interview) : `<article class="presentation-card">${videoWindow(record.key, 'recording-video')}<div class="presentation-card-copy"><span class="take-label">${RECORDING_GROUPS[record.group]}</span><h3>${record.title}</h3><span class="excerpt-label">Full recording · ${Math.floor(record.duration / 60)}:${Math.floor(record.duration % 60).toString().padStart(2, '0')}</span></div></article>`).join('')}</div>${entries.length ? '' : '<p class="archive-note">No full recordings have been imported in this category yet.</p>'}</section>`;
 }
 function route() {
   pausePreviews();
@@ -187,16 +264,19 @@ async function loadFullRecordings() {
       const base = path.slice(0, -4);
       if (record.outputs.poster !== `${base}-poster.jpg` || record.outputs.preview !== `${base}-preview.mp4`) continue;
       const key = `recording-${id}`;
-      const title = escapeText(record.title || record.filename || 'Summit recording');
+      const interview = INTERVIEWS.find(interview => interview.id === id);
+      const title = escapeText(interview ? `${interview.topic} · ${interview.speaker}` : record.title || record.filename || 'Summit recording');
       MEDIA[key] = { title, filename: escapeText(record.filename || path.split('/').pop()), src: path,
         poster: record.outputs.poster, preview: record.outputs.preview, kind: 'clip',
-        sourceUrl: `https://drive.google.com/file/d/${id}/view`, description: 'Full recording from the Ethereum Forward Defense Summit.' };
-      RECORDINGS.push({ key, title, group: record.group, duration: record.duration });
+        duration: record.duration, sourceUrl: `https://drive.google.com/file/d/${id}/view`, fullRecording: true, captions: record.captions === `${base}.vtt` ? record.captions : undefined, transcript: record.transcript === `${base}.txt` ? record.transcript : undefined, description: interview ? escapeText(interview.context) : record.description || 'Full recording from the Ethereum Forward Defense Summit.' };
+      RECORDINGS.push({ key, title, group: record.group, duration: record.duration, interview });
       for (const presentation of Object.values(PRESENTATIONS)) {
         const media = MEDIA[presentation.media];
         if (!media.sourceUrl?.includes(`/d/${id}/`)) continue;
         media.fullMediaKey = key;
-        if (media.kind === 'source') Object.assign(media, { kind: 'clip', src: path, poster: record.outputs.poster, preview: record.outputs.preview });
+        Object.assign(media, { kind: 'clip', fullRecording: true, src: path, poster: record.outputs.poster, preview: record.outputs.preview, captions: MEDIA[key].captions, transcript: MEDIA[key].transcript, excerpt: undefined, description: `${presentation.summary} Full presentation with automatic captions.` });
+        MEDIA[key].title = media.title;
+        RECORDINGS[RECORDINGS.length - 1].title = media.title;
       }
     }
     if (RECORDINGS.length) document.querySelector('#recordings-nav').hidden = false;

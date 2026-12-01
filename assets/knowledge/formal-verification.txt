@@ -1,0 +1,552 @@
+# Smart Contract Security & Formal Verification
+Ethereum Forward Defense Summit · complete table knowledge dump
+
+## How to read this material
+The current page, original recording transcript, historical synthesis, working notes, and later follow-ups are kept separate below. Automatic transcripts and OCR can contain errors. Proposed work is not completed work. Later readbacks can supersede earlier uncertainties. Binary videos and PDFs are represented by their links and available extracted text. Local asset paths are relative to the website listed above.
+
+## Complete current page and recording metadata
+
+```json
+{
+  "table": {
+    "slug": "formal-verification",
+    "name": "Smart Contract Security & Formal Verification",
+    "short": "Prove the right thing.",
+    "color": "purple",
+    "symbol": "∀",
+    "tagline": "A correct proof starts with the right specification.",
+    "status": "A public-good priority",
+    "intro": "A reviewed library of security properties that connects human intent to executable checks and real examples.",
+    "problem": "A specification can be formally valid and still omit the requirement that matters. The challenge is deciding whether it captures the intended behavior.",
+    "proposals": [
+      [
+        "Begin with human intent",
+        "Write readable requirements, decompose them into smaller properties, and validate their translation into formal statements."
+      ],
+      [
+        "Test the specifications too",
+        "Use mutation testing and checks involving negated invariants to challenge an existing specification."
+      ],
+      [
+        "Reuse carefully",
+        "Categorize behaviors such as transfers and deposits. Use historical exploits and their fixes as examples, while testing whether specification blocks compose safely."
+      ]
+    ],
+    "nextSteps": [
+      "Create 5–10 reviewed properties for one narrowly defined contract family.",
+      "Pair each with plain-language intent, assumptions, a vulnerable example, a corrected example, and an executable invariant.",
+      "Ask two independent teams to apply the examples using their existing testing tools.",
+      "Check combinations explicitly and fund ongoing curation. Continue when teams reuse the material and understand its assumptions."
+    ],
+    "caveats": [
+      "Passing a property suite does not establish that every relevant requirement has been captured.",
+      "Individually useful properties are not automatically sufficient when combined.",
+      "The source recommends integration with existing test infrastructure, including Recon, rather than another general testing engine."
+    ],
+    "sourceNote": "Presentation C7653 · 01:06–04:48 and 05:08–07:54. Supplemented by the 24 November follow-up meeting with Thomas Marchand. The reviewed-library pilot is a separate continuation recommendation.",
+    "sources": [
+      {
+        "label": "Follow-up meeting notes · 24 November",
+        "href": "https://notes.granola.ai/d/f630928a-462d-4cf6-847f-fc998dc12b82"
+      },
+      {
+        "label": "Summaries & recommendations",
+        "href": "https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing"
+      }
+    ],
+    "presentationDetail": {
+      "recording": "C7653",
+      "chapters": [
+        {
+          "start": 60,
+          "title": "Can we trust the specification?",
+          "body": "The group identifies the central problem as the specification itself. A proof can establish a formal statement while leaving an important human requirement unstated. The table splits the work into creating better specifications and evaluating existing ones."
+        },
+        {
+          "start": 134,
+          "title": "Decompose human intent",
+          "body": "Start with a human-readable description of the system, then break high-level goals into smaller requirements and invariants. The speaker uses deposit safety as an example. The process should remain understandable enough for people to challenge its assumptions."
+        },
+        {
+          "start": 254,
+          "title": "Review the translation into formal statements",
+          "body": "Translate the smaller properties into the project's formal notation. AI can assist, but the presentation retains human validation of that translation and calls for iteration and outside review. A stronger prover does not settle whether the original requirement was correct."
+        },
+        {
+          "start": 309,
+          "title": "Challenge existing specifications",
+          "body": "The second group discusses readability, completeness, mutation testing, and negating invariants to test a specification. These techniques ask whether the specification rejects deliberately broken behavior and whether its requirements leave important cases uncovered."
+        },
+        {
+          "start": 409,
+          "title": "Reuse examples and test composition",
+          "body": "Transfers and deposits recur across protocols. Historical exploits, patched implementations, and existing invariant tests could supply reusable specification examples. The group ends with an open question: properties that work separately may not remain sufficient when combined."
+        }
+      ],
+      "outcomes": [
+        "The table produced a specification-development cycle and a set of methods for reviewing existing properties.",
+        "A reusable collection of properties is a proposed public-good direction. The recording does not present a finished library or prove that its components compose safely.",
+        "The continuation plan below turns that direction into a small reviewed set with vulnerable and corrected examples, executable checks, and explicit assumptions."
+      ]
+    },
+    "context": {
+      "intro": "The roundtable recording is supplemented by a 24 November follow-up meeting with Thomas Marchand. The meeting revisits the table, adds practical tooling workstreams, and records named follow-up actions. Statements about funding, readiness, and timeframes below are reports from that meeting, not independently verified project status.",
+      "sections": [
+        {
+          "label": "HOW THE TABLE WORKED",
+          "title": "Two groups approached the specification problem from different directions",
+          "paragraphs": [
+            "The meeting recap describes one group asking how to trust specifications, especially when code is AI-generated. The other asks how to create specifications semi-autonomously from existing or new code. The SAFE team is credited with methodology recommendations for in-house formal verification.",
+            "The shared position is that AI will remain part of development. The proposed response is to make intended behavior explicit and use AI to help establish trust. The recording's practical cycle starts with readable intent, decomposes it into properties, validates the formal translation, and challenges the result through testing and review."
+          ]
+        },
+        {
+          "label": "SHARED CONCLUSION",
+          "title": "A standard library of audited, composable specifications",
+          "paragraphs": [
+            "The meeting uses OpenZeppelin's implementation libraries as an analogy for a library of specifications. The goal is to reuse reviewed descriptions of behavior such as transfers and deposits, with clear assumptions and ways to check implementations against them.",
+            "Participants connect this to interoperability, AI-assisted optimization, and writing code against an agreed specification. The ambition is a workflow in which generated implementations must satisfy the intended properties. A proof remains relative to those properties and assumptions; the meeting does not establish that a complete, safely composable library already exists."
+          ]
+        },
+        {
+          "label": "TOOLING WORKSTREAMS REPORTED IN THE MEETING",
+          "title": "Modeling, faster proofs, and proof-quality analysis",
+          "items": [
+            "Verity addresses the modeling step. The meeting describes it as already funded and in development.",
+            "Turboline addresses proof-generation speed, with Thomas's team working on it. Faster proofs would shorten the feedback cycle when developers change code or properties.",
+            "A second Turboline workstream concerns automated proof-quality analysis. The meeting describes manual checks for vacuous or LLM-cheated proofs and sees potential to automate that review."
+          ],
+          "paragraphs": [
+            "A proof-quality check asks whether a proof meaningfully establishes the intended claim. For example, a property can pass because its preconditions never occur or because the statement omits the behavior people wanted. Tooling must help developers inspect the claim and assumptions as well as the proof result."
+          ]
+        },
+        {
+          "label": "LONGER-TERM DIRECTIONS",
+          "title": "Transaction assertions and verified off-chain compilation",
+          "paragraphs": [
+            "The meeting discusses a transaction-assertion proposal called \"Higota\" in the notes. It draws a comparison with Lighthouse on Solana and an ambition for trustless clear signing on Ledger. Thomas's team is described as having advocated this direction for two years and wanting to review the proposal early. At the time of the meeting, the notes say it was not yet on devnet. The proposal's exact name and current status are not independently confirmed here.",
+            "A formally verified compiler for off-chain Rust or C code is another longer-term direction. The meeting reports better results on basic code than on heavily optimized builds. The aim is to preserve stronger guarantees when moving from source to executable behavior. This is a research direction, not a delivered compiler."
+          ]
+        },
+        {
+          "label": "EXPERIMENTAL TOOLING",
+          "title": "Opt-in research jobs using otherwise unused AI capacity",
+          "paragraphs": [
+            "The notes describe an experimental \"token recycling\" tool that connects expiring Claude or Codex subscriptions to VMs running automated research tasks, including formal verification and optimization. Thomas's team reportedly built it, was not using it, and was open to sharing or collaboration.",
+            "This is recorded as a separate experiment, not an agreed summit deliverable. The notes' claim about terms-of-service compliance has not been independently checked."
+          ]
+        },
+        {
+          "label": "FOLLOW-UP ACTIONS RECORDED ON 24 NOVEMBER",
+          "title": "An article, scoped workstreams, and a possible grant",
+          "items": [
+            "Rick sends Thomas the event photo and media link for the article. The archive does not mark that action complete.",
+            "Thomas writes a recap and practical guidance for in-house formal verification. The meeting records an end-of-year target as feasible.",
+            "Thomas reviews the transaction-assertion proposal and sends bullet points with practical workstreams and rough timeframes. The notes mention 24 or 25 November as the requested timing for those bullets; delivery is not confirmed here.",
+            "A priority idea is a developer tool that guides Web3 engineers through formal verification using their existing AI subscriptions. MetaMask and Aave are examples of intended engineering users, not confirmed partners.",
+            "Rick matches the proposed workstreams against the call and explores potential Ethereum Foundation grant support. A possible grant is not an award or a funding commitment.",
+            "Rick publishes a broader event summary covering the presentations and clips."
+          ],
+          "paragraphs": [
+            "These actions describe the follow-up discussed in the meeting. They are separate from the archive's suggested specification-library pilot below and do not imply that the article, proposal, or tools have already shipped."
+          ]
+        }
+      ]
+    }
+  },
+  "overview": {
+    "slug": "formal-verification",
+    "lead": "Ben and Thomas, Verity",
+    "summary": "The proof is only useful if the specification says the right thing.",
+    "points": [
+      "Start from plain-language intent and small properties.",
+      "Challenge specifications with mutation testing and negated invariants.",
+      "Build reusable properties for transfers and deposits.",
+      "Check whether properties compose safely."
+    ],
+    "next": "Scope practical workstreams with Thomas, publish in-house verification guidance, and develop reviewed specification examples."
+  },
+  "presentation": {
+    "media": {
+      "kind": "clip",
+      "title": "Smart Contract Security & Formal Verification",
+      "filename": "presentation-formal-verification.mp4",
+      "poster": "assets/media/full/presentations/C7653-poster.jpg",
+      "sourceUrl": "https://drive.google.com/file/d/1aiA2hljE2BUmmJ_Dk7zPSNbWcNi0Z72x/view",
+      "description": "A proof is only useful when its specification captures the behavior people intended.",
+      "fullRecording": true,
+      "src": "assets/media/full/presentations/C7653.mp4",
+      "preview": "assets/media/full/presentations/C7653-preview.mp4",
+      "captions": "assets/media/full/presentations/C7653.vtt",
+      "transcript": "assets/media/full/presentations/C7653.txt"
+    },
+    "takeaway": "Start with trustworthy specifications.",
+    "summary": "A proof is only useful when its specification captures the behavior people intended."
+  },
+  "recording": {
+    "group": "presentations",
+    "id": "1aiA2hljE2BUmmJ_Dk7zPSNbWcNi0Z72x",
+    "name": "Copy of C7653.MP4",
+    "bytes": {
+      "video": 22501424,
+      "poster": 92507,
+      "preview": 304623
+    },
+    "url": "https://drive.google.com/file/d/1aiA2hljE2BUmmJ_Dk7zPSNbWcNi0Z72x/view?usp=drivesdk",
+    "source_id": "1aiA2hljE2BUmmJ_Dk7zPSNbWcNi0Z72x",
+    "outputs": {
+      "video": "assets/media/full/presentations/C7653.mp4",
+      "poster": "assets/media/full/presentations/C7653-poster.jpg",
+      "preview": "assets/media/full/presentations/C7653-preview.mp4"
+    },
+    "start": 0,
+    "duration": 519.36,
+    "fingerprint": "391e333766035e12ebc7e9909ec61793340392c1c637b6334f8973f78c6c3ee0",
+    "filename": "Copy of C7653.MP4",
+    "status": "ready",
+    "sha256": {
+      "video": "aa0c583dc9e2f3573102378940a11f33f5128f3ecafb8155bdd257320fbac683",
+      "poster": "116e80cd951fc4752c19934bf7db832ea6a510f353de707ffc5df186eb270991",
+      "preview": "574e35d2f437bfb67e545d98393f20b2183b83c8b7433006ffa4b83e049d0663"
+    },
+    "source_has_audio": true,
+    "captions": "assets/media/full/presentations/C7653.vtt",
+    "transcript": "assets/media/full/presentations/C7653.txt",
+    "assignment": "Assigned presentation"
+  },
+  "originalFileCheck": {
+    "code": "C7653",
+    "sourceId": "1aiA2hljE2BUmmJ_Dk7zPSNbWcNi0Z72x",
+    "bytes": 6778287869,
+    "expectedBytes": 6778287869,
+    "durationSeconds": 519.36,
+    "existingTranscriptDurationSeconds": 519.407166,
+    "hasAudio": true,
+    "status": "matched"
+  },
+  "transcript": {
+    "source": {
+      "group": "presentations",
+      "id": "1aiA2hljE2BUmmJ_Dk7zPSNbWcNi0Z72x",
+      "name": "Copy of C7653.MP4",
+      "bytes": 6778287869,
+      "url": "https://drive.google.com/file/d/1aiA2hljE2BUmmJ_Dk7zPSNbWcNi0Z72x/view?usp=drivesdk"
+    },
+    "durationSeconds": 519.36,
+    "engine": "whisper.cpp",
+    "model": "ggml-large-v3-turbo.bin",
+    "language": "en",
+    "automaticTranscript": true,
+    "complete": true
+  },
+  "relatedInterviews": [
+    {
+      "reel": "5A",
+      "id": "1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi",
+      "placement": "proofs",
+      "table": "formal-verification",
+      "speaker": "Ben · Verity",
+      "topic": "Formal verification",
+      "quote": "The first line of defense should be at the code level.",
+      "start": 17.8,
+      "end": 22.8,
+      "context": "Ben on where formal verification fits, and how to help more developers use it.",
+      "source": {
+        "group": "interviews",
+        "id": "1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi",
+        "name": "Copy of Vertical reel 5A.mp4",
+        "bytes": 448576379,
+        "url": "https://drive.google.com/file/d/1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi/view?usp=drivesdk"
+      },
+      "recording": {
+        "source_id": "1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi",
+        "group": "interviews",
+        "filename": "Copy of Vertical reel 5A.mp4",
+        "outputs": {
+          "video": "assets/media/full/interviews/Vertical-reel-5A.mp4",
+          "poster": "assets/media/full/interviews/Vertical-reel-5A-poster.jpg",
+          "preview": "assets/media/full/interviews/Vertical-reel-5A-preview.mp4"
+        },
+        "start": 0,
+        "duration": 58.791667,
+        "source_has_audio": true,
+        "fingerprint": "4ef4d4789251e58e3dc4649c37a846d5f515ef50628df7e378b732781d6dae3e",
+        "status": "ready",
+        "sha256": {
+          "video": "984133e3f2f4c6a3868dee0c6c0f10cf2b72030874e12c2ae26f243442c4bc3c",
+          "poster": "d658855a4564c2d257e90e130dac7c23a3cab12629a77699f57d55d51ab60ef2",
+          "preview": "d12bc7e30172e859e21d7208cc11815cc2dad71a7d5ea41030741f77aa531af3"
+        },
+        "bytes": {
+          "video": 5225353,
+          "poster": 40726,
+          "preview": 521981
+        },
+        "captions": "assets/media/full/interviews/Vertical-reel-5A.vtt",
+        "transcript": "assets/media/full/interviews/Vertical-reel-5A.txt",
+        "originalSha256": "84572348f991b14bc93cbca769ff421b576c2e8ba4ebe8dcc62ec6a2ff993e55",
+        "localSource": {
+          "archive": "Interviews-20261201T143640Z-1-001.zip",
+          "member": "Interviews/Vertical reel 5A.mp4",
+          "bytes": 448576379
+        },
+        "transcriptEngine": "whisper.cpp",
+        "transcriptModel": "ggml-large-v3-turbo.bin",
+        "posterAt": 18.3
+      },
+      "durationSeconds": 58.791667,
+      "automaticTranscript": true
+    },
+    {
+      "reel": "5B",
+      "id": "1zZ5XpWd58Ijtu52SgcaYgV14QXFloZJP",
+      "placement": "proofs",
+      "table": "formal-verification",
+      "speaker": "Summit interview",
+      "topic": "A verification hot take",
+      "quote": "Formally verify everything",
+      "start": 10.5,
+      "end": 24.8,
+      "context": "A provocative call to revisit verification as its cost falls. The guest’s view, alongside a reminder to invest in OpSec.",
+      "source": {
+        "group": "interviews",
+        "id": "1zZ5XpWd58Ijtu52SgcaYgV14QXFloZJP",
+        "name": "Copy of Vertical reel 5B.mp4",
+        "bytes": 296721833,
+        "url": "https://drive.google.com/file/d/1zZ5XpWd58Ijtu52SgcaYgV14QXFloZJP/view?usp=drivesdk"
+      },
+      "recording": {
+        "source_id": "1zZ5XpWd58Ijtu52SgcaYgV14QXFloZJP",
+        "group": "interviews",
+        "filename": "Copy of Vertical reel 5B.mp4",
+        "outputs": {
+          "video": "assets/media/full/interviews/Vertical-reel-5B.mp4",
+          "poster": "assets/media/full/interviews/Vertical-reel-5B-poster.jpg",
+          "preview": "assets/media/full/interviews/Vertical-reel-5B-preview.mp4"
+        },
+        "start": 0,
+        "duration": 38.875,
+        "source_has_audio": true,
+        "fingerprint": "fb0975b907be9617a7552022b79f4907417b2b345eded63ddeaa18121ce86c50",
+        "status": "ready",
+        "sha256": {
+          "video": "f7d50fe9c063a8d9c983481df40c60149c6ab39a58d6330c5e089192591c911c",
+          "poster": "3cc2c6e24eed9cde4a9f093322f0a82db170bfb54875cfc9798bd0b8beec1316",
+          "preview": "6baff26d5289bc02afef20e4df957aa776c1134ecece5194729288b35faf36e2"
+        },
+        "bytes": {
+          "video": 3504895,
+          "poster": 38764,
+          "preview": 498641
+        },
+        "captions": "assets/media/full/interviews/Vertical-reel-5B.vtt",
+        "transcript": "assets/media/full/interviews/Vertical-reel-5B.txt",
+        "originalSha256": "ad94de335e36927663a465c75c63b2fe61cea0b1d455b2f010dad7782d120401",
+        "localSource": {
+          "archive": "Interviews-20261201T143640Z-1-002.zip",
+          "member": "Interviews/Vertical reel 5B.mp4",
+          "bytes": 296721833
+        },
+        "transcriptEngine": "whisper.cpp",
+        "transcriptModel": "ggml-large-v3-turbo.bin",
+        "posterAt": 11
+      },
+      "durationSeconds": 38.875,
+      "automaticTranscript": true
+    }
+  ]
+}
+```
+
+## Full timestamped recording transcript · C7653
+Automatic transcript, preserved without truncation. 
+
+[00:00:00.000 --> 00:00:25.640] So, we have actually a very important challenge and maybe if you follow social team in the last few months, we've heard of formal verification, which sounds like this very magical solution to, instead of having to be able to test only a few cases, allow you to verify that your code is actually summed compared to certification for every possible input.
+[00:00:25.640 --> 00:00:36.640] So, it sounds like the grab and the idea, the challenge was how can we make this accessible so that everybody actually benefits from it while making it secure.
+[00:00:36.640 --> 00:00:46.640] And clearly, that's not the case right now. Because, well, if you look at the news, you see that the CDs, the hacks, they are not stopping right now.
+[00:00:46.640 --> 00:00:54.640] Even though formal verification is getting more popular, they are actually getting way more bugs, way more hacks. So, how do we fix that?
+[00:00:54.640 --> 00:01:00.000] First, we try to look into what are the challenges.
+[00:01:00.000 --> 00:01:06.000] what are the reasons why a formal education is not used yet.
+[00:01:06.000 --> 00:01:14.000] And we came to the conclusion that the biggest problem, if there was one thing that we could try to improve during this session,
+[00:01:14.000 --> 00:01:18.000] was how to trust the specification.
+[00:01:18.000 --> 00:01:24.000] How can we make sure that our specifications are enough and they actually protect us?
+[00:01:24.000 --> 00:01:34.000] But, it turned out that it was actually too big of a challenge for us, so we decided to split it in two points.
+[00:01:34.000 --> 00:01:42.000] First one, how do you come up with specifications that are as good as you can possibly do?
+[00:01:42.000 --> 00:01:50.000] And second, given existing specifications, maybe given specifications from existing smart contracts or from another team,
+[00:01:50.000 --> 00:01:56.000] how can we make sure that it is correct and how can we improve that?
+[00:01:56.000 --> 00:02:00.000] How can we make criteria to make sure that they are correct?
+[00:02:00.000 --> 00:02:12.000] So it turns out what was done by the first book about producing, creating this new specification and then Pamatin is going to show you the result of that segment.
+[00:02:14.000 --> 00:02:26.000] So, what this group designed is a cycle, a series of steps that we could follow to produce this high quality specification
+[00:02:26.000 --> 00:02:36.000] while at the same time building it in a way that is forwarded, that takes into a common effect that the AI models are getting better.
+[00:02:37.000 --> 00:02:49.000] And it is already applicable now that the idea is that in 2027, when the AI gets much smarter, it would still be relevant and it would actually be better.
+[00:02:50.000 --> 00:03:00.000] Right now, the way you follow this method is you will have an existing project that is done at maybe 70% or so, let's say the definition.
+[00:03:00.000 --> 00:03:04.480] is to come up with human readable specification.
+[00:03:04.480 --> 00:03:07.680] When we say human readable specification,
+[00:03:07.680 --> 00:03:09.840] this is actually quite broad.
+[00:03:09.840 --> 00:03:12.420] There are different levels of the readable
+[00:03:12.420 --> 00:03:16.080] and the idea of this step is to start
+[00:03:16.080 --> 00:03:18.560] with something that is very high level,
+[00:03:18.560 --> 00:03:21.440] so some constructs about your program.
+[00:03:21.440 --> 00:03:23.560] Let's say your program is actually a smart track,
+[00:03:23.560 --> 00:03:25.000] like an Android platform,
+[00:03:25.000 --> 00:03:28.000] and the highest level specification we could give
+[00:03:28.000 --> 00:03:33.120] is I want my user in the deposit money to not use it.
+[00:03:33.120 --> 00:03:35.040] I don't want people to use money.
+[00:03:35.040 --> 00:03:39.440] That's very high level and that's very human friendly.
+[00:03:39.440 --> 00:03:40.880] But you won't stop there.
+[00:03:40.880 --> 00:03:43.840] You will try to go lower level and lower level
+[00:03:43.840 --> 00:03:48.640] until you achieve some list of your variables
+[00:03:48.640 --> 00:03:51.520] still in your natural language.
+[00:03:51.520 --> 00:03:56.640] Like, okay, well, if there is some amount of money
+[00:03:56.640 --> 00:03:58.320] in this one, right?
+[00:03:58.320 --> 00:04:00.000] And that is the best deal.
+[00:04:00.000 --> 00:04:09.000] is always packed by some amount of the game that is of higher or equivalent value,
+[00:04:09.000 --> 00:04:16.000] and actually, if the value of the game doesn't move, then etc. etc.
+[00:04:16.000 --> 00:04:21.000] You will decompose with a very high problem in a set of simpler problems.
+[00:04:21.000 --> 00:04:27.000] Once you write that, and you understand it as a demand, you will formalize it.
+[00:04:27.000 --> 00:04:31.000] And that is something where AI can help.
+[00:04:31.000 --> 00:04:34.000] But for now, we still have to trust humans.
+[00:04:34.000 --> 00:04:37.000] We still have to use humans, actually, to validate the transformation
+[00:04:37.000 --> 00:04:44.000] and ensure that this transformation from human specification to info, CBA,
+[00:04:44.000 --> 00:04:48.000] or any formal specification operation is simple.
+[00:04:48.000 --> 00:04:54.000] And when you have that, when you have this very new specification,
+[00:04:54.000 --> 00:04:58.000] well, it's time to start interrogating and tracing from it.
+[00:04:58.000 --> 00:05:00.000] And then, do the use of humans.
+[00:05:00.000 --> 00:05:05.500] external review. But that is actually your challenge, rather than.
+[00:05:05.500 --> 00:05:18.500] Good, thank you so much Thomas. So again, what is the Slack? The Slack is basically a human, readable text that describes your system, like Slack, or whatever.
+[00:05:18.500 --> 00:05:28.500] So, you can understand it. And in the event of AI, this is super important, because AI becomes increasingly good at everything we notice.
+[00:05:28.500 --> 00:05:35.000] Ascribing what the system should do. This is basically still the task that we assume is going to do.
+[00:05:35.000 --> 00:05:43.000] So, we first have to understand what is a good spec, and the three ideas we came up with.
+[00:05:43.000 --> 00:05:52.000] It has to be simple, to understand. It has to be complete. It should recover all bases, no bugs, obviously.
+[00:05:52.000 --> 00:06:00.000] And we should not overlap it. So, like, better to have more warning than the variable,
+[00:06:00.000 --> 00:06:09.000] we came up with the process that teams can use to internally check their specs
+[00:06:09.000 --> 00:06:19.000] there are steps we just had a problem for example we had mutation testing where you could do implementation testing
+[00:06:19.000 --> 00:06:26.000] and basically they run this huge array of limitations against your specs and check what weights
+[00:06:26.000 --> 00:06:34.000] or we came up with something we called RIT which is recursive invariant negating testing
+[00:06:34.000 --> 00:06:40.000] especially you negate one invariant and then test it you get another and so on
+[00:06:40.000 --> 00:06:49.000] yeah and the third one is actually very interesting which is teams can also categorize the specs
+[00:06:49.000 --> 00:07:00.000] usually you have base specs like this wall or what's the other one deposit or transfer
+[00:07:00.000 --> 00:07:11.000] and we could deduce from this that it would be very beneficial that we actually have standard
+[00:07:11.000 --> 00:07:20.000] specs like transfer deposit functions, these are things that every protocol uses and we
+[00:07:20.000 --> 00:07:28.000] have a huge database on the top of smart contracts, protocols, many of them have fast tests
+[00:07:28.000 --> 00:07:34.000] with invariants, we have hacks, we have protocols that died, we have protocols that were hacked
+[00:07:34.000 --> 00:07:40.000] and then fixed, so we have a before and after of the variants and implementations, huge data
+[00:07:40.000 --> 00:07:46.000] and now the AI becomes feasible to actually create building blocks
+[00:07:46.000 --> 00:07:50.000] Another question is, are these building blocks composable?
+[00:07:50.000 --> 00:07:56.000] Like if we have like withdrawal block and transfer block and we have another block
+[00:07:56.000 --> 00:08:00.000] but still would, it's another question.
+[00:08:00.000 --> 00:08:29.520] And I have to say that Tumas did a crazy good job in moderating this, like wow, how deep can you go in two hours, so basically you guided us to actually go into this new problem, so yeah, with the invention of AI, or maybe HAI, formally education may be instrumental for security on blockchain, so actually we want to end with this call to action, that's really good.
+[00:08:30.000 --> 00:08:33.060] That's a great skill of spectros, thank you so much.
+
+## Full related interview transcript · reel 5A · Formal verification
+Speaker: Ben · Verity
+Context: Ben on where formal verification fits, and how to help more developers use it.
+This is a separate interview, not a table consensus or commitment. Automatic transcript, preserved without truncation.
+
+[00:00:00.040 --> 00:00:03.140] What's up? I'm Austin Griffith. We're at the Ethereum Forward Defense Summit.
+[00:00:03.480 --> 00:00:06.040] I'm here with Ben from Verity.
+[00:00:06.160 --> 00:00:08.900] How's it going? What table? Were you at the formal verification table in there?
+[00:00:08.940 --> 00:00:09.540] Yes, of course.
+[00:00:09.980 --> 00:00:16.540] Formal verification could be our last line of defense in terms of combating AI and creating asymmetric defenses.
+[00:00:16.700 --> 00:00:17.200] Is that true?
+[00:00:17.820 --> 00:00:22.720] I would say that there's many lines of defense, but the first line of defense should be at the code level.
+[00:00:22.860 --> 00:00:24.520] Make sure you have no bugs at the code level.
+[00:00:25.340 --> 00:00:28.240] And formal verification is, to me, the best weapon we have to do that.
+[00:00:28.380 --> 00:00:32.240] Great. And what kinds of things are you discovering in there at the formal verification table?
+[00:00:32.400 --> 00:00:33.380] How is the discussion going?
+[00:00:33.520 --> 00:00:39.520] I think for us, it's more a way to understand people that do not use formal verification so much,
+[00:00:39.900 --> 00:00:41.180] to understand where they're at.
+[00:00:41.620 --> 00:00:43.680] In general, they heard about it on X.
+[00:00:44.480 --> 00:00:46.840] They don't really understand where it is.
+[00:00:46.900 --> 00:00:49.800] And here we have some pretty advanced people, but we have also beginners.
+[00:00:50.160 --> 00:00:54.180] And it permits us to understand where they're at and how we can reach them
+[00:00:54.180 --> 00:00:58.780] and how we can make them use formal application in all of their code going forward.
+
+## Full related interview transcript · reel 5B · A verification hot take
+Speaker: Summit interview
+Context: A provocative call to revisit verification as its cost falls. The guest’s view, alongside a reminder to invest in OpSec.
+This is a separate interview, not a table consensus or commitment. Automatic transcript, preserved without truncation.
+
+[00:00:00.000 --> 00:00:03.420] With AI coming in, we have to rip off the band-aid, security.
+[00:00:03.800 --> 00:00:06.520] What are your hot takes on security right now?
+[00:00:06.620 --> 00:00:10.480] So my hot take would be probably like following what Justin Drake said,
+[00:00:10.540 --> 00:00:14.540] is that you should like go in bunker mode and on your code,
+[00:00:14.600 --> 00:00:17.840] you should like formally verify everything because it's free
+[00:00:17.840 --> 00:00:19.760] compared to what it used to be.
+[00:00:20.400 --> 00:00:23.000] And maybe rewrite everything in Lean because it's free
+[00:00:23.000 --> 00:00:24.720] compared to what it used to be.
+[00:00:24.940 --> 00:00:26.020] So that's free.
+[00:00:26.020 --> 00:00:30.680] But yeah, it's like two on the code, on the formal application,
+[00:00:30.840 --> 00:00:34.120] and one on the overall security and OPSEC and everything.
+[00:00:34.460 --> 00:00:37.680] Formally verify all the things and write everything in Lean.
+[00:00:37.800 --> 00:00:38.160] Exactly.
+[00:00:38.340 --> 00:00:38.560] Great.
+
+## Source material · Historical synthesis excerpt · 26 November 2026
+Source: https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing
+Context: This is earlier source analysis. The current page and later source readbacks can supersede its uncertainties. Recommendations are not commitments.
+
+Smart Contract Security & Formal Verification
+Focus: Trustworthy specifications and reusable verification properties.
+Source: C7653, 01:06–04:48 and 05:08–07:54.
+Presented idea: The hard question is whether a specification expresses the right requirements and is sufficient to protect the system. Begin with human-readable intent, decompose it into smaller properties, and validate its translation into formal statements. Improve existing specifications through mutation testing, checks involving negated invariants, and categorization of reusable behaviors such as transfers and deposits. Historical exploits and fixes could supply examples; whether specification blocks compose safely remains an open question.
+Assessment: One of the strongest public-good opportunities. Build a small reviewed property library that records assumptions, a vulnerable example, a corrected example and an executable check. The valuable contribution is the quality and provenance of the properties. Passing a set of properties must not be presented as proof that every relevant requirement has been captured.
+Current context: Recon publishes invariant-testing tools, including a starter framework and AI-assisted tooling. A useful EFDS contribution should integrate with existing test infrastructure and focus on reviewed properties and their limitations, rather than build another general testing engine.
+
+## Source material · Suggested pilot from the historical synthesis
+Source: https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing
+Context: Source analysis, not an agreed table deliverable.
+
+First public-good pilot: reviewed specification examples
+User: protocol engineers and security reviewers. Proposed first version: 5–10 properties for one narrowly defined contract family, each with plain-language intent, assumptions, an executable invariant, a known-bad example and a corrected example. Have independent reviewers check the properties and their applicability.
+Validation: Two independent teams apply the examples to their own code using existing tools. Confirm that the checks distinguish the intended vulnerable and fixed behaviors. Test combinations explicitly rather than assuming individually useful properties remain sufficient when composed.
+Proposed continuation gate: both teams reuse the material and can explain its assumptions; reviewers identify a meaningful omitted requirement or the checks catch the targeted faulty behavior without misleading claims of completeness. Narrow or stop if every example requires a full bespoke rewrite. Sustained curation needs a maintainer and funding; a repository alone is not the outcome.
+
+## Source material · Shared meeting notes · 24 November
+Source: https://notes.granola.ai/d/f630928a-462d-4cf6-847f-fc998dc12b82
+
+Formal verification standards and developer tooling with Thomas Marchand
+Rick Lamanna
+Nov 24
+Hackathon Table Recap (Mumbai)
+Table split into 2 groups, both focused on formal verification
+Group 1: how to trust specs, especially with AI-generated code
+Consensus: AI is here to stay; use it to add trust, not avoid it
+Group 2: how to create specs semi-autonomously from existing or new code
+SAFE team led methodology recommendations for in-house formal verification
+Key shared conclusion: need a standard library of composable, audited specs
+Analogy: like OpenZeppelin for implementations, but for specifications
+Would enable vibe-coding against a spec with formal proof of correctness
+Delivers interoperability (like ERC-20) + AI optimization + trust
+Tooling and Future Directions
+Two tools identified as critical bottlenecks:
+Modeling tool: Verity (already in development, already funded)
+Proof generation speed: Turboline (already relevant, Thomas’s team working on it)
+Second Turboline workstream: automated proof quality analysis
+Detect vacuous or LLM-cheated proofs; currently done manually
+High automation potential, high value for teams generating proofs
+Higota transaction assertions discussed as a promising formal verification surface
+Similar to Lighthouse on Solana; enables trustless clear signing on Ledger
+Thomas’s team pushed for this 2 years ago; very enthusiastic
+Not yet on devnet, but worth reviewing the proposal early
+Longer-term: formally verified compiler for off-chain code (Rust/C)
+Currently matches basic code; loses ground on heavily optimized builds
+Thomas sees it as the right direction regardless
+Experimental “token recycling” tool: lets devs connect expiring Claude/Codex subscriptions to spin up VMs for auto-research tasks (formal verification, optimization)
+User-initiated, so compliant with ToS
+Thomas’s team built it, not using it; open to sharing or collaborating
+Article and Next Steps
+Blog article: recap of the hackathon table, best practices for in-house formal verification
+Thomas can write it; needs event photos (Rick to send the media link)
+Deadline: end of year (Thomas confirmed feasible)
+Rick to publish a broader event summary thread covering all presentations and clips
+Thomas to send bullet points on practical workstreams and rough timeframes via Telegram
+Priority idea: developer tool to guide Web3 engineers (MetaMask, Aave, etc.) through formal verification using their existing AI subscriptions
+Rick to match bullets against this call transcript and explore EF grant potential
+Next Steps
+Send Thomas the event photo/media link (Rick)
+He needs it to illustrate the blog article.
+Review Higota transaction assertion proposal (Thomas)
+Thomas's team is keen to explore formal verification at the transaction level; worth engaging before devnet.
+Send bullet points on practical workstreams and timeframes (Thomas)
+Target: today or 25th November. Rick will use these to scope a potential EF grant and next year's collaboration.

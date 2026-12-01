@@ -1,0 +1,24 @@
+[00:00:00.000 --> 00:00:06.460] Okay, you said that the OPSEC table was one of the last to fill, but any other like meta
+[00:00:06.460 --> 00:00:09.660] observations of the Ethereum forward security?
+[00:00:09.920 --> 00:00:13.100] Everybody knows that this is worth working on.
+[00:00:13.220 --> 00:00:17.860] Like everybody is committed to contribute their best because they know that, hey, everything
+[00:00:17.860 --> 00:00:19.080] is downstream of security.
+[00:00:19.600 --> 00:00:26.420] My joke today, my opening joke was, I want to put an ERC to rename crops to scrop because
+[00:00:26.420 --> 00:00:28.000] S is in the front.
+[00:00:28.140 --> 00:00:28.400] Okay.
+[00:00:28.400 --> 00:00:35.660] Front load security because, you know, censorship resistant, open source, private is all nice.
+[00:00:36.100 --> 00:00:37.060] But security has got to come from it.
+[00:00:37.060 --> 00:00:42.740] But if it's not secure, everything is downstream of security and everybody is committed to kind
+[00:00:42.740 --> 00:00:47.120] of working on this and building this together because, yeah, we better.
+[00:00:47.360 --> 00:00:53.120] Like the threats that are coming to our industry and to beyond our industry, like to web 2, like
+[00:00:53.120 --> 00:01:00.000] with AI, it's really sophisticated and there's high leverage available for people to attack
+[00:01:00.000 --> 00:01:02.100] with very low resources, you know?
+[00:01:02.100 --> 00:01:04.040] You with an obliterated model
+[00:01:04.040 --> 00:01:06.380] and a little bit of Mac minis can stitch up
+[00:01:06.380 --> 00:01:08.440] very sophisticated attacks, that's crazy.
+[00:01:08.440 --> 00:01:09.940] And we need to make sure
+[00:01:09.940 --> 00:01:12.240] that we have all our best minds working on this.
+[00:01:12.240 --> 00:01:14.140] - We hosted a CTF at DevCon
+[00:01:14.140 --> 00:01:16.760] and the winner was using his phone.
+[00:01:16.760 --> 00:01:18.920] Winner and third place was using their phone,
+[00:01:18.920 --> 00:01:20.400] kind of CTF, imagine that, yeah.

@@ -1,0 +1,76 @@
+[00:00:00.000 --> 00:00:25.640] So, we have actually a very important challenge and maybe if you follow social team in the last few months, we've heard of formal verification, which sounds like this very magical solution to, instead of having to be able to test only a few cases, allow you to verify that your code is actually summed compared to certification for every possible input.
+[00:00:25.640 --> 00:00:36.640] So, it sounds like the grab and the idea, the challenge was how can we make this accessible so that everybody actually benefits from it while making it secure.
+[00:00:36.640 --> 00:00:46.640] And clearly, that's not the case right now. Because, well, if you look at the news, you see that the CDs, the hacks, they are not stopping right now.
+[00:00:46.640 --> 00:00:54.640] Even though formal verification is getting more popular, they are actually getting way more bugs, way more hacks. So, how do we fix that?
+[00:00:54.640 --> 00:01:00.000] First, we try to look into what are the challenges.
+[00:01:00.000 --> 00:01:06.000] what are the reasons why a formal education is not used yet.
+[00:01:06.000 --> 00:01:14.000] And we came to the conclusion that the biggest problem, if there was one thing that we could try to improve during this session,
+[00:01:14.000 --> 00:01:18.000] was how to trust the specification.
+[00:01:18.000 --> 00:01:24.000] How can we make sure that our specifications are enough and they actually protect us?
+[00:01:24.000 --> 00:01:34.000] But, it turned out that it was actually too big of a challenge for us, so we decided to split it in two points.
+[00:01:34.000 --> 00:01:42.000] First one, how do you come up with specifications that are as good as you can possibly do?
+[00:01:42.000 --> 00:01:50.000] And second, given existing specifications, maybe given specifications from existing smart contracts or from another team,
+[00:01:50.000 --> 00:01:56.000] how can we make sure that it is correct and how can we improve that?
+[00:01:56.000 --> 00:02:00.000] How can we make criteria to make sure that they are correct?
+[00:02:00.000 --> 00:02:12.000] So it turns out what was done by the first book about producing, creating this new specification and then Pamatin is going to show you the result of that segment.
+[00:02:14.000 --> 00:02:26.000] So, what this group designed is a cycle, a series of steps that we could follow to produce this high quality specification
+[00:02:26.000 --> 00:02:36.000] while at the same time building it in a way that is forwarded, that takes into a common effect that the AI models are getting better.
+[00:02:37.000 --> 00:02:49.000] And it is already applicable now that the idea is that in 2027, when the AI gets much smarter, it would still be relevant and it would actually be better.
+[00:02:50.000 --> 00:03:00.000] Right now, the way you follow this method is you will have an existing project that is done at maybe 70% or so, let's say the definition.
+[00:03:00.000 --> 00:03:04.480] is to come up with human readable specification.
+[00:03:04.480 --> 00:03:07.680] When we say human readable specification,
+[00:03:07.680 --> 00:03:09.840] this is actually quite broad.
+[00:03:09.840 --> 00:03:12.420] There are different levels of the readable
+[00:03:12.420 --> 00:03:16.080] and the idea of this step is to start
+[00:03:16.080 --> 00:03:18.560] with something that is very high level,
+[00:03:18.560 --> 00:03:21.440] so some constructs about your program.
+[00:03:21.440 --> 00:03:23.560] Let's say your program is actually a smart track,
+[00:03:23.560 --> 00:03:25.000] like an Android platform,
+[00:03:25.000 --> 00:03:28.000] and the highest level specification we could give
+[00:03:28.000 --> 00:03:33.120] is I want my user in the deposit money to not use it.
+[00:03:33.120 --> 00:03:35.040] I don't want people to use money.
+[00:03:35.040 --> 00:03:39.440] That's very high level and that's very human friendly.
+[00:03:39.440 --> 00:03:40.880] But you won't stop there.
+[00:03:40.880 --> 00:03:43.840] You will try to go lower level and lower level
+[00:03:43.840 --> 00:03:48.640] until you achieve some list of your variables
+[00:03:48.640 --> 00:03:51.520] still in your natural language.
+[00:03:51.520 --> 00:03:56.640] Like, okay, well, if there is some amount of money
+[00:03:56.640 --> 00:03:58.320] in this one, right?
+[00:03:58.320 --> 00:04:00.000] And that is the best deal.
+[00:04:00.000 --> 00:04:09.000] is always packed by some amount of the game that is of higher or equivalent value,
+[00:04:09.000 --> 00:04:16.000] and actually, if the value of the game doesn't move, then etc. etc.
+[00:04:16.000 --> 00:04:21.000] You will decompose with a very high problem in a set of simpler problems.
+[00:04:21.000 --> 00:04:27.000] Once you write that, and you understand it as a demand, you will formalize it.
+[00:04:27.000 --> 00:04:31.000] And that is something where AI can help.
+[00:04:31.000 --> 00:04:34.000] But for now, we still have to trust humans.
+[00:04:34.000 --> 00:04:37.000] We still have to use humans, actually, to validate the transformation
+[00:04:37.000 --> 00:04:44.000] and ensure that this transformation from human specification to info, CBA,
+[00:04:44.000 --> 00:04:48.000] or any formal specification operation is simple.
+[00:04:48.000 --> 00:04:54.000] And when you have that, when you have this very new specification,
+[00:04:54.000 --> 00:04:58.000] well, it's time to start interrogating and tracing from it.
+[00:04:58.000 --> 00:05:00.000] And then, do the use of humans.
+[00:05:00.000 --> 00:05:05.500] external review. But that is actually your challenge, rather than.
+[00:05:05.500 --> 00:05:18.500] Good, thank you so much Thomas. So again, what is the Slack? The Slack is basically a human, readable text that describes your system, like Slack, or whatever.
+[00:05:18.500 --> 00:05:28.500] So, you can understand it. And in the event of AI, this is super important, because AI becomes increasingly good at everything we notice.
+[00:05:28.500 --> 00:05:35.000] Ascribing what the system should do. This is basically still the task that we assume is going to do.
+[00:05:35.000 --> 00:05:43.000] So, we first have to understand what is a good spec, and the three ideas we came up with.
+[00:05:43.000 --> 00:05:52.000] It has to be simple, to understand. It has to be complete. It should recover all bases, no bugs, obviously.
+[00:05:52.000 --> 00:06:00.000] And we should not overlap it. So, like, better to have more warning than the variable,
+[00:06:00.000 --> 00:06:09.000] we came up with the process that teams can use to internally check their specs
+[00:06:09.000 --> 00:06:19.000] there are steps we just had a problem for example we had mutation testing where you could do implementation testing
+[00:06:19.000 --> 00:06:26.000] and basically they run this huge array of limitations against your specs and check what weights
+[00:06:26.000 --> 00:06:34.000] or we came up with something we called RIT which is recursive invariant negating testing
+[00:06:34.000 --> 00:06:40.000] especially you negate one invariant and then test it you get another and so on
+[00:06:40.000 --> 00:06:49.000] yeah and the third one is actually very interesting which is teams can also categorize the specs
+[00:06:49.000 --> 00:07:00.000] usually you have base specs like this wall or what's the other one deposit or transfer
+[00:07:00.000 --> 00:07:11.000] and we could deduce from this that it would be very beneficial that we actually have standard
+[00:07:11.000 --> 00:07:20.000] specs like transfer deposit functions, these are things that every protocol uses and we
+[00:07:20.000 --> 00:07:28.000] have a huge database on the top of smart contracts, protocols, many of them have fast tests
+[00:07:28.000 --> 00:07:34.000] with invariants, we have hacks, we have protocols that died, we have protocols that were hacked
+[00:07:34.000 --> 00:07:40.000] and then fixed, so we have a before and after of the variants and implementations, huge data
+[00:07:40.000 --> 00:07:46.000] and now the AI becomes feasible to actually create building blocks
+[00:07:46.000 --> 00:07:50.000] Another question is, are these building blocks composable?
+[00:07:50.000 --> 00:07:56.000] Like if we have like withdrawal block and transfer block and we have another block
+[00:07:56.000 --> 00:08:00.000] but still would, it's another question.
+[00:08:00.000 --> 00:08:29.520] And I have to say that Tumas did a crazy good job in moderating this, like wow, how deep can you go in two hours, so basically you guided us to actually go into this new problem, so yeah, with the invention of AI, or maybe HAI, formally education may be instrumental for security on blockchain, so actually we want to end with this call to action, that's really good.
+[00:08:30.000 --> 00:08:33.060] That's a great skill of spectros, thank you so much.

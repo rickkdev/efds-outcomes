@@ -45,10 +45,14 @@ def transcribe(source, output, temp, tool_paths):
     final = base.with_suffix('.json')
     if final.exists():
         previous = json.loads(final.read_text())
-        if previous.get('complete') and previous.get('source', {}).get('id') == source['id'] and all(base.with_suffix(extension).exists() for extension in ('.txt', '.vtt')):
+        same_input = not tool_paths.source_dir or previous.get('audioFormat') == 'Local original recording'
+        if same_input and previous.get('complete') and previous.get('source', {}).get('id') == source['id'] and all(base.with_suffix(extension).exists() for extension in ('.txt', '.vtt')):
             return previous
-    audio = temp / 'source.m4a'
-    run([tool_paths.yt_dlp, '--no-playlist', '--quiet', '--no-warnings', '--retries', '2', '-f', '140', '-o', str(audio), source['url']])
+    audio = tool_paths.source_dir / source['name'] if tool_paths.source_dir else temp / 'source.m4a'
+    if not tool_paths.source_dir:
+        run([tool_paths.yt_dlp, '--no-playlist', '--quiet', '--no-warnings', '--retries', '2', '-f', '140', '-o', str(audio), source['url']])
+    elif audio.stat().st_size != source['bytes']:
+        raise ValueError('Local source size differs from inventory')
     duration = float(run([tool_paths.ffprobe, '-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', str(audio)]).strip())
     segments = []
     chunks = []
@@ -71,13 +75,14 @@ def transcribe(source, output, temp, tool_paths):
         chunks.append({'startSeconds': start, 'endSeconds': min(start + 60, duration), 'segments': len(chunk_segments)})
         wav.unlink()
         chunk.with_suffix('.json').unlink()
-    result = {'source': source, 'audioFormat': 'Drive playback format 140 (AAC)', 'durationSeconds': duration, 'model': Path(tool_paths.model).name, 'engine': 'whisper.cpp', 'language': 'en', 'automaticTranscript': True, 'complete': True, 'chunks': chunks, 'segments': segments}
+    result = {'source': source, 'audioFormat': 'Local original recording' if tool_paths.source_dir else 'Drive playback format 140 (AAC)', 'durationSeconds': duration, 'model': Path(tool_paths.model).name, 'engine': 'whisper.cpp', 'language': 'en', 'automaticTranscript': True, 'complete': True, 'chunks': chunks, 'segments': segments}
     save(final, result)
     base.with_suffix('.txt').write_text('\n'.join(f"[{stamp(x['startMs'])} --> {stamp(x['endMs'])}] {x['text']}" for x in segments) + '\n')
     base.with_suffix('.vtt').write_text('WEBVTT\n\n' + '\n\n'.join(f"{stamp(x['startMs'])} --> {stamp(x['endMs'])}\n{x['text']}" for x in segments) + '\n')
     # Verify all three durable outputs before removing the downloaded audio.
     assert json.loads(final.read_text())['complete'] and base.with_suffix('.vtt').exists() and base.with_suffix('.txt').exists()
-    audio.unlink()
+    if not tool_paths.source_dir:
+        audio.unlink()
     print(f"complete {source['name']} {duration:.1f}s {len(segments)} segments", flush=True)
     return result
 
@@ -85,6 +90,9 @@ def transcribe(source, output, temp, tool_paths):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd())
+    parser.add_argument('--source-dir', type=Path, help='Directory of local originals named as in the inventory')
+    parser.add_argument('--output', type=Path, help='Transcript output directory')
+    parser.add_argument('--group', choices=['interviews', 'presentations', 'keynotes'], help='Transcribe one source group')
     parser.add_argument('--yt-dlp', default=YTDLP, help='yt-dlp executable path')
     parser.add_argument('--whisper', default=WHISPER, help='whisper-cli executable path')
     parser.add_argument('--model', default=MODEL, help='whisper.cpp model path')
@@ -93,8 +101,10 @@ def main():
     args = parser.parse_args()
     videos = json.loads((args.root / 'media/video-inventory.json').read_text())['videos']
     inventory = [source for source in videos if source['group'] in ('interviews', 'presentations', 'keynotes')]
+    if args.group:
+        inventory = [source for source in inventory if source['group'] == args.group]
     inventory.sort(key=lambda x: ({'interviews': 0, 'presentations': 1, 'keynotes': 2}[x['group']], x['name']))
-    output = args.root / '.audit/transcripts'
+    output = args.output or args.root / '.audit/transcripts'
     output.mkdir(parents=True, exist_ok=True)
     report = {'automaticTranscripts': True, 'sourcesExpected': len(inventory), 'sources': [], 'startedAt': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}
     with tempfile.TemporaryDirectory(prefix='efds-transcribe-') as directory:

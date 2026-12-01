@@ -6,79 +6,170 @@
     "bytes": 566523622,
     "url": "https://drive.google.com/file/d/17h1ZvtMH6yLOaF8ZDaPEfqR4Hxcyumb0/view?usp=drivesdk"
   },
-  "audioFormat": "Drive playback format 140 (AAC)",
-  "durationSeconds": 74.303855,
-  "model": "whisper.cpp large-v3-turbo",
+  "audioFormat": "Local original recording",
+  "durationSeconds": 74.25,
+  "model": "ggml-large-v3-turbo.bin",
+  "engine": "whisper.cpp",
   "language": "en",
   "automaticTranscript": true,
   "complete": true,
   "chunks": [
     {
       "startSeconds": 0,
-      "endSeconds": 74.303855,
-      "segments": 12
+      "endSeconds": 60,
+      "segments": 27
+    },
+    {
+      "startSeconds": 60,
+      "endSeconds": 74.25,
+      "segments": 2
     }
   ],
   "segments": [
     {
       "startMs": 0,
-      "endMs": 3940,
-      "text": "What's up? I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit. I'm here with"
+      "endMs": 1240,
+      "text": "What's up, I'm Austin Griffith."
     },
     {
-      "startMs": 3940,
-      "endMs": 10960,
-      "text": "ZeroX Rajiv. We're talking about OPSEC right now. You said that basically it's about the weakest link"
+      "startMs": 1240,
+      "endMs": 3440,
+      "text": "We're here at the Ethereum Forward Defense Summit."
     },
     {
-      "startMs": 10960,
-      "endMs": 14440,
-      "text": "in the chain and that's what we have to worry about right now with Web3 security. Do you want"
+      "startMs": 3440,
+      "endMs": 4840,
+      "text": "I'm here with 0xRajiv."
     },
     {
-      "startMs": 14440,
-      "endMs": 20660,
-      "text": "to expound on that? Absolutely. So I think from an Ethereum ecosystem perspective, I think we've"
+      "startMs": 4840,
+      "endMs": 7300,
+      "text": "We're talking about OPSEC right now."
     },
     {
-      "startMs": 20660,
-      "endMs": 27020,
-      "text": "done a fantastic job in the last 10 years on smart contract security. So our on-chain"
+      "startMs": 7300,
+      "endMs": 11000,
+      "text": "You said that basically it's about the weakest link"
     },
     {
-      "startMs": 27020,
-      "endMs": 34820,
-      "text": "with smart contract audits and just a lot of eyes on the code, on the processes, people's"
+      "startMs": 11000,
+      "endMs": 12940,
+      "text": "in the chain and that's what we have to worry about"
     },
     {
-      "startMs": 34820,
-      "endMs": 40260,
-      "text": "perceptions. We have done a fantastic job. But security is all about the weakest link."
+      "startMs": 12940,
+      "endMs": 14180,
+      "text": "right now with Web3 Security."
     },
     {
-      "startMs": 40440,
-      "endMs": 46660,
-      "text": "One dude's laptop. Exactly. One person's laptop, one person. It could be your supply chain. It"
+      "startMs": 14180,
+      "endMs": 15480,
+      "text": "Do you want to expound on that?"
     },
     {
-      "startMs": 46660,
-      "endMs": 52420,
-      "text": "could be that one binary that you download. It could be a single wallet. It could be using"
+      "startMs": 15480,
+      "endMs": 16320,
+      "text": "Absolutely."
     },
     {
-      "startMs": 52420,
-      "endMs": 61200,
-      "text": "the same laptop for work as well as other things. All these things, right? So that I think is"
+      "startMs": 16320,
+      "endMs": 20100,
+      "text": "So I think from an Ethereum ecosystem perspective,"
     },
     {
-      "startMs": 61200,
-      "endMs": 67740,
-      "text": "repeatedly where we have fallen short as a community. And the biggest hacks, as you know,"
+      "startMs": 20100,
+      "endMs": 24040,
+      "text": "I think we've done a fantastic job in the last 10 years"
     },
     {
-      "startMs": 67740,
-      "endMs": 74280,
-      "text": "in the Ethereum ecosystem or broadly in crypto have been because of lack of OPSEC."
+      "startMs": 24040,
+      "endMs": 26040,
+      "text": "on smart contract security."
+    },
+    {
+      "startMs": 26040,
+      "endMs": 29320,
+      "text": "So our on-chain, smart contract audits"
+    },
+    {
+      "startMs": 29320,
+      "endMs": 33260,
+      "text": "and just a lot of eyes on the code,"
+    },
+    {
+      "startMs": 33260,
+      "endMs": 36640,
+      "text": "on the processes, people's perceptions."
+    },
+    {
+      "startMs": 36640,
+      "endMs": 37980,
+      "text": "We have done a fantastic job."
+    },
+    {
+      "startMs": 37980,
+      "endMs": 40360,
+      "text": "But security is all about the weakest link."
+    },
+    {
+      "startMs": 40360,
+      "endMs": 41680,
+      "text": "One dude's laptop."
+    },
+    {
+      "startMs": 41680,
+      "endMs": 42520,
+      "text": "Exactly."
+    },
+    {
+      "startMs": 42520,
+      "endMs": 45020,
+      "text": "One person's laptop, one person."
+    },
+    {
+      "startMs": 45020,
+      "endMs": 46520,
+      "text": "It could be your supply chain."
+    },
+    {
+      "startMs": 46520,
+      "endMs": 49140,
+      "text": "It could be that one binary that you download."
+    },
+    {
+      "startMs": 49140,
+      "endMs": 50860,
+      "text": "It could be a single wallet."
+    },
+    {
+      "startMs": 50860,
+      "endMs": 54720,
+      "text": "It could be using the same laptop for work"
+    },
+    {
+      "startMs": 54720,
+      "endMs": 57060,
+      "text": "as well as other things."
+    },
+    {
+      "startMs": 57060,
+      "endMs": 58640,
+      "text": "All these things, right?"
+    },
+    {
+      "startMs": 58640,
+      "endMs": 60000,
+      "text": "not I think"
+    },
+    {
+      "startMs": 60000,
+      "endMs": 66360,
+      "text": "repeatedly where we have fallen short as a community and the biggest hacks as you"
+    },
+    {
+      "startMs": 66360,
+      "endMs": 74240,
+      "text": "know in the Ethereum ecosystem or broadly in crypto have been because of lack of OPSEC"
     }
   ]
 }

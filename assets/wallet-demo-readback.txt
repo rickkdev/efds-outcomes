@@ -1,0 +1,28 @@
+Wallet policy demo: OCR and visual readback of C7649
+
+Source: full presentation recording C7649. Approximate inspection window 01:05-02:15.
+Method: seven cropped frames at ten-second intervals, Tesseract OCR, then visual checks of the guest program and PolicyInput structure. This is a readback of projected code, not a recovered repository, reproduced execution, or security audit. Unreadable code and raw terminal identifiers are omitted.
+
+Observed project and proof system
+- The screen shows Rust source files main.rs, policy.rs, merkle.rs, and lib.rs.
+- The terminal labels the demo "Private Policy Account", "zk-verified transfer authorization", and "powered by SP1".
+- The guest calls the sp1_zkvm API, which corroborates the SP1 label.
+
+Observed policy input
+- PolicyInput has roles_root: B256, role: B256, transfer: Transfer, signature: Bytes, and proof: Vec<B256>.
+- A displayed comment describes signature encoding as 65-byte r || s || v, with v as 27/28 or 0/1.
+- Another comment describes sibling hashes from a (signer, role) leaf up to roles_root.
+- The screen also shows transfer fields amount: uint256 and nonce: uint64. Other transfer fields are not transcribed here because they are outside the inspected view.
+
+Observed execution flow
+- The guest reads PolicyInput through sp1_zkvm::io::read.
+- It calls evaluate(&input) and uses expect("policy rejected the transfer").
+- It commits ABI-encoded public values through sp1_zkvm::io::commit_slice.
+- Displayed source comments say the signature and Merkle proof stay with the prover while selected values become public.
+- The terminal reports successful proof generation and verification. This records what the presenter displayed, not a run independently reproduced for this archive.
+
+Interpretation
+The demo illustrates proving that a transfer follows a private account policy using a signature and role-membership evidence. It does not by itself establish the privacy of every input, replay protection, complete timelock or exit behavior, on-chain enforcement, proof latency, or production readiness. Those require the implementation and separate verification.
+
+Relation to the table notes
+The notes discuss account policies, policy-update delays, notification channels, guardian cancellation, permissionless execution, and an exit kit. The recording starts mid-discussion of an exit kit and then switches to the proof demo. The displayed proof demo should not be treated as an implementation of every policy idea in the notes.

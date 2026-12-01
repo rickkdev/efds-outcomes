@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "sourcesExpected": 14,
+  "sources": [
+    {
+      "id": "17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM",
+      "name": "Vertical reel 1A.mp4",
+      "status": "complete",
+      "durationSeconds": 31.708333,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-002.zip",
+        "member": "Interviews/Vertical reel 1A.mp4",
+        "bytes": 242691091
+      },
+      "originalSha256": "aca8dd5c513ebf6e7475c3512d345e9ba14b83f1375a3103e961e4159cbd9c14",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-1a-mp4.json"
+    },
+    {
+      "id": "1dNQwZHXoRWeVt7Zpdc8sC2LTKCD9rPcV",
+      "name": "Vertical reel 1B.mp4",
+      "status": "complete",
+      "durationSeconds": 75.75,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-003.zip",
+        "member": "Interviews/Vertical reel 1B.mp4",
+        "bytes": 577128824
+      },
+      "originalSha256": "e8bfb7e5d4b362ae5697e0bc2ee26656b9ad2d1a6c25b58823c773b71a0a30e1",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-1b-mp4.json"
+    },
+    {
+      "id": "1ieqJqN9pfGFzQFAW2TE5X3WFJ1sHlgQ5",
+      "name": "Vertical reel 2.mp4",
+      "status": "complete",
+      "durationSeconds": 44.416667,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-003.zip",
+        "member": "Interviews/Vertical reel 2.mp4",
+        "bytes": 338535166
+      },
+      "originalSha256": "5e10694f6fb52885110700c4b1e7049463ea9a736935ee0c5d6e43e86c72a796",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-2-mp4.json"
+    },
+    {
+      "id": "1O9aWLmlGpWCA3xvOeSHOSwdl9Ao5ARf7",
+      "name": "Vertical reel 3A.mp4",
+      "status": "complete",
+      "durationSeconds": 33.958333,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-003.zip",
+        "member": "Interviews/Vertical reel 3A.mp4",
+        "bytes": 257564768
+      },
+      "originalSha256": "2b29df3644af628ebac1a22cf19d03b843fa5f7f9a2bc97d22fe98f7b9d1fee8",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-3a-mp4.json"
+    },
+    {
+      "id": "1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ",
+      "name": "Vertical reel 3B.mp4",
+      "status": "complete",
+      "durationSeconds": 29.333333,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-001.zip",
+        "member": "Interviews/Vertical reel 3B.mp4",
+        "bytes": 224092529
+      },
+      "originalSha256": "76986581aeb12bdf7b53f3857eebc693b56635547720373a16caaa52806cae4f",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-3b-mp4.json"
+    },
+    {
+      "id": "1PDQmE-dL8FTXp4u80vUplFbRvLSCbenk",
+      "name": "Vertical reel 4.mp4",
+      "status": "complete",
+      "durationSeconds": 78.125,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-004.zip",
+        "member": "Interviews/Vertical reel 4.mp4",
+        "bytes": 596174309
+      },
+      "originalSha256": "3a8459c9b93656fc7f3c5873b810b036c889352608b4c2972b694c92e263918f",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-4-mp4.json"
+    },
+    {
+      "id": "1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi",
+      "name": "Vertical reel 5A.mp4",
+      "status": "complete",
+      "durationSeconds": 58.791667,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-001.zip",
+        "member": "Interviews/Vertical reel 5A.mp4",
+        "bytes": 448576379
+      },
+      "originalSha256": "84572348f991b14bc93cbca769ff421b576c2e8ba4ebe8dcc62ec6a2ff993e55",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-5a-mp4.json"
+    },
+    {
+      "id": "1zZ5XpWd58Ijtu52SgcaYgV14QXFloZJP",
+      "name": "Vertical reel 5B.mp4",
+      "status": "complete",
+      "durationSeconds": 38.875,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-002.zip",
+        "member": "Interviews/Vertical reel 5B.mp4",
+        "bytes": 296721833
+      },
+      "originalSha256": "ad94de335e36927663a465c75c63b2fe61cea0b1d455b2f010dad7782d120401",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-5b-mp4.json"
+    },
+    {
+      "id": "1ciMVdKLICdU_Ya5rXsS0mQxJwn_KFcCo",
+      "name": "Vertical reel 6.mp4",
+      "status": "complete",
+      "durationSeconds": 79.5,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-002.zip",
+        "member": "Interviews/Vertical reel 6.mp4",
+        "bytes": 607442566
+      },
+      "originalSha256": "cce9bcb8800b773c30d685721140d5f08038ac73db77a8cec34955e263b5c36d",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-6-mp4.json"
+    },
+    {
+      "id": "17h1ZvtMH6yLOaF8ZDaPEfqR4Hxcyumb0",
+      "name": "Vertical reel 7A.mp4",
+      "status": "complete",
+      "durationSeconds": 74.25,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-003.zip",
+        "member": "Interviews/Vertical reel 7A.mp4",
+        "bytes": 566523622
+      },
+      "originalSha256": "ff463b9900e2e395d11502c9b501295fd248fce4fe5ccfe888678a8c10dcbcba",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-7a-mp4.json"
+    },
+    {
+      "id": "1kAeK7ccKJEmk2vJJqhiu1e_noOD1ce0V",
+      "name": "Vertical reel 7B.mp4",
+      "status": "complete",
+      "durationSeconds": 71.5,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-001.zip",
+        "member": "Interviews/Vertical reel 7B.mp4",
+        "bytes": 547150656
+      },
+      "originalSha256": "5582aff726e3768b643fd05f3cfc78a8a326574f42bd607107e1fb2683d77026",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-7b-mp4.json"
+    },
+    {
+      "id": "1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6",
+      "name": "Vertical reel 8A.mp4",
+      "status": "complete",
+      "durationSeconds": 47.166667,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-002.zip",
+        "member": "Interviews/Vertical reel 8A.mp4",
+        "bytes": 361310428
+      },
+      "originalSha256": "10ad2dd66bb1faf6b54ec7ba0be2e58d16e2b45effc0851000683cbd3373ab66",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-8a-mp4.json"
+    },
+    {
+      "id": "1PqfWc05tKmS09XnNVQ9_SiUE_66bplPz",
+      "name": "Vertical reel 8B.mp4",
+      "status": "complete",
+      "durationSeconds": 80.416667,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-002.zip",
+        "member": "Interviews/Vertical reel 8B.mp4",
+        "bytes": 615444134
+      },
+      "originalSha256": "0ecffc942ac5a697b3fffd7d97dcd65388a3d8cedd9000516d1fb9f5f7deaabf",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-8b-mp4.json"
+    },
+    {
+      "id": "1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk",
+      "name": "Vertical reel 9.mp4",
+      "status": "complete",
+      "durationSeconds": 110.208333,
+      "localSource": {
+        "archive": "Interviews-20261201T143640Z-1-001.zip",
+        "member": "Interviews/Vertical reel 9.mp4",
+        "bytes": 842310932
+      },
+      "originalSha256": "46554f6847b960247a43c60cfd7f6ea6b674118182698f3d94e756945287b088",
+      "transcript": "media/transcripts/interviews-copy-of-vertical-reel-9-mp4.json"
+    }
+  ],
+  "complete": true,
+  "sourcesComplete": 14
+}

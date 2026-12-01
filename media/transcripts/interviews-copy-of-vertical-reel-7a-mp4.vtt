@@ -1,37 +1,88 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.940
-What's up? I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit. I'm here with
+00:00:00.000 --> 00:00:01.240
+What's up, I'm Austin Griffith.
 
-00:00:03.940 --> 00:00:10.960
-ZeroX Rajiv. We're talking about OPSEC right now. You said that basically it's about the weakest link
+00:00:01.240 --> 00:00:03.440
+We're here at the Ethereum Forward Defense Summit.
 
-00:00:10.960 --> 00:00:14.440
-in the chain and that's what we have to worry about right now with Web3 security. Do you want
+00:00:03.440 --> 00:00:04.840
+I'm here with 0xRajiv.
 
-00:00:14.440 --> 00:00:20.660
-to expound on that? Absolutely. So I think from an Ethereum ecosystem perspective, I think we've
+00:00:04.840 --> 00:00:07.300
+We're talking about OPSEC right now.
 
-00:00:20.660 --> 00:00:27.020
-done a fantastic job in the last 10 years on smart contract security. So our on-chain
+00:00:07.300 --> 00:00:11.000
+You said that basically it's about the weakest link
 
-00:00:27.020 --> 00:00:34.820
-with smart contract audits and just a lot of eyes on the code, on the processes, people's
+00:00:11.000 --> 00:00:12.940
+in the chain and that's what we have to worry about
 
-00:00:34.820 --> 00:00:40.260
-perceptions. We have done a fantastic job. But security is all about the weakest link.
+00:00:12.940 --> 00:00:14.180
+right now with Web3 Security.
 
-00:00:40.440 --> 00:00:46.660
-One dude's laptop. Exactly. One person's laptop, one person. It could be your supply chain. It
+00:00:14.180 --> 00:00:15.480
+Do you want to expound on that?
 
-00:00:46.660 --> 00:00:52.420
-could be that one binary that you download. It could be a single wallet. It could be using
+00:00:15.480 --> 00:00:16.320
+Absolutely.
 
-00:00:52.420 --> 00:01:01.200
-the same laptop for work as well as other things. All these things, right? So that I think is
+00:00:16.320 --> 00:00:20.100
+So I think from an Ethereum ecosystem perspective,
 
-00:01:01.200 --> 00:01:07.740
-repeatedly where we have fallen short as a community. And the biggest hacks, as you know,
+00:00:20.100 --> 00:00:24.040
+I think we've done a fantastic job in the last 10 years
 
-00:01:07.740 --> 00:01:14.280
-in the Ethereum ecosystem or broadly in crypto have been because of lack of OPSEC.
+00:00:24.040 --> 00:00:26.040
+on smart contract security.
+
+00:00:26.040 --> 00:00:29.320
+So our on-chain, smart contract audits
+
+00:00:29.320 --> 00:00:33.260
+and just a lot of eyes on the code,
+
+00:00:33.260 --> 00:00:36.640
+on the processes, people's perceptions.
+
+00:00:36.640 --> 00:00:37.980
+We have done a fantastic job.
+
+00:00:37.980 --> 00:00:40.360
+But security is all about the weakest link.
+
+00:00:40.360 --> 00:00:41.680
+One dude's laptop.
+
+00:00:41.680 --> 00:00:42.520
+Exactly.
+
+00:00:42.520 --> 00:00:45.020
+One person's laptop, one person.
+
+00:00:45.020 --> 00:00:46.520
+It could be your supply chain.
+
+00:00:46.520 --> 00:00:49.140
+It could be that one binary that you download.
+
+00:00:49.140 --> 00:00:50.860
+It could be a single wallet.
+
+00:00:50.860 --> 00:00:54.720
+It could be using the same laptop for work
+
+00:00:54.720 --> 00:00:57.060
+as well as other things.
+
+00:00:57.060 --> 00:00:58.640
+All these things, right?
+
+00:00:58.640 --> 00:01:00.000
+not I think
+
+00:01:00.000 --> 00:01:06.360
+repeatedly where we have fallen short as a community and the biggest hacks as you
+
+00:01:06.360 --> 00:01:14.240
+know in the Ethereum ecosystem or broadly in crypto have been because of lack of OPSEC

@@ -1,0 +1,243 @@
+# Future Threats — retranscription of C7651
+
+
+
+Source: https://drive.google.com/file/d/18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL/view
+
+
+
+New local speech-recognition pass using Whisper large-v3-turbo, 26 November 2026. Timestamps are relative to the recording. This is a machine transcript, not a manually verified verbatim transcript. Uncertain or garbled segments are explicitly marked; text inside those markers is raw recognition output, not a corrected quotation. Other errors may remain. Original raw TXT, JSON and SRT outputs are retained alongside this file.
+
+
+
+00:00:00  Alright.
+
+00:00:10  Okay.
+
+00:00:12  Okay, yeah.
+
+00:00:14  [Unclear — automatic recognition: So you, you've loved a bunch of people,]
+
+00:00:17  had a nice round table to discuss some future threats.
+
+00:00:20  We discussed a few potential options,
+
+00:00:24  [Unclear — automatic recognition: such as agents going to be locked,]
+
+00:00:27  [Unclear — automatic recognition: and we thought about myself and decided to go with one that's a little...]
+
+00:00:32  [Unclear — automatic recognition: I decided to go with something that affected even that well.]
+
+00:00:39  [Unclear — automatic recognition: Let me stop the stage.]
+
+00:00:45  Okay, yeah, so imagine we're in a future world,
+
+00:00:49  there's like, you know, a moon L2, a Mars L2,
+
+00:00:52  [Unclear — automatic recognition: they're attacking every node.]
+
+00:00:54  [Unclear — automatic recognition: We have like a hundred billion line, five voted Ethereum clients,]
+
+00:00:58  [Unclear — automatic recognition: and suddenly there's a, a fall of the internet.]
+
+00:01:02  And for an unknown amount of time,
+
+00:01:05  [Unclear — automatic recognition: the actual waiternet itself is going to be partitioned.]
+
+00:01:09  And so it's a very bleak 2027.
+
+00:01:14  Alright, so just, uh, very bare bones of Ethereum, uh, consensus,
+
+00:01:19  more or less, you need two or three, two-thirds of the stake,
+
+00:01:23  otherwise, you're not going to form fineality,
+
+00:01:26  and you'll start, uh, um,
+
+00:01:29  you'll, you'll basically just,
+
+00:01:31  [Unclear — automatic recognition: not really anywhere, you'll start penalizing]
+
+00:01:34  parts of the stake that aren't in your island,
+
+00:01:37  [Unclear — automatic recognition: and eventually penalize it to the point where you can't form consensus,]
+
+00:01:40  and then, it might be a consensus break.
+
+00:01:42  Um, and they, based on how long this is,
+
+00:01:47  this might be a, uh, recoverable or not recoverable consensus break.
+
+00:01:51  [Unclear — automatic recognition: And, uh, so we, we thought of some prep models in this circumstance]
+
+00:01:57  where we have, uh, we, uh, split internet,
+
+00:02:01  and obviously, we discussed that this would have repercussions
+
+00:02:04  for much broader forms of infrastructure,
+
+00:02:07  where we thought, hey, the Ethereum network actually might be something
+
+00:02:11  [Unclear — automatic recognition: that you really do not rely on as a decentralized network in such a circumstance.]
+
+00:02:16  [Unclear — automatic recognition: Um, so there's plastic replay packs, I mean, this is not unique to any kind of fork.]
+
+00:02:21  Uh, the only things that you might have, uh, forks that are quite long-lived here,
+
+00:02:26  and, uh, depending on what kind of transactions you make,
+
+00:02:29  uh, they could then be replayed,
+
+00:02:31  [Unclear — automatic recognition: if it turns out that you're, you know, your entire island]
+
+00:02:34  [Unclear — automatic recognition: with the internet up for a while.]
+
+00:02:37  Um, definitely one thing is that the Oracle model breaks down,
+
+00:02:41  the internet is partitioned.
+
+00:02:43  Um, a lot of, a lot of the, the way we consider assets on Ethereum
+
+00:02:50  is the idea that there's one price.
+
+00:02:53  Um, so, there, you know,
+
+00:02:55  there, if you consider Oracles, I mean,
+
+00:02:58  you can do various things to try and be less susceptible to Oracle manipulation,
+
+00:03:03  [Unclear — automatic recognition: but you might have to put them at the pause.]
+
+00:03:06  Um, you might have to figure out how to do that.
+
+00:03:09  Um, so, if you're in a world where this is a credible threat,
+
+00:03:14  [Unclear — automatic recognition: uh, one of the things we came up with is that it would be good to have some super no's.]
+
+00:03:19  [Unclear — automatic recognition: So, particularly, like, what would the super no's be, uh, focused on?]
+
+00:03:25  Well, if, it really depends what kind of model you have,
+
+00:03:29  [Unclear — automatic recognition: on how the internet still would happen.]
+
+00:03:31  Um, but say you really think that it would be regional,
+
+00:03:35  and that's, for whatever reason, intentional, an attack, uh, you have,
+
+00:03:42  [Unclear — automatic recognition: um, you might want to plan, um, a per-week super no that uses some backup technology,]
+
+00:03:48  [Unclear — automatic recognition: perhaps an EF once launched a satellite.]
+
+00:03:51  Um, and the idea is that there would be some degraded states,
+
+00:03:58  um, maybe at least some consensus state, um,
+
+00:04:04  um, running on lower throughput, or, or what have you,
+
+00:04:08  based on, on the circumstances.
+
+00:04:13  Um, another thing is that this becomes a,
+
+00:04:16  a harsh reality that the internet fundamentally breaks.
+
+00:04:19  Uh, we might consider regional L2s.
+
+00:04:22  Um, you know, we, I joked in this example,
+
+00:04:26  [Unclear — automatic recognition: we have a Rumen L2, Lamar L2.]
+
+00:04:28  Both, you know, we're, in, in those cases, um,
+
+00:04:32  [Unclear — automatic recognition: those aren't cases where we're so isolated]
+
+00:04:36  [Unclear — automatic recognition: that it, it, it wouldn't really make sense]
+
+00:04:38  [Unclear — automatic recognition: to have, like, consensus and knowledge.]
+
+00:04:41  This is kind of a sad reality where,
+
+00:04:43  kind of, not the point of crypto to, to do this,
+
+00:04:47  but, um, it could be practical in a case where
+
+00:04:49  [Unclear — automatic recognition: the internet is truly pragmatic.]
+
+00:04:53  Um, I think, like, there would be basic concerns,
+
+00:04:55  um, the basic consumer protections, uh, wallets,
+
+00:04:58  [Unclear — automatic recognition: if this was a, an outage that could be]
+
+00:05:01  [Unclear — automatic recognition: discovered for a while, it would show the,]
+
+00:05:04  [Unclear — automatic recognition: the tech finality issues.]
+
+00:05:05  I mean, a very basic thing is,
+
+00:05:06  if you can't suddenly, um, hit your RPC,
+
+00:05:10  and, well, your wallet's definitely not going to let you trade.
+
+00:05:12  But, if, if, if you are, and there's some sort of finality issues,
+
+00:05:16  it probably should discourage major actions.
+
+00:05:18  And, uh, yeah, this might be proactive management for apps.
+
+00:05:28  [Unclear — automatic recognition: Um, so we have Jocelyn from updating, he was saying that, yeah,]
+
+00:05:33  for them, they would want to, uh, pause in such a scenario,
+
+00:05:36  [Unclear — automatic recognition: or they might accumulate that debt.]
+
+00:05:38  If there's an interesting thing, if you truly have a network split,
+
+00:05:41  [Unclear — automatic recognition: you might have a multi-state that can connect to each other.]
+
+00:05:45  So, you have an interesting, uh, yeah, you, if you're really prepared for such a scenario,
+
+00:05:52  you have an interesting idea of, like, do you, you actually prepare for a course where you can pause independently in every region,
+
+00:06:02  [Unclear — automatic recognition: where you might have, um, different, you know, or splits that might have, um, the majority of bits,]
+
+00:06:10  [Unclear — automatic recognition: it gets interesting to me, sure.]
+
+00:06:12  [Unclear — automatic recognition: Um, yeah, I mean, the takeaway is that if you're, if you're very weird,]
+
+00:06:17  [Unclear — automatic recognition: when money broke, uh, and it would really require some credible threat modeling,]
+
+00:06:23  [Unclear — automatic recognition: um, things to prepare in general, again, breaking with Ethereum.]
+
+00:06:27  But, uh, yeah, I mean, I think a lot of current, a lot of scary threats that we consider future threats are happening right now.
+
+00:06:36  [Unclear — automatic recognition: So, and if you want to hook something that hopefully really is a future threat,]
+
+00:06:40  something that we might have to prepare for worse down the line.
+
+00:06:44  Thank you.
+
+00:06:46  Thank you.
+
+00:06:47  That was a presentation.
+
+00:06:53  Great.
+
+00:06:54  I love this.
+
+00:06:55  [Unclear — automatic recognition: Uh, I think next up, we can do, uh, the former PC table.]
+
+00:06:59  [Unclear — automatic recognition: They should already have, what?]
+
+00:07:01  [Unclear — automatic recognition: And we can do next, uh, the offset powers, okay?]
+
+00:07:05  [Unclear — automatic recognition: Offset powers?]
+
+00:07:06  [Unclear — automatic recognition: Offset powers?]
+
+00:07:07  Yes.
+
+00:07:08  [Unclear — automatic recognition: No, we can do that.]
+
+00:07:09  [Unclear — automatic recognition: No, we can do that.]
+
+00:07:10  [Unclear — automatic recognition: No, we can do that.]

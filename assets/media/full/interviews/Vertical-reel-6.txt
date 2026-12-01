@@ -1,0 +1,16 @@
+[00:00:00.000 --> 00:00:03.600] what's up i'm austin griffith i'm here at the ethereum forward defense summit
+[00:00:03.600 --> 00:00:08.800] in mumbai we're talking security we're talking ai we're talking the future we've got pablo and
+[00:00:08.800 --> 00:00:13.760] zerox rajiv here pablo how you doing what are you discovering in here very good very good
+[00:00:15.520 --> 00:00:22.560] so my my take about security and what's happening is that companies realize that they have been
+[00:00:22.560 --> 00:00:27.920] hacked not the day that they were hacked but the day that the attacker decided to cash out
+[00:00:28.720 --> 00:00:37.360] and many companies and many people are in this precise moment compromised and the attacker is
+[00:00:37.360 --> 00:00:45.360] right now moving laterally understanding where they are escalating privileges and the day that they
+[00:00:45.360 --> 00:00:51.440] find where the money is and they decide that it's a moment they cash out but we should consider we
+[00:00:51.440 --> 00:00:57.440] should all start considering that we have something that is at this already compromised one laptop one
+[00:00:57.440 --> 00:01:00.000] One email account, one server,
+[00:01:00.000 --> 00:01:04.800] One API key, one seed phrase, something is already compromised?
+[00:01:04.800 --> 00:01:06.080] For sure.
+[00:01:06.080 --> 00:01:11.520] You are the OPSEC guy and you're saying basically people's OPSEC is already rugged.
+[00:01:11.520 --> 00:01:13.560] So you have to just make that consideration.
+[00:01:13.560 --> 00:01:16.900] When you're connecting your hardware wallet to your computer, you should assume the computer
+[00:01:16.900 --> 00:01:19.480] is already compromised and that's how they work, right?

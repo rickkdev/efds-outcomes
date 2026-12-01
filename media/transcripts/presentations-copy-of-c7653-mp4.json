@@ -6,9 +6,10 @@
     "bytes": 6778287869,
     "url": "https://drive.google.com/file/d/1aiA2hljE2BUmmJ_Dk7zPSNbWcNi0Z72x/view?usp=drivesdk"
   },
-  "audioFormat": "Drive playback format 140 (AAC)",
-  "durationSeconds": 519.407166,
-  "model": "whisper.cpp large-v3-turbo",
+  "audioFormat": "Local original recording",
+  "durationSeconds": 519.36,
+  "model": "ggml-large-v3-turbo.bin",
+  "engine": "whisper.cpp",
   "language": "en",
   "automaticTranscript": true,
   "complete": true,
@@ -16,7 +17,7 @@
     {
       "startSeconds": 0,
       "endSeconds": 60,
-      "segments": 8
+      "segments": 5
     },
     {
       "startSeconds": 60,
@@ -36,7 +37,7 @@
     {
       "startSeconds": 240,
       "endSeconds": 300,
-      "segments": 8
+      "segments": 12
     },
     {
       "startSeconds": 300,
@@ -51,64 +52,49 @@
     {
       "startSeconds": 420,
       "endSeconds": 480,
-      "segments": 6
+      "segments": 9
     },
     {
       "startSeconds": 480,
-      "endSeconds": 519.407166,
-      "segments": 5
+      "endSeconds": 519.36,
+      "segments": 2
     }
   ],
   "segments": [
     {
       "startMs": 0,
-      "endMs": 8460,
-      "text": "So, we have actually a very important challenge and maybe if you follow the situation in the last few months,"
+      "endMs": 25640,
+      "text": "So, we have actually a very important challenge and maybe if you follow social team in the last few months, we've heard of formal verification, which sounds like this very magical solution to, instead of having to be able to test only a few cases, allow you to verify that your code is actually summed compared to certification for every possible input."
     },
     {
-      "startMs": 8460,
-      "endMs": 18540,
-      "text": "we've heard of formal verification, which sounds like this very magical solution to, instead of having to be able to test only in a few cases,"
+      "startMs": 25640,
+      "endMs": 36640,
+      "text": "So, it sounds like the grab and the idea, the challenge was how can we make this accessible so that everybody actually benefits from it while making it secure."
     },
     {
-      "startMs": 18540,
-      "endMs": 25800,
-      "text": "allow you to verify that your code is actually summed, compared to sort of verification, for every possible input."
+      "startMs": 36640,
+      "endMs": 46640,
+      "text": "And clearly, that's not the case right now. Because, well, if you look at the news, you see that the CDs, the hacks, they are not stopping right now."
     },
     {
-      "startMs": 25800,
-      "endMs": 36800,
-      "text": "So, it sounds like the ground, and the idea, the challenge was, how can we make this accessible, so that everybody actually benefits from it, while making it secure."
+      "startMs": 46640,
+      "endMs": 54640,
+      "text": "Even though formal verification is getting more popular, they are actually getting way more bugs, way more hacks. So, how do we fix that?"
     },
     {
-      "startMs": 36800,
-      "endMs": 47100,
-      "text": "And clearly, that's not the case right now, because, well, if you look at the news, it seems that the CDs, the hats, they are not stopping right now."
-    },
-    {
-      "startMs": 47100,
-      "endMs": 53000,
-      "text": "Even though formal verification is getting more popular, they are actually getting way more votes, way more hats."
-    },
-    {
-      "startMs": 53000,
-      "endMs": 57000,
-      "text": "So, how do we think that?"
-    },
-    {
-      "startMs": 57000,
+      "startMs": 54640,
       "endMs": 60000,
-      "text": "First, we try to look into, what are the challenges?"
+      "text": "First, we try to look into what are the challenges."
     },
     {
       "startMs": 60000,
       "endMs": 66000,
-      "text": "what are the reasons why a formal education plan is not used yet."
+      "text": "what are the reasons why a formal education is not used yet."
     },
     {
       "startMs": 66000,
       "endMs": 74000,
-      "text": "We came to the conclusion that the biggest problem, if there was one thing that we controlled during this session,"
+      "text": "And we came to the conclusion that the biggest problem, if there was one thing that we could try to improve during this session,"
     },
     {
       "startMs": 74000,
@@ -123,7 +109,7 @@
     {
       "startMs": 84000,
       "endMs": 94000,
-      "text": "But it turned out that it was actually too big of a challenge for us, so we decided to split it in two points."
+      "text": "But, it turned out that it was actually too big of a challenge for us, so we decided to split it in two points."
     },
     {
       "startMs": 94000,
@@ -133,232 +119,252 @@
     {
       "startMs": 102000,
       "endMs": 110000,
-      "text": "And secondly, given existing specifications, maybe given specifications from an existing marketer or from another team,"
+      "text": "And second, given existing specifications, maybe given specifications from existing smart contracts or from another team,"
     },
     {
       "startMs": 110000,
       "endMs": 116000,
-      "text": "how can you make sure that it is correct and how can you improve it, maybe?"
+      "text": "how can we make sure that it is correct and how can we improve that?"
     },
     {
       "startMs": 116000,
       "endMs": 120000,
-      "text": "How can the criteria make sure that that works?"
+      "text": "How can we make criteria to make sure that they are correct?"
     },
     {
       "startMs": 120000,
       "endMs": 132000,
-      "text": "So what was done by the first group of the world producing, creating this new specification, and then Palatine is going to show you the result of that second group."
+      "text": "So it turns out what was done by the first book about producing, creating this new specification and then Pamatin is going to show you the result of that segment."
     },
     {
       "startMs": 134000,
       "endMs": 146000,
-      "text": "So, what this group designed is a cycle, a series of steps that we could follow to produce this high quality specification,"
+      "text": "So, what this group designed is a cycle, a series of steps that we could follow to produce this high quality specification"
     },
     {
       "startMs": 146000,
       "endMs": 156000,
-      "text": "while at the same time building it in a way that is forward-thinking, that takes into a common effect that the AI motors are getting better."
+      "text": "while at the same time building it in a way that is forwarded, that takes into a common effect that the AI models are getting better."
     },
     {
       "startMs": 157000,
       "endMs": 169000,
-      "text": "And it is already applicable now that the idea is that in 2027, when the AI gets much smarter, it will still be relevant and it will actually be better."
+      "text": "And it is already applicable now that the idea is that in 2027, when the AI gets much smarter, it would still be relevant and it would actually be better."
     },
     {
       "startMs": 170000,
       "endMs": 180000,
-      "text": "Right now, the way you will follow this method is you will have an existing product that is known as maybe 70% or so, that's it, the definition."
+      "text": "Right now, the way you follow this method is you will have an existing project that is done at maybe 70% or so, let's say the definition."
     },
     {
       "startMs": 180000,
-      "endMs": 184740,
-      "text": "to come up with human-readable specification."
+      "endMs": 184480,
+      "text": "is to come up with human readable specification."
     },
     {
-      "startMs": 184740,
-      "endMs": 187760,
-      "text": "What we use in human-readable specification,"
+      "startMs": 184480,
+      "endMs": 187680,
+      "text": "When we say human readable specification,"
     },
     {
-      "startMs": 187760,
-      "endMs": 189920,
-      "text": "this is actually why it's ."
+      "startMs": 187680,
+      "endMs": 189840,
+      "text": "this is actually quite broad."
     },
     {
-      "startMs": 189920,
-      "endMs": 193620,
-      "text": "There are different levels of the readability for instance."
+      "startMs": 189840,
+      "endMs": 192420,
+      "text": "There are different levels of the readable"
     },
     {
-      "startMs": 193620,
-      "endMs": 196660,
-      "text": "And the idea of this step is to start with something"
+      "startMs": 192420,
+      "endMs": 196080,
+      "text": "and the idea of this step is to start"
     },
     {
-      "startMs": 196660,
-      "endMs": 200240,
-      "text": "that is very high level, so some construct"
+      "startMs": 196080,
+      "endMs": 198560,
+      "text": "with something that is very high level,"
     },
     {
-      "startMs": 200240,
-      "endMs": 201480,
-      "text": "about your program."
+      "startMs": 198560,
+      "endMs": 201440,
+      "text": "so some constructs about your program."
     },
     {
-      "startMs": 201480,
-      "endMs": 202720,
-      "text": "Let's say your program is actually"
+      "startMs": 201440,
+      "endMs": 203560,
+      "text": "Let's say your program is actually a smart track,"
     },
     {
-      "startMs": 202720,
-      "endMs": 205040,
-      "text": "a smart contract, like a manual platform."
+      "startMs": 203560,
+      "endMs": 205000,
+      "text": "like an Android platform,"
     },
     {
-      "startMs": 205040,
-      "endMs": 208040,
-      "text": "And the highest level specification you could give"
+      "startMs": 205000,
+      "endMs": 208000,
+      "text": "and the highest level specification we could give"
     },
     {
-      "startMs": 208040,
-      "endMs": 213100,
+      "startMs": 208000,
+      "endMs": 213120,
       "text": "is I want my user in the deposit money to not use it."
     },
     {
-      "startMs": 213100,
-      "endMs": 215120,
+      "startMs": 213120,
+      "endMs": 215040,
       "text": "I don't want people to use money."
     },
     {
-      "startMs": 215120,
-      "endMs": 219480,
-      "text": "That's very high level and that's very human-friendly."
+      "startMs": 215040,
+      "endMs": 219440,
+      "text": "That's very high level and that's very human friendly."
     },
     {
-      "startMs": 219480,
-      "endMs": 220920,
+      "startMs": 219440,
+      "endMs": 220880,
       "text": "But you won't stop there."
     },
     {
-      "startMs": 220920,
-      "endMs": 223960,
+      "startMs": 220880,
+      "endMs": 223840,
       "text": "You will try to go lower level and lower level"
     },
     {
-      "startMs": 223960,
-      "endMs": 228660,
-      "text": "until you achieve some list of invariants"
+      "startMs": 223840,
+      "endMs": 228640,
+      "text": "until you achieve some list of your variables"
     },
     {
-      "startMs": 228660,
-      "endMs": 231560,
+      "startMs": 228640,
+      "endMs": 231520,
       "text": "still in your natural language."
     },
     {
-      "startMs": 231560,
-      "endMs": 236480,
-      "text": "Like, OK, what if there is some amount of money"
+      "startMs": 231520,
+      "endMs": 236640,
+      "text": "Like, okay, well, if there is some amount of money"
     },
     {
-      "startMs": 236480,
-      "endMs": 238020,
-      "text": "in this one contract?"
+      "startMs": 236640,
+      "endMs": 238320,
+      "text": "in this one, right?"
     },
     {
-      "startMs": 238020,
+      "startMs": 238320,
       "endMs": 240000,
-      "text": "And that is the positive."
+      "text": "And that is the best deal."
     },
     {
       "startMs": 240000,
-      "endMs": 251200,
-      "text": "always backed by some amount of token that is of higher or equivalent value, and actually"
+      "endMs": 249000,
+      "text": "is always packed by some amount of the game that is of higher or equivalent value,"
     },
     {
-      "startMs": 251200,
-      "endMs": 258140,
-      "text": "if the value of token doesn't move, then etc. etc. that you will decompose a very high"
+      "startMs": 249000,
+      "endMs": 256000,
+      "text": "and actually, if the value of the game doesn't move, then etc. etc."
     },
     {
-      "startMs": 258140,
-      "endMs": 265040,
-      "text": "problem in a set of simpler problems. Once you have that, and you understand it as a"
+      "startMs": 256000,
+      "endMs": 261000,
+      "text": "You will decompose with a very high problem in a set of simpler problems."
     },
     {
-      "startMs": 265040,
-      "endMs": 271800,
-      "text": "complicated man, you will formalize it. And that is something where AI can help, but for"
+      "startMs": 261000,
+      "endMs": 267000,
+      "text": "Once you write that, and you understand it as a demand, you will formalize it."
     },
     {
-      "startMs": 271800,
-      "endMs": 276600,
-      "text": "now, you still have to trust human, you still have to use human actually to validate the"
+      "startMs": 267000,
+      "endMs": 271000,
+      "text": "And that is something where AI can help."
     },
     {
-      "startMs": 276600,
-      "endMs": 284960,
-      "text": "transformation and ensure that this transformation from human specification to BINFOR, CBA, or"
+      "startMs": 271000,
+      "endMs": 274000,
+      "text": "But for now, we still have to trust humans."
     },
     {
-      "startMs": 284960,
-      "endMs": 292000,
-      "text": "any formal specification of which is simple. And when you have that, when you have this"
+      "startMs": 274000,
+      "endMs": 277000,
+      "text": "We still have to use humans, actually, to validate the transformation"
     },
     {
-      "startMs": 292000,
+      "startMs": 277000,
+      "endMs": 284000,
+      "text": "and ensure that this transformation from human specification to info, CBA,"
+    },
+    {
+      "startMs": 284000,
+      "endMs": 288000,
+      "text": "or any formal specification operation is simple."
+    },
+    {
+      "startMs": 288000,
+      "endMs": 294000,
+      "text": "And when you have that, when you have this very new specification,"
+    },
+    {
+      "startMs": 294000,
+      "endMs": 298000,
+      "text": "well, it's time to start interrogating and tracing from it."
+    },
+    {
+      "startMs": 298000,
       "endMs": 300000,
-      "text": "very low specification, well, it's time to start interology and try to improve it. And then,"
+      "text": "And then, do the use of humans."
     },
     {
       "startMs": 300000,
-      "endMs": 306000,
-      "text": "external review. But that is actually your challenge about that."
+      "endMs": 305500,
+      "text": "external review. But that is actually your challenge, rather than."
     },
     {
-      "startMs": 306000,
-      "endMs": 318000,
-      "text": "Good, thank you so much from us. So again, what is the Slack? The Slack is basically a human, readable text that describes your system, like Skype, etc."
+      "startMs": 305500,
+      "endMs": 318500,
+      "text": "Good, thank you so much Thomas. So again, what is the Slack? The Slack is basically a human, readable text that describes your system, like Slack, or whatever."
     },
     {
-      "startMs": 318000,
-      "endMs": 328000,
-      "text": "So you can understand it. And in the event of AI, this is super important because AI becomes increasingly good at everything we know this."
+      "startMs": 318500,
+      "endMs": 328500,
+      "text": "So, you can understand it. And in the event of AI, this is super important, because AI becomes increasingly good at everything we notice."
     },
     {
-      "startMs": 328000,
+      "startMs": 328500,
       "endMs": 335000,
-      "text": "But describing what this system should do, this is basically still the task that we as humans have to do."
+      "text": "Ascribing what the system should do. This is basically still the task that we assume is going to do."
     },
     {
       "startMs": 335000,
       "endMs": 343000,
-      "text": "So we first have to understand what is a good spec and the three ideas we came up with."
+      "text": "So, we first have to understand what is a good spec, and the three ideas we came up with."
     },
     {
       "startMs": 343000,
       "endMs": 352000,
-      "text": "It has to be simple to understand. It has to be complete. It should cover all bases. No bugs, obviously."
+      "text": "It has to be simple, to understand. It has to be complete. It should recover all bases, no bugs, obviously."
     },
     {
       "startMs": 352000,
       "endMs": 360000,
-      "text": "And we should not overlap it. So like better to have more warning than the variable."
+      "text": "And we should not overlap it. So, like, better to have more warning than the variable,"
     },
     {
       "startMs": 360000,
       "endMs": 369000,
-      "text": "and we came up with a process that teams can use to internally check their specs"
+      "text": "we came up with the process that teams can use to internally check their specs"
     },
     {
       "startMs": 369000,
       "endMs": 379000,
-      "text": "for example we had mutation testing where you could do implementation testing"
+      "text": "there are steps we just had a problem for example we had mutation testing where you could do implementation testing"
     },
     {
       "startMs": 379000,
       "endMs": 386000,
-      "text": "and basically run this huge array of limitations against your specs and check what makes"
+      "text": "and basically they run this huge array of limitations against your specs and check what weights"
     },
     {
       "startMs": 386000,
@@ -367,11 +373,11 @@
     },
     {
       "startMs": 394000,
-      "endMs": 399000,
-      "text": "especially you negate one invariant and then test it and you get another and so on"
+      "endMs": 400000,
+      "text": "especially you negate one invariant and then test it you get another and so on"
     },
     {
-      "startMs": 399000,
+      "startMs": 400000,
       "endMs": 409000,
       "text": "yeah and the third one is actually very interesting which is teams can also categorize the specs"
     },
@@ -382,23 +388,33 @@
     },
     {
       "startMs": 420000,
-      "endMs": 434000,
-      "text": "and we could deduce from this that it would be very beneficial to, like this is how we actually have standard specs, like for example transfer deposit functions."
+      "endMs": 431000,
+      "text": "and we could deduce from this that it would be very beneficial that we actually have standard"
     },
     {
-      "startMs": 434000,
-      "endMs": 446000,
-      "text": "These are things that every protocol uses and we have a huge database on the top of smart contracts, protocols."
+      "startMs": 431000,
+      "endMs": 440000,
+      "text": "specs like transfer deposit functions, these are things that every protocol uses and we"
     },
     {
-      "startMs": 446000,
-      "endMs": 456000,
-      "text": "They already have, many of them have fast tests with invariants, we have hacks, we have protocols that died, we have protocols that were hacked and then fixed."
+      "startMs": 440000,
+      "endMs": 448000,
+      "text": "have a huge database on the top of smart contracts, protocols, many of them have fast tests"
     },
     {
-      "startMs": 456000,
+      "startMs": 448000,
+      "endMs": 454000,
+      "text": "with invariants, we have hacks, we have protocols that died, we have protocols that were hacked"
+    },
+    {
+      "startMs": 454000,
+      "endMs": 460000,
+      "text": "and then fixed, so we have a before and after of the variants and implementations, huge data"
+    },
+    {
+      "startMs": 460000,
       "endMs": 466000,
-      "text": "So we have a before and after of the invariants and implementations, like huge data, and now it becomes feasible to actually create building blocks."
+      "text": "and now the AI becomes feasible to actually create building blocks"
     },
     {
       "startMs": 466000,
@@ -407,33 +423,23 @@
     },
     {
       "startMs": 470000,
+      "endMs": 476000,
+      "text": "Like if we have like withdrawal block and transfer block and we have another block"
+    },
+    {
+      "startMs": 476000,
       "endMs": 480000,
-      "text": "Like if we have like a fraud block and a transfer block and we have another block, like with the specs for the fraud block, still would, it's an overpression."
+      "text": "but still would, it's another question."
     },
     {
       "startMs": 480000,
-      "endMs": 489000,
-      "text": "And I have to say that Tuna's did a crazy good job in moderating this, like wow, how deep can you go in 2 hours?"
+      "endMs": 509520,
+      "text": "And I have to say that Tumas did a crazy good job in moderating this, like wow, how deep can you go in two hours, so basically you guided us to actually go into this new problem, so yeah, with the invention of AI, or maybe HAI, formally education may be instrumental for security on blockchain, so actually we want to end with this call to action, that's really good."
     },
     {
-      "startMs": 489000,
-      "endMs": 495000,
-      "text": "So yeah, with the, basically like, you guided us to actually go into this new problem."
-    },
-    {
-      "startMs": 495000,
-      "endMs": 505000,
-      "text": "So yeah, with the invention of AI, or maybe HAI, formally education instrumented for, yeah, security on blockchain."
-    },
-    {
-      "startMs": 505000,
-      "endMs": 512000,
-      "text": "So, actually we want to end with this cooperation that's really the steel of Specbox."
-    },
-    {
-      "startMs": 512000,
-      "endMs": 513000,
-      "text": "Thank you, Thomas."
+      "startMs": 510000,
+      "endMs": 513060,
+      "text": "That's a great skill of spectros, thank you so much."
     }
   ]
 }

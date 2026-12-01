@@ -1,0 +1,633 @@
+# Wallet & Transaction Security
+Ethereum Forward Defense Summit · complete table knowledge dump
+
+## How to read this material
+The current page, original recording transcript, historical synthesis, working notes, and later follow-ups are kept separate below. Automatic transcripts and OCR can contain errors. Proposed work is not completed work. Later readbacks can supersede earlier uncertainties. Binary videos and PDFs are represented by their links and available extracted text. Local asset paths are relative to the website listed above.
+
+## Complete current page and recording metadata
+
+```json
+{
+  "table": {
+    "slug": "wallet-security",
+    "name": "Wallet & Transaction Security",
+    "short": "Time to intervene.",
+    "color": "pink",
+    "symbol": "⌑",
+    "tagline": "Time to intervene. A way to exit.",
+    "status": "Account policies to explore",
+    "intro": "Account policies that give users time to stop a transaction, preserve a recovery route, and explore private proof of compliance.",
+    "problem": "Protective rules can also freeze funds. The table explored who can cancel, who executes delayed transactions, and how users can leave.",
+    "proposals": [
+      [
+        "Give users time to respond",
+        "Explore account-level timelocks and notifications for pending transactions. The notes suggest a 24-hour delay for policy changes."
+      ],
+      [
+        "Keep an exit route",
+        "Define guardian cancellation rights without creating deadlocks. An exit kit could send funds to allowlisted addresses."
+      ],
+      [
+        "Make enforcement explicit",
+        "Identify on-chain guarantees, off-chain dependencies, and who submits transactions after a delay."
+      ],
+      [
+        "Prove a private policy",
+        "The existing presentation transcript describes rules, roles, and signatures as inputs to a proof that a transfer follows a policy. OCR and visual inspection identify SP1 in the projected guest program. Its implementation and security guarantees have not been independently verified."
+      ]
+    ],
+    "nextSteps": [
+      "Specify a policy with delay, notification, cancellation, execution, and exit behavior.",
+      "Exercise guardian deadlocks, unavailable executors, and recovery without trapping funds.",
+      "Obtain and reproduce the SP1 demo repository, using the code readback to check the private and public inputs.",
+      "Reproduce one treasury policy and evaluate privacy, proving cost, and integration overhead."
+    ],
+    "caveats": [
+      "The notes are brainstorming, not a validated design. Delays expose pending activity and conflict with fast execution.",
+      "Off-chain services can introduce trust and availability dependencies. Permissionless execution remains an open question.",
+      "The projected code identifies SP1, but the complete implementation has not been recovered or rerun. Speaker attribution and the relationship between the recovery discussion and proof demo remain provisional."
+    ],
+    "sourceNote": "Wallet table notes supplied by Rick, read in Fileverse, plus full presentation C7649 and OCR with visual inspection of its projected code. The demo readback is linked below. Next steps are proposed continuation work.",
+    "sources": [
+      {
+        "label": "Wallet table notes",
+        "href": "https://docs.fileverse.io/document/hGrpD3TH1pasTFLjHbEBkt#k=nIuWHw0jcmFqheDRxdyTEw5rPPVwH3bOcs8cb_d3oQ4"
+      },
+      {
+        "label": "Wallet demo code readback",
+        "href": "assets/wallet-demo-readback.txt"
+      },
+      {
+        "label": "Summaries & recommendations",
+        "href": "https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing"
+      }
+    ],
+    "presentationDetail": {
+      "recording": "C7649",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "An exit route around policy deadlocks",
+          "body": "The recording opens mid-discussion of an exit kit. The speaker connects timeouts and guardian cancellation to a risk of deadlock, and describes the exit route as a way around that problem. The clip does not contain the full preceding policy explanation."
+        },
+        {
+          "start": 59,
+          "title": "A private account-policy demonstration",
+          "body": "A second speaker introduces a proof-based account-policy demonstration. The automatic transcript refers to a guest program and policy inputs. The talk moves from account recovery to proving that a transfer follows a policy without exposing every policy detail."
+        },
+        {
+          "start": 78,
+          "title": "Rules, roles, signatures, and a proof",
+          "body": "The demonstration describes policy rules, role-specific signatures, and proof of correct execution. These are the elements that need to be checked against the actual implementation. OCR and visual inspection identify SP1, a signature input, and a Merkle role proof in the projected code. The recording does not establish the full security guarantees or integration cost."
+        }
+      ],
+      "outcomes": [
+        "The available clip supports two concrete topics: avoiding policy deadlocks through an exit route and demonstrating private policy compliance.",
+        "The fuller discussion of delays, notifications, and guardian recovery comes from the separately supplied wallet notes. It should not be attributed entirely to this short recording.",
+        "Table assignment remains provisional. A recoverable full source file establishes recording completeness, but does not establish the identity of every speaker or the correctness of the demo."
+      ]
+    },
+    "context": {
+      "intro": "The working notes and the recorded demo cover related but different parts of wallet security. The notes explore policy and recovery design. OCR and visual inspection of C7649 add concrete detail about the private-policy proof demo.",
+      "sections": [
+        {
+          "label": "WORKING NOTES",
+          "title": "The discussion began with the signing and policy problem",
+          "paragraphs": [
+            "The notes range across clear signing, post-quantum concerns, key storage, recovery, account delegation, transaction introspection, and native transaction assertions. They also mention FRAMES, Turnkey, Base, and SafeNet as reference points. These are discussion prompts, not evaluated product comparisons.",
+            "The recurring question is where a protective policy should live: inside an account, in an off-chain service, or in a more general enforcement layer. The group asks what must be enforced on-chain and which intermediaries the design would introduce. It does not settle a final architecture."
+          ]
+        },
+        {
+          "label": "POLICY DESIGN",
+          "title": "Give users a window to stop a transaction",
+          "paragraphs": [
+            "The table explores account-level timelocks and a delay on policy changes. The notes suggest a 24-hour delay for changing policies, but do not define a universal delay for every transfer. A pending action needs a notification channel so the user knows there is time to intervene.",
+            "The discussion asks where the pending transaction waits, whether a separate buffer or mempool is involved, and how the design affects financial applications. A delay reveals pending activity and conflicts with a trader's need for fast execution. Those tradeoffs remain open."
+          ]
+        },
+        {
+          "label": "RECOVERY AND EXECUTION",
+          "title": "A guardian must not be able to trap the account",
+          "paragraphs": [
+            "Guardian cancellation is useful only if the cancellation rules do not create an indefinite deadlock. The notes describe an exit kit that can move funds to allowlisted addresses. The recording opens with this connection between timeouts, guardian cancellation, and an escape route.",
+            "Permissionless execution is another unresolved requirement. A delay expiring does not itself submit a transaction. The notes mention an off-chain indexer or another actor to trigger execution, then ask what trust and availability that actor adds. Recovery must still work when a guardian, notification service, or executor is unavailable."
+          ]
+        },
+        {
+          "label": "DEMO OCR AND VISUAL READBACK",
+          "title": "What the SP1 policy demo actually shows",
+          "paragraphs": [
+            "The projected Rust code identifies an SP1 guest program. PolicyInput includes a roles root, a role, a transfer, a signature, and a Merkle proof. The displayed comments describe role membership using a leaf containing a signer and role, with sibling hashes up to the roles root.",
+            "The guest reads the input, calls evaluate, rejects a failed policy evaluation, and commits ABI-encoded public values. A displayed comment says the signature and Merkle proof stay with the prover. The terminal labels the demo as private-policy transfer authorization and reports successful proof generation and verification.",
+            "That establishes what was shown on screen. It does not independently establish the full privacy guarantees, replay protection, timelock behavior, on-chain enforcement, proving speed, or production readiness. The complete implementation has not been recovered or rerun. The proof demo should not be read as an implementation of every recovery idea in the notes."
+          ]
+        },
+        {
+          "label": "WHAT REMAINS TO DEFINE",
+          "title": "Turn the policy ideas into an explicit account lifecycle",
+          "paragraphs": [
+            "A concrete follow-up would define proposal, notification, delay, cancellation, execution, policy update, and exit as separate actions. It would specify who can perform each action, what is enforced on-chain, and what happens if a required actor disappears. This is a continuation recommendation, not an agreed design."
+          ]
+        }
+      ]
+    }
+  },
+  "overview": {
+    "slug": "wallet-security",
+    "lead": "polymutex and 0xMattmatt, Walletbeat",
+    "summary": "Give users time to intervene and a way to exit.",
+    "points": [
+      "Explore transaction delays, notifications, and cancellation.",
+      "Avoid guardian deadlocks and preserve recovery routes.",
+      "Clarify who executes transactions after a delay.",
+      "Inspect the SP1 policy demo and reproduce its signature and role checks."
+    ],
+    "next": "Specify and exercise one treasury policy, including cancellation, execution, and recovery."
+  },
+  "presentation": {
+    "media": {
+      "kind": "clip",
+      "title": "Wallet & Transaction Security",
+      "filename": "presentation-wallet-security.mp4",
+      "poster": "assets/media/full/presentations/C7649-poster.jpg",
+      "sourceUrl": "https://drive.google.com/file/d/1HBWq58_4AcP_p9Ift6Wtubxs-fGJkJB5/view",
+      "description": "Explore account policies, transaction delays, and recovery alongside a private policy proof demo.",
+      "fullRecording": true,
+      "src": "assets/media/full/presentations/C7649.mp4",
+      "preview": "assets/media/full/presentations/C7649-preview.mp4",
+      "captions": "assets/media/full/presentations/C7649.vtt",
+      "transcript": "assets/media/full/presentations/C7649.txt"
+    },
+    "takeaway": "Time to intervene. A way to exit.",
+    "summary": "Explore account policies, transaction delays, and recovery alongside a private policy proof demo.",
+    "assignment": "Recording attribution remains provisional"
+  },
+  "recording": {
+    "group": "presentations",
+    "id": "1HBWq58_4AcP_p9Ift6Wtubxs-fGJkJB5",
+    "name": "Copy of C7649.MP4",
+    "bytes": {
+      "video": 10854182,
+      "poster": 101707,
+      "preview": 243452
+    },
+    "url": "https://drive.google.com/file/d/1HBWq58_4AcP_p9Ift6Wtubxs-fGJkJB5/view?usp=drivesdk",
+    "source_id": "1HBWq58_4AcP_p9Ift6Wtubxs-fGJkJB5",
+    "outputs": {
+      "video": "assets/media/full/presentations/C7649.mp4",
+      "poster": "assets/media/full/presentations/C7649-poster.jpg",
+      "preview": "assets/media/full/presentations/C7649-preview.mp4"
+    },
+    "start": 0,
+    "duration": 151.68,
+    "fingerprint": "d077c4e1f5f363e371fad937cd61f8e751b0a2b945dbdf289bb41010eab51440",
+    "filename": "Copy of C7649.MP4",
+    "status": "ready",
+    "sha256": {
+      "video": "9fd4b1549933fac7f1c119e8c6b4c2c1eae76df284edaba4eea54e4420599ca3",
+      "poster": "018906d6b43f1ce9767809c4c9195a6b336a5c978453aa393296131aa29a5043",
+      "preview": "bb8f2af9c590934eb361377f57b2325df92e9ee1c5dd07a0143b29f7bdd8c083"
+    },
+    "source_has_audio": true,
+    "captions": "assets/media/full/presentations/C7649.vtt",
+    "transcript": "assets/media/full/presentations/C7649.txt",
+    "assignment": "Recording attribution remains provisional"
+  },
+  "originalFileCheck": {
+    "code": "C7649",
+    "sourceId": "1HBWq58_4AcP_p9Ift6Wtubxs-fGJkJB5",
+    "bytes": 2013449023,
+    "expectedBytes": 2013449023,
+    "durationSeconds": 151.68,
+    "existingTranscriptDurationSeconds": 151.742404,
+    "hasAudio": true,
+    "status": "matched"
+  },
+  "transcript": {
+    "source": {
+      "group": "presentations",
+      "id": "1HBWq58_4AcP_p9Ift6Wtubxs-fGJkJB5",
+      "name": "Copy of C7649.MP4",
+      "bytes": 2013449023,
+      "url": "https://drive.google.com/file/d/1HBWq58_4AcP_p9Ift6Wtubxs-fGJkJB5/view?usp=drivesdk"
+    },
+    "durationSeconds": 151.68,
+    "engine": "whisper.cpp",
+    "model": "ggml-large-v3-turbo.bin",
+    "language": "en",
+    "automaticTranscript": true,
+    "complete": true
+  },
+  "relatedInterviews": [
+    {
+      "reel": "3A",
+      "id": "1O9aWLmlGpWCA3xvOeSHOSwdl9Ao5ARf7",
+      "placement": "policies",
+      "table": "wallet-security",
+      "speaker": "Summit interview",
+      "topic": "Account policies",
+      "quote": "We can actually have spending policies for EOAs.",
+      "start": 27.2,
+      "end": 34,
+      "context": "The guest asks what account delegation still needs to support spending policies and rate limits.",
+      "source": {
+        "group": "interviews",
+        "id": "1O9aWLmlGpWCA3xvOeSHOSwdl9Ao5ARf7",
+        "name": "Copy of Vertical reel 3A.mp4",
+        "bytes": 257564768,
+        "url": "https://drive.google.com/file/d/1O9aWLmlGpWCA3xvOeSHOSwdl9Ao5ARf7/view?usp=drivesdk"
+      },
+      "recording": {
+        "source_id": "1O9aWLmlGpWCA3xvOeSHOSwdl9Ao5ARf7",
+        "group": "interviews",
+        "filename": "Copy of Vertical reel 3A.mp4",
+        "outputs": {
+          "video": "assets/media/full/interviews/Vertical-reel-3A.mp4",
+          "poster": "assets/media/full/interviews/Vertical-reel-3A-poster.jpg",
+          "preview": "assets/media/full/interviews/Vertical-reel-3A-preview.mp4"
+        },
+        "start": 0,
+        "duration": 33.958333,
+        "source_has_audio": true,
+        "fingerprint": "4570216b12a3fb24777aecf3705cc7a15c5c4ae0cb8c3516a99c2b2767bd9a3b",
+        "status": "ready",
+        "sha256": {
+          "video": "519fc8fff31c6b4ffa1d4331bc0d93424d0e51f2599477c0e62675dbfc17b06f",
+          "poster": "91907a49488785254de9b8b53afaf98bbb1255f41798d27aceb871f5c2f3b044",
+          "preview": "4d7d6313da2ee9db4da183ac72fc398c45cdc6f4c9ace12554de7e2c6bd92465"
+        },
+        "bytes": {
+          "video": 3137813,
+          "poster": 39748,
+          "preview": 484484
+        },
+        "captions": "assets/media/full/interviews/Vertical-reel-3A.vtt",
+        "transcript": "assets/media/full/interviews/Vertical-reel-3A.txt",
+        "originalSha256": "2b29df3644af628ebac1a22cf19d03b843fa5f7f9a2bc97d22fe98f7b9d1fee8",
+        "localSource": {
+          "archive": "Interviews-20261201T143640Z-1-003.zip",
+          "member": "Interviews/Vertical reel 3A.mp4",
+          "bytes": 257564768
+        },
+        "transcriptEngine": "whisper.cpp",
+        "transcriptModel": "ggml-large-v3-turbo.bin",
+        "posterAt": 27.7
+      },
+      "durationSeconds": 33.958333,
+      "automaticTranscript": true
+    },
+    {
+      "reel": "3B",
+      "id": "1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ",
+      "placement": "policies",
+      "table": "wallet-security",
+      "speaker": "Summit interview",
+      "topic": "Beyond transactions",
+      "quote": "We need frame transactions, but also still more",
+      "start": 23.3,
+      "end": 29.3,
+      "context": "The discussion continues with the guest’s view on transaction assertions and account-level safeguards.",
+      "source": {
+        "group": "interviews",
+        "id": "1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ",
+        "name": "Copy of Vertical reel 3B.mp4",
+        "bytes": 224092529,
+        "url": "https://drive.google.com/file/d/1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ/view?usp=drivesdk"
+      },
+      "recording": {
+        "source_id": "1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ",
+        "group": "interviews",
+        "filename": "Copy of Vertical reel 3B.mp4",
+        "outputs": {
+          "video": "assets/media/full/interviews/Vertical-reel-3B.mp4",
+          "poster": "assets/media/full/interviews/Vertical-reel-3B-poster.jpg",
+          "preview": "assets/media/full/interviews/Vertical-reel-3B-preview.mp4"
+        },
+        "start": 0,
+        "duration": 29.333333,
+        "source_has_audio": true,
+        "fingerprint": "ff6acd7486a2286c43fdd2d985d6e6d1a6ee73edf0ecb7a180d85a5c9b7e8993",
+        "status": "ready",
+        "sha256": {
+          "video": "bddc10752561ad9a81cb2b4c966eb2c74ed9ac99bdb3636904e262e817016427",
+          "poster": "cd4d14ad07bab081731c91b3e493979a4fe16ec6f5a79a52e2f55f9481211d3c",
+          "preview": "ff27400f8909533b5408f072961aec2f24ad6fd0e83c0a1a2905fae104d057d1"
+        },
+        "bytes": {
+          "video": 2354860,
+          "poster": 55742,
+          "preview": 318550
+        },
+        "captions": "assets/media/full/interviews/Vertical-reel-3B.vtt",
+        "transcript": "assets/media/full/interviews/Vertical-reel-3B.txt",
+        "originalSha256": "76986581aeb12bdf7b53f3857eebc693b56635547720373a16caaa52806cae4f",
+        "localSource": {
+          "archive": "Interviews-20261201T143640Z-1-001.zip",
+          "member": "Interviews/Vertical reel 3B.mp4",
+          "bytes": 224092529
+        },
+        "transcriptEngine": "whisper.cpp",
+        "transcriptModel": "ggml-large-v3-turbo.bin",
+        "posterAt": 23.8
+      },
+      "durationSeconds": 29.333333,
+      "automaticTranscript": true
+    },
+    {
+      "reel": "9",
+      "id": "1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk",
+      "placement": "policies",
+      "table": "wallet-security",
+      "speaker": "Griff Green",
+      "topic": "Key custody",
+      "quote": "Hot keys are a huge mistake.",
+      "start": 18.9,
+      "end": 23.2,
+      "context": "Griff argues for vaults with daily limits, time delays, and an escape hatch.",
+      "source": {
+        "group": "interviews",
+        "id": "1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk",
+        "name": "Copy of Vertical reel 9.mp4",
+        "bytes": 842310932,
+        "url": "https://drive.google.com/file/d/1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk/view?usp=drivesdk"
+      },
+      "recording": {
+        "source_id": "1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk",
+        "group": "interviews",
+        "filename": "Copy of Vertical reel 9.mp4",
+        "outputs": {
+          "video": "assets/media/full/interviews/Vertical-reel-9.mp4",
+          "poster": "assets/media/full/interviews/Vertical-reel-9-poster.jpg",
+          "preview": "assets/media/full/interviews/Vertical-reel-9-preview.mp4"
+        },
+        "start": 0,
+        "duration": 110.208333,
+        "source_has_audio": true,
+        "fingerprint": "9a01ef48f51e8df5cc1c5d2f1193c8da1db9bbd1e1ccc9643175634462ab01f0",
+        "status": "ready",
+        "sha256": {
+          "video": "edf7512a88c650cd434a3f9d982741326e92aabd9ff04ad60eb08ff72c112e5c",
+          "poster": "10ea022441f789f25d7af606620c1b8c04fce2b6b41dbc2ccbf9460648ea5a28",
+          "preview": "9f466676995fe8d576ae30e388ea88ac98f574307b107e61b08046cb925bf6c2"
+        },
+        "bytes": {
+          "video": 10355523,
+          "poster": 40211,
+          "preview": 479996
+        },
+        "captions": "assets/media/full/interviews/Vertical-reel-9.vtt",
+        "transcript": "assets/media/full/interviews/Vertical-reel-9.txt",
+        "originalSha256": "46554f6847b960247a43c60cfd7f6ea6b674118182698f3d94e756945287b088",
+        "localSource": {
+          "archive": "Interviews-20261201T143640Z-1-001.zip",
+          "member": "Interviews/Vertical reel 9.mp4",
+          "bytes": 842310932
+        },
+        "transcriptEngine": "whisper.cpp",
+        "transcriptModel": "ggml-large-v3-turbo.bin",
+        "posterAt": 19.4
+      },
+      "durationSeconds": 110.208333,
+      "automaticTranscript": true
+    }
+  ]
+}
+```
+
+## Full timestamped recording transcript · C7649
+Automatic transcript, preserved without truncation. 
+
+[00:00:00.000 --> 00:00:08.080] and then yes exit is a part of the quality so basically you can have a board on it
+[00:00:09.120 --> 00:00:10.080] cross the volume
+[00:00:15.920 --> 00:00:18.480] the reason why that's important is because as soon as you have
+[00:00:18.480 --> 00:00:22.720] a trademark and you create a bell lock problem if the guardian can cancel the
+[00:00:22.720 --> 00:00:32.160] time off and you're fighting for which one stands with each other so the exit keep is a way to bypass
+[00:00:52.720 --> 00:01:00.000] the right to the right to the right to the right to the right to the right to the right to the right
+[00:01:00.000 --> 00:01:21.560] So instead of running into the second half seconds,
+[00:01:21.560 --> 00:01:24.680] since there is a report in DEF where I work,
+[00:01:24.680 --> 00:01:34.760] I thought that maybe we could just write this private account policy using DEF.
+[00:01:34.760 --> 00:01:38.760] So you see here the DEF as the guest program,
+[00:01:38.760 --> 00:01:41.640] the policy input that some company would have defined.
+[00:01:41.640 --> 00:01:47.000] This policy input can correspond to many different codes,
+[00:01:47.000 --> 00:01:49.800] so those rules can be installed in one country,
+[00:01:49.800 --> 00:01:56.480] you have to provide a signature, a proof that you are in the corresponding role,
+[00:01:56.480 --> 00:02:00.000] and you have a way to prove that
+[00:02:00.000 --> 00:02:16.000] And you can see down there that proof of execution that your policy has been correctly accepted.
+[00:02:16.000 --> 00:02:20.000] And you can just .
+[00:02:20.000 --> 00:02:23.000] So yeah, that's just using .
+[00:02:23.000 --> 00:02:26.000] Okay, thank you very much.
+[00:02:26.000 --> 00:02:31.000] Who wants to go next?
+[00:02:31.000 --> 00:02:31.680] Same one.
+
+## Full related interview transcript · reel 3A · Account policies
+Speaker: Summit interview
+Context: The guest asks what account delegation still needs to support spending policies and rate limits.
+This is a separate interview, not a table consensus or commitment. Automatic transcript, preserved without truncation.
+
+[00:00:00.000 --> 00:00:01.220] What do you got hot takes for us?
+[00:00:01.260 --> 00:00:04.880] Yeah, you know, you've probably read the tweet from Binance that's on 7702.
+[00:00:05.160 --> 00:00:07.240] And I think that's one of the topics that we're discussing.
+[00:00:07.420 --> 00:00:13.780] Basically, 7702 was trying to capture as much as possible of the benefits of smart accounts into EOAs.
+[00:00:13.860 --> 00:00:17.080] But what it didn't capture is one of the key values for security,
+[00:00:17.280 --> 00:00:20.720] which is the ability to have spending policies, rate limits, those types of things.
+[00:00:21.160 --> 00:00:27.160] So unfortunately, 7702 is not adequate for this because it still allows revocation of delegation at any time.
+[00:00:27.160 --> 00:00:31.600] And so we're trying to figure out how can we expand this in a way where it doesn't have this flow
+[00:00:31.600 --> 00:00:33.740] and we can actually have spending policies for EOAs.
+
+## Full related interview transcript · reel 3B · Beyond transactions
+Speaker: Summit interview
+Context: The discussion continues with the guest’s view on transaction assertions and account-level safeguards.
+This is a separate interview, not a table consensus or commitment. Automatic transcript, preserved without truncation.
+
+[00:00:00.000 --> 00:00:06.400] Hopefully we'll see something, a better rollout of frame transactions than we had of 7.702.
+[00:00:06.400 --> 00:00:10.400] Basically, the number one use for 7.702 is sweeper contracts.
+[00:00:10.400 --> 00:00:12.400] Yeah, it's sweep contracts, unfortunately.
+[00:00:12.400 --> 00:00:14.880] And I also don't think that frame transactions actually solve this either,
+[00:00:14.880 --> 00:00:17.360] because I have the same problem of being transaction-based.
+[00:00:17.360 --> 00:00:19.040] So transactions, yes, can have assertions,
+[00:00:19.040 --> 00:00:23.360] but there's no verification at the account level of having policies at that level yet.
+[00:00:23.360 --> 00:00:25.120] So I think we need frame transactions,
+[00:00:25.120 --> 00:00:29.320] but also still more to get account-level spending policies actually implemented on EOS.
+
+## Full related interview transcript · reel 9 · Key custody
+Speaker: Griff Green
+Context: Griff argues for vaults with daily limits, time delays, and an escape hatch.
+This is a separate interview, not a table consensus or commitment. Automatic transcript, preserved without truncation.
+
+[00:00:00.000 --> 00:00:03.040] What's up? I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit.
+[00:00:03.480 --> 00:00:05.760] I'm with the number one Griff in the space, Griff Green.
+[00:00:05.780 --> 00:00:08.120] You are so the number one Griff in the space.
+[00:00:08.240 --> 00:00:08.600] No, you.
+[00:00:08.600 --> 00:00:09.720] I guess you go by Austin.
+[00:00:09.840 --> 00:00:10.500] Yeah, that's right.
+[00:00:10.580 --> 00:00:10.860] It's true.
+[00:00:11.220 --> 00:00:14.260] Yes. So we're talking security. We're talking defense.
+[00:00:14.700 --> 00:00:18.340] Any hot takes on security in the Web3 space and beyond?
+[00:00:18.880 --> 00:00:23.060] I think the hottest take I can take is that hot keys are a huge mistake.
+[00:00:23.060 --> 00:00:30.280] In fact, private keys in general are the worst foundation for security that I can imagine.
+[00:00:30.700 --> 00:00:37.460] It's imagine your house has a button on it that you push the button and it just the whole house explodes.
+[00:00:37.680 --> 00:00:37.800] Right.
+[00:00:37.980 --> 00:00:38.860] Anyone can push it.
+[00:00:39.000 --> 00:00:43.100] Yeah. No, no. You have. The thing is, the button exists, but you guard the button really well.
+[00:00:43.200 --> 00:00:43.360] Yeah.
+[00:00:43.460 --> 00:00:44.960] You know, you design the house with a button.
+[00:00:45.040 --> 00:00:45.380] But why is there a button?
+[00:00:45.560 --> 00:00:46.780] There should not be a button.
+[00:00:47.080 --> 00:00:50.060] You should put money in a vault or something.
+[00:00:50.060 --> 00:00:55.480] You can still have private keys for access control logic and things, but the private key should not hold value.
+[00:00:55.780 --> 00:01:00.000] You need, you should have some kind of, you know, security vault.
+[00:01:00.000 --> 00:01:07.320] that holds value with daily limits, an escape hatch location, time delays, standard things that
+[00:01:07.320 --> 00:01:13.120] anyone who would design a security system from scratch and from first principles would put in.
+[00:01:13.520 --> 00:01:19.180] And that should be the default for onboarding. But then also we need to somehow transition from
+[00:01:19.180 --> 00:01:24.400] where we are. We already have EOAs. So we need to find a way to transition people in mainstream
+[00:01:24.400 --> 00:01:29.480] wallets into vaults. You can do all the things that you just explained with a safe
+[00:01:29.480 --> 00:01:35.700] and pass keys. Absolutely. And I think it's coming, hopefully. I mean, in 2017, Giveth had a vault
+[00:01:35.700 --> 00:01:41.840] that we launched. Like early 2017 is a response to the DAO. I mean, this is easy tech. The tech's
+[00:01:41.840 --> 00:01:46.940] not the problem. It's user awareness. It's market demand. It's about getting people to actually
+[00:01:46.940 --> 00:01:49.980] care. So I'm happy to give that hot take. We care. We care.
+
+## Source material · Historical synthesis excerpt · 26 November 2026
+Source: https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing
+Context: This is earlier source analysis. The current page and later source readbacks can supersede its uncertainties. Recommendations are not commitments.
+
+Wallet & Transaction Security
+Focus: Private policy enforcement and emergency controls. Provisional assignment based on the transfer-policy demo; the table name is not recoverable from the transcript.
+Source: C7649, 00:15–00:28 and 01:18–02:20. The clip begins mid-discussion; confidence is limited.
+Presented idea: The opening refers to a guardian-related deadlock and an apparent way to bypass a blocking control, but the terminology is too corrupted to reconstruct the design. The clearer second part describes a demo for privately proving that a transfer satisfies a policy: rules and roles are inputs, signatures establish authorization, and a proof establishes that the policy was executed successfully. A zero-knowledge execution system appears to be involved, but its exact name is unclear.
+Assessment: Preserve and clarify the demo before expanding it. A focused continuation could prove one real treasury policy while keeping its sensitive inputs private. The unresolved questions are who updates the policy, what the verifier actually guarantees, how recovery works, and whether privacy justifies the proof-generation and integration overhead. Treat any connection between the opening recovery discussion and the demo as unconfirmed.
+
+## Source material · Wallet working notes
+Source: https://docs.fileverse.io/document/hGrpD3TH1pasTFLjHbEBkt#k=nIuWHw0jcmFqheDRxdyTEw5rPPVwH3bOcs8cb_d3oQ4
+
+Clear signing
+
+Post Quantum
+
+Binance hack
+
+Wallets have to opt out of 7702
+
+What does FRAMES really change? - Turnkey
+
+We always need offchain policies - 
+
+Recovery policy
+
+ZK System to define policies
+
+Base is trying to do something with this - competitor of FRAMES
+
+General purpose overlay on top of existing blockchains
+
+SafeNet but more generic, everywhere and enforced
+
+Decentralized policies
+
+Offchain solutions have trust assumptions
+
+ML Model with policies
+
+Transaction Intorspection
+
+Timelock but so easy - come from Ethereum itself
+
+Timedelay- from an EIP level wherein you can stop a transaction
+
+Keys - storage of keys
+
+Account Level Policies w/ timelocks 
+
+fixing deadlock problems
+
+how to make sure this is onchain
+
+figuring out intermediaries
+
+EIP-7702 does not implement this because it’s a transaction level
+
+What policices? Onchain or offchain?
+
+ZK still expensive
+
+Failsafe - 
+
+Wallets cannot lock in users
+
+Policies on top of policies 
+
+Set a delay on policies - 24H delay
+
+How to get notified?
+
+Set native transaction assertions for 
+
+Timelock system - X number of hours you can discard the transaction 
+
+Buffer layer before the transaction lands on?
+
+Is it a difffernt mempool?
+
+How does it affect the Ethereum ecosysteem - Practical 
+
+account layer - not protocol level
+
+Financial protocols
+
+In case of a timelock, transactions are leaked - we need to take that into consideration
+
+Fastest execution possible for traders 
+
+When there is a pening a transaction, you as a wallet user should know that that’s a case. We need to have a notification channel.
+
+It has a lot of potential to introduce intermediaries.
+
+Smart accounts with timelock - 
+
+How do we make timelocks permissionless
+
+The thing with timelocks
+
+You need somebody to send the transaction anyway - some sort of offchain indexer
+
+Guardians - within DAOs - who is allowed to cancel?
+
+Shouldn’t be frozen
+
+Exit kit transactions - wherein whitelist addresses where you send funds to
+
+A way to check whether their policies are OK.
+
+Questions:
+
+## Source material · Wallet demo OCR and visual readback
+Source: assets/wallet-demo-readback.txt
+
+Wallet policy demo: OCR and visual readback of C7649
+
+Source: full presentation recording C7649. Approximate inspection window 01:05-02:15.
+Method: seven cropped frames at ten-second intervals, Tesseract OCR, then visual checks of the guest program and PolicyInput structure. This is a readback of projected code, not a recovered repository, reproduced execution, or security audit. Unreadable code and raw terminal identifiers are omitted.
+
+Observed project and proof system
+- The screen shows Rust source files main.rs, policy.rs, merkle.rs, and lib.rs.
+- The terminal labels the demo "Private Policy Account", "zk-verified transfer authorization", and "powered by SP1".
+- The guest calls the sp1_zkvm API, which corroborates the SP1 label.
+
+Observed policy input
+- PolicyInput has roles_root: B256, role: B256, transfer: Transfer, signature: Bytes, and proof: Vec<B256>.
+- A displayed comment describes signature encoding as 65-byte r || s || v, with v as 27/28 or 0/1.
+- Another comment describes sibling hashes from a (signer, role) leaf up to roles_root.
+- The screen also shows transfer fields amount: uint256 and nonce: uint64. Other transfer fields are not transcribed here because they are outside the inspected view.
+
+Observed execution flow
+- The guest reads PolicyInput through sp1_zkvm::io::read.
+- It calls evaluate(&input) and uses expect("policy rejected the transfer").
+- It commits ABI-encoded public values through sp1_zkvm::io::commit_slice.
+- Displayed source comments say the signature and Merkle proof stay with the prover while selected values become public.
+- The terminal reports successful proof generation and verification. This records what the presenter displayed, not a run independently reproduced for this archive.
+
+Interpretation
+The demo illustrates proving that a transfer follows a private account policy using a signature and role-membership evidence. It does not by itself establish the privacy of every input, replay protection, complete timelock or exit behavior, on-chain enforcement, proof latency, or production readiness. Those require the implementation and separate verification.
+
+Relation to the table notes
+The notes discuss account policies, policy-update delays, notification channels, guardian cancellation, permissionless execution, and an exit kit. The recording starts mid-discussion of an exit kit and then switches to the proof demo. The displayed proof demo should not be treated as an implementation of every policy idea in the notes.

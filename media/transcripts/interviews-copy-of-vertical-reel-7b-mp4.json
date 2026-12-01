@@ -6,79 +6,170 @@
     "bytes": 547150656,
     "url": "https://drive.google.com/file/d/1kAeK7ccKJEmk2vJJqhiu1e_noOD1ce0V/view?usp=drivesdk"
   },
-  "audioFormat": "Drive playback format 140 (AAC)",
-  "durationSeconds": 71.5639,
-  "model": "whisper.cpp large-v3-turbo",
+  "audioFormat": "Local original recording",
+  "durationSeconds": 71.5,
+  "model": "ggml-large-v3-turbo.bin",
+  "engine": "whisper.cpp",
   "language": "en",
   "automaticTranscript": true,
   "complete": true,
   "chunks": [
     {
       "startSeconds": 0,
-      "endSeconds": 71.5639,
-      "segments": 12
+      "endSeconds": 60,
+      "segments": 25
+    },
+    {
+      "startSeconds": 60,
+      "endSeconds": 71.5,
+      "segments": 4
     }
   ],
   "segments": [
     {
       "startMs": 0,
-      "endMs": 6540,
-      "text": "With AI, security, Web3, any hot takes across the board, do you have any hot takes?"
+      "endMs": 5440,
+      "text": "With AI, security, Web3, any hot takes across the board?"
     },
     {
-      "startMs": 7240,
-      "endMs": 16660,
-      "text": "So AI is obviously everyone is talking about it. It amplifies the threat. It makes attacks faster."
+      "startMs": 5660,
+      "endMs": 6500,
+      "text": "Do you have any hot takes?"
     },
     {
-      "startMs": 17300,
-      "endMs": 22100,
-      "text": "So the speed and scale is something that we have not seen earlier. So that's only going to get"
+      "startMs": 7280,
+      "endMs": 9940,
+      "text": "So AI is obviously, everyone is talking about it."
     },
     {
-      "startMs": 22100,
-      "endMs": 27400,
-      "text": "worse, I think, from a security perspective. But a lot of, at least from an OPSEC perspective,"
+      "startMs": 10480,
+      "endMs": 13160,
+      "text": "It amplifies the threat."
     },
     {
-      "startMs": 27400,
-      "endMs": 32960,
-      "text": "it is still that human factor. It's still that device security. It is still that, you know,"
+      "startMs": 13740,
+      "endMs": 16580,
+      "text": "It makes things, it makes attacks faster."
     },
     {
-      "startMs": 33000,
-      "endMs": 39300,
-      "text": "the processes that we know, but we do not follow, right? So somebody needs to take a serious look."
+      "startMs": 17260,
+      "endMs": 19460,
+      "text": "So the speed and scale is something"
     },
     {
-      "startMs": 39900,
-      "endMs": 46820,
-      "text": "There needs to be transparency, right? On-chain, we have the contracts. We use Sourcify. We use"
+      "startMs": 19460,
+      "endMs": 20820,
+      "text": "that we have not seen earlier."
     },
     {
-      "startMs": 46820,
-      "endMs": 51260,
-      "text": "the blockchain explorers. We know that, hey, I mean, even there, there are issues that people think"
+      "startMs": 21000,
+      "endMs": 22820,
+      "text": "So that's only going to get worse, I think,"
     },
     {
-      "startMs": 51260,
-      "endMs": 56700,
-      "text": "it's just a smart contract audit, but there's a lot more. But with OPSEC, as a user, there is no way"
+      "startMs": 23020,
+      "endMs": 24020,
+      "text": "from a security perspective."
     },
     {
-      "startMs": 56700,
-      "endMs": 62420,
-      "text": "that, I mean, there's no way that I can know that a particular team or a project has had good OPSEC."
+      "startMs": 24880,
+      "endMs": 27360,
+      "text": "But a lot of, at least from an OPSEC perspective,"
     },
     {
-      "startMs": 62800,
-      "endMs": 68060,
-      "text": "So tighten up your OPSEC from the top down. Make sure everybody within your organization has"
+      "startMs": 27360,
+      "endMs": 29020,
+      "text": "it is still that human factor."
     },
     {
-      "startMs": 68060,
-      "endMs": 71000,
-      "text": "tight OPSEC. Make sure it's transparent. Make sure they can communicate."
+      "startMs": 29800,
+      "endMs": 31640,
+      "text": "It's still that device security."
+    },
+    {
+      "startMs": 31820,
+      "endMs": 34960,
+      "text": "It is still that, you know, the processes that we know,"
+    },
+    {
+      "startMs": 35060,
+      "endMs": 36780,
+      "text": "but we do not follow, right?"
+    },
+    {
+      "startMs": 36880,
+      "endMs": 39240,
+      "text": "So somebody needs to take a serious look."
+    },
+    {
+      "startMs": 39880,
+      "endMs": 41480,
+      "text": "There needs to be transparency, right?"
+    },
+    {
+      "startMs": 42280,
+      "endMs": 44500,
+      "text": "On-chain, we have the contracts."
+    },
+    {
+      "startMs": 45200,
+      "endMs": 46160,
+      "text": "We use Sourcify."
+    },
+    {
+      "startMs": 46420,
+      "endMs": 47900,
+      "text": "We use the blockchain explorers."
+    },
+    {
+      "startMs": 48040,
+      "endMs": 50020,
+      "text": "We know that, hey, I mean, even there,"
+    },
+    {
+      "startMs": 50060,
+      "endMs": 51220,
+      "text": "there are issues that people think"
+    },
+    {
+      "startMs": 51220,
+      "endMs": 52460,
+      "text": "it's just a smart contract audit,"
+    },
+    {
+      "startMs": 52680,
+      "endMs": 53600,
+      "text": "but there's a lot more."
+    },
+    {
+      "startMs": 53600,
+      "endMs": 56960,
+      "text": "But with OPSEC, as a user, there is no way that,"
+    },
+    {
+      "startMs": 57100,
+      "endMs": 60000,
+      "text": "I mean, there's no way that I can know that a particular team"
+    },
+    {
+      "startMs": 60000,
+      "endMs": 62880,
+      "text": "what a project has had good OPSEC."
+    },
+    {
+      "startMs": 62880,
+      "endMs": 65840,
+      "text": "So tighten up your OPSEC from the top down,"
+    },
+    {
+      "startMs": 65840,
+      "endMs": 68880,
+      "text": "make sure everybody within your organization has tight OPSEC,"
+    },
+    {
+      "startMs": 68880,
+      "endMs": 71480,
+      "text": "make sure it's transparent, make sure they can communicate."
     }
   ]
 }

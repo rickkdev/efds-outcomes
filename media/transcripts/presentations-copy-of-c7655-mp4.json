@@ -6,9 +6,10 @@
     "bytes": 4630756747,
     "url": "https://drive.google.com/file/d/1tFjRInzBKf1oDy8Ahk2opK0VTcBGfVXy/view?usp=drivesdk"
   },
-  "audioFormat": "Drive playback format 140 (AAC)",
-  "durationSeconds": 354.290068,
-  "model": "whisper.cpp large-v3-turbo",
+  "audioFormat": "Local original recording",
+  "durationSeconds": 354.24,
+  "model": "ggml-large-v3-turbo.bin",
+  "engine": "whisper.cpp",
   "language": "en",
   "automaticTranscript": true,
   "complete": true,
@@ -16,22 +17,22 @@
     {
       "startSeconds": 0,
       "endSeconds": 60,
-      "segments": 8
+      "segments": 13
     },
     {
       "startSeconds": 60,
       "endSeconds": 120,
-      "segments": 3
+      "segments": 4
     },
     {
       "startSeconds": 120,
       "endSeconds": 180,
-      "segments": 17
+      "segments": 9
     },
     {
       "startSeconds": 180,
       "endSeconds": 240,
-      "segments": 4
+      "segments": 5
     },
     {
       "startSeconds": 240,
@@ -40,360 +41,335 @@
     },
     {
       "startSeconds": 300,
-      "endSeconds": 354.290068,
-      "segments": 20
+      "endSeconds": 354.24,
+      "segments": 16
     }
   ],
   "segments": [
     {
       "startMs": 0,
-      "endMs": 15000,
-      "text": "So, the problem that we solved is that most companies, and eventually all companies, are going to be hacked because of obscenities."
+      "endMs": 14200,
+      "text": "So, the problem that we solved is that most companies are going to be hacked because of"
     },
     {
-      "startMs": 15000,
-      "endMs": 23000,
-      "text": "Right? And there's no today, even with what has happened with buy and stuff like that, companies are not paying attention."
+      "startMs": 14200,
+      "endMs": 15400,
+      "text": "offset issues, right?"
     },
     {
-      "startMs": 23000,
-      "endMs": 29000,
-      "text": "In fact, the other side table was the table that had less people signed worldwide."
+      "startMs": 15400,
+      "endMs": 21800,
+      "text": "And there's no today, even with what has happened with buy and stuff like that, companies are"
     },
     {
-      "startMs": 29000,
-      "endMs": 38000,
-      "text": "So, we were thinking about what are the incentives that are necessary, right, for companies to start putting more attention here."
+      "startMs": 21800,
+      "endMs": 22800,
+      "text": "not paying attention."
     },
     {
-      "startMs": 38000,
-      "endMs": 46000,
-      "text": "So, we came up with an idea that is not final, we have many ways that we can approach it."
+      "startMs": 22800,
+      "endMs": 28800,
+      "text": "In fact, the offset table was the table that had less people signed worldwide."
     },
     {
-      "startMs": 46000,
-      "endMs": 53000,
-      "text": "But basically, the idea is that we have a few, for now, a few companies that are being hospitalized."
+      "startMs": 28800,
+      "endMs": 33800,
+      "text": "So, we were thinking about 107 things that are necessary, right?"
     },
     {
-      "startMs": 53000,
-      "endMs": 56000,
-      "text": "So, we expect that in the future to learn more."
+      "startMs": 33800,
+      "endMs": 37800,
+      "text": "For companies to start to put more attention here."
     },
     {
-      "startMs": 56000,
+      "startMs": 37800,
+      "endMs": 41800,
+      "text": "So, we came up with an idea that it's not timely."
+    },
+    {
+      "startMs": 41800,
+      "endMs": 45800,
+      "text": "We have many ways that we can approach it."
+    },
+    {
+      "startMs": 45800,
+      "endMs": 51800,
+      "text": "But basically, the idea is that we've got a few, for now, a few companies that are being"
+    },
+    {
+      "startMs": 51800,
+      "endMs": 52800,
+      "text": "hospitalized."
+    },
+    {
+      "startMs": 52800,
+      "endMs": 56800,
+      "text": "We expect that in the future there more."
+    },
+    {
+      "startMs": 56800,
       "endMs": 60000,
-      "text": "And the idea is that these companies..."
+      "text": "And it is that these companies"
     },
     {
       "startMs": 60000,
-      "endMs": 82000,
-      "text": "First of all, to define the standard of certification, right, like two certifications today has six domains, like treasury, work space, policies, training, etc."
+      "endMs": 67240,
+      "text": "First of all, to define the standard of certification, right, like two services for example."
     },
     {
-      "startMs": 82000,
-      "endMs": 100000,
-      "text": "So the idea is that when a company does an operational security deal, for example, we can have an on-chain station saying that this company has done this process and has all of these six domains covered, right, we can put that on-chain."
+      "startMs": 67240,
+      "endMs": 82240,
+      "text": "Two certifications today has six domains, like treasury, workspace, policies, trainings, etc."
     },
     {
-      "startMs": 100000,
+      "startMs": 82240,
+      "endMs": 112220,
+      "text": "So the idea is that when a company does an operations video for a product for example, we can have an on-chain station saying that this company has done this process and has all of its six domains covered, right, we can put that on-chain and the idea, if you want to talk a little bit more about this now, is that it's to connect this with a safe net, so when a transaction is going to be broadcasting, keep this value,"
+    },
+    {
+      "startMs": 112220,
       "endMs": 120000,
-      "text": "And the idea is to connect this with a safe net, so when a transaction is going to be broadcasted, these validators can use these on-chain stations in order to"
+      "text": "and the validators can use this on-chain assetation in order to"
     },
     {
       "startMs": 120000,
-      "endMs": 125000,
-      "text": "let's say they are okay for that transaction to go by, right?"
+      "endMs": 128400,
+      "text": "let's say they're okay for that transaction we're not sure yet how to approach we have different"
     },
     {
-      "startMs": 125000,
-      "endMs": 129000,
-      "text": "We are not sure yet how much, we have different opinions,"
+      "startMs": 128400,
+      "endMs": 136400,
+      "text": "dominions so if you want to share it more so the basic idea is that how can we make protocols"
     },
     {
-      "startMs": 129000,
-      "endMs": 133000,
-      "text": "so if you want to share a little bit more."
+      "startMs": 137440,
+      "endMs": 142880,
+      "text": "accountable for their offset right because at the moment it seems like it's mostly reliant on each"
     },
     {
-      "startMs": 133000,
-      "endMs": 136000,
-      "text": "So the basic idea is that how can we make"
+      "startMs": 142880,
+      "endMs": 147120,
+      "text": "individual to take care of their own offset security and sometimes they're going to hire"
     },
     {
-      "startMs": 136000,
-      "endMs": 139000,
-      "text": "protocols accountable for their offset, right?"
+      "startMs": 147120,
+      "endMs": 152640,
+      "text": "offset firms to make sure that all this is happening but wouldn't it be wonderful if"
     },
     {
-      "startMs": 139000,
-      "endMs": 142000,
-      "text": "Because at the moment it seems like it's mostly"
+      "startMs": 154960,
+      "endMs": 163200,
+      "text": "a safe network were to differentiate between companies that are actually accredited for offset"
     },
     {
-      "startMs": 142000,
-      "endMs": 144000,
-      "text": "reliant on each individual to take care"
+      "startMs": 163200,
+      "endMs": 169600,
+      "text": "and are safe let's say the same way you know investors would think oh i'm going to put money"
     },
     {
-      "startMs": 144000,
-      "endMs": 146000,
-      "text": "about their own offset security and sometimes"
+      "startMs": 169600,
+      "endMs": 175360,
+      "text": "in this company that's not folded but we should arrive to the same standard where if it's not"
     },
     {
-      "startMs": 146000,
-      "endMs": 150000,
-      "text": "to hire an offset firm to make sure that all this is happening."
-    },
-    {
-      "startMs": 150000,
-      "endMs": 156000,
-      "text": "But wouldn't it be wonderful if a safe network"
-    },
-    {
-      "startMs": 156000,
-      "endMs": 159000,
-      "text": "were to differentiate between companies"
-    },
-    {
-      "startMs": 159000,
-      "endMs": 165000,
-      "text": "that are actually accredited for offset and are safe, let's say,"
-    },
-    {
-      "startMs": 165000,
-      "endMs": 168000,
-      "text": "the same way, you know, investors would think,"
-    },
-    {
-      "startMs": 168000,
-      "endMs": 171000,
-      "text": "\"Oh, I'm going to put money in this company and it's not valid.\""
-    },
-    {
-      "startMs": 171000,
-      "endMs": 174000,
-      "text": "But we should arrive to the same standard where"
-    },
-    {
-      "startMs": 174000,
-      "endMs": 178000,
-      "text": "if it's not reviewed from an offset perspective,"
-    },
-    {
-      "startMs": 178000,
+      "startMs": 175360,
       "endMs": 180000,
-      "text": "it's not safe, right?"
+      "text": "Reviewed from a non-stop perspective, it's not safe, right?"
     },
     {
       "startMs": 180000,
-      "endMs": 201140,
-      "text": "So we will think about this often later, as we just discussed, and how this would interact specifically to, and what incentives can we align so that, A, the companies that are getting the Landboxek review aren't preparing the full load of the risk and the full load of the initial payment for it, right?"
+      "endMs": 201120,
+      "text": "So we'll think about this often later, as we just discussed, and how this would interact specifically to, and what incentives can we align so that, A, the companies that are getting that website review aren't earning a full load of the risk and a full load of the initial payment for it, right?"
     },
     {
-      "startMs": 202140,
-      "endMs": 222280,
-      "text": "B. How do we manage, in this case, as a standard, the security or the checklists, and how do we do this in an essential way, or rather, not allowing a single company to test all these checklists, right?"
+      "startMs": 202340,
+      "endMs": 213220,
+      "text": "B, how do we manage, in this case, as a standard, the security or the checklists?"
     },
     {
-      "startMs": 222280,
-      "endMs": 234240,
-      "text": "B. So the basic premise that we're at, as we've said, full of goals, this is for our community, is a system where we have this rating system, right?"
+      "startMs": 213220,
+      "endMs": 222240,
+      "text": "And how do we do this in a decentralized way, or rather, not allowing a single company to test all these checklists, right?"
     },
     {
-      "startMs": 234240,
+      "startMs": 222940,
+      "endMs": 234220,
+      "text": "So the basic premise that we're at, as you said, full of goals, this is for our community, is a system where we have this rating system, right?"
+    },
+    {
+      "startMs": 234220,
       "endMs": 240000,
-      "text": "So each independent security company decides what is a good solution."
+      "text": "So each independent security company decides what is a good system."
     },
     {
       "startMs": 240000,
-      "endMs": 243780,
-      "text": "a checklist for them to complete ."
+      "endMs": 243700,
+      "text": "checklist for them to complete object-wise, right?"
     },
     {
-      "startMs": 243780,
-      "endMs": 246920,
-      "text": "Maybe in my case, Consensitiveness decides that"
+      "startMs": 243700,
+      "endMs": 246880,
+      "text": "Maybe in my case, Consensitivist decides that"
     },
     {
-      "startMs": 246920,
-      "endMs": 249120,
-      "text": "social identification is a great starting point,"
+      "startMs": 246880,
+      "endMs": 249100,
+      "text": "sewer certification is a great starting point"
     },
     {
-      "startMs": 249120,
-      "endMs": 250720,
+      "startMs": 249100,
+      "endMs": 250640,
       "text": "and we're only going to take this."
     },
     {
-      "startMs": 250720,
-      "endMs": 253620,
-      "text": "Maybe another security company decides, oh, that's not enough."
+      "startMs": 250640,
+      "endMs": 252320,
+      "text": "Maybe another security company decides,"
     },
     {
-      "startMs": 253620,
-      "endMs": 255780,
+      "startMs": 252320,
+      "endMs": 253540,
+      "text": "oh, that's not enough."
+    },
+    {
+      "startMs": 253540,
+      "endMs": 255720,
       "text": "We need way more object security."
     },
     {
-      "startMs": 255780,
-      "endMs": 258980,
-      "text": "And each one of these companies gives a rating"
+      "startMs": 255720,
+      "endMs": 258940,
+      "text": "And each one of these companies gives a grading"
     },
     {
-      "startMs": 258980,
-      "endMs": 263560,
-      "text": "to the company ."
+      "startMs": 258940,
+      "endMs": 263500,
+      "text": "to the company being ."
     },
     {
-      "startMs": 263560,
-      "endMs": 266880,
-      "text": "These ratings, at the same time, these companies,"
+      "startMs": 263500,
+      "endMs": 266820,
+      "text": "These gradings, at the same time, these companies,"
     },
     {
-      "startMs": 266880,
-      "endMs": 272920,
-      "text": "same way as Guardians, they log in a certain amount of money"
+      "startMs": 266820,
+      "endMs": 272900,
+      "text": "the same way as they log in a certain amount of money,"
     },
     {
-      "startMs": 272920,
-      "endMs": 279040,
-      "text": "at stake, towards that specific protocol."
+      "startMs": 272900,
+      "endMs": 279000,
+      "text": "a stake, or a stake towards that specific protocol."
     },
     {
-      "startMs": 279040,
+      "startMs": 279000,
       "endMs": 280880,
-      "text": "So they have , right?"
+      "text": "So they have scaling the game, right?"
     },
     {
       "startMs": 280880,
-      "endMs": 284480,
-      "text": "These companies that are testing that these--"
+      "endMs": 285340,
+      "text": "These companies that are testing that these security"
     },
     {
-      "startMs": 284480,
-      "endMs": 287160,
-      "text": "sorry, the security companies that are reviewing,"
+      "startMs": 285340,
+      "endMs": 288300,
+      "text": "companies that are reviewing, that are testing that these"
     },
     {
-      "startMs": 287160,
-      "endMs": 290320,
-      "text": "that are testing that these companies being reviewed are"
+      "startMs": 288300,
+      "endMs": 293280,
+      "text": "companies being reviewed are secure, have to be--"
     },
     {
-      "startMs": 290320,
-      "endMs": 295280,
-      "text": "secure, have to be-- they have to lose something if they're"
+      "startMs": 293280,
+      "endMs": 294940,
+      "text": "they have to lose something."
     },
     {
-      "startMs": 295280,
-      "endMs": 295560,
-      "text": "not"
-    },
-    {
-      "startMs": 295560,
+      "startMs": 294940,
       "endMs": 300000,
-      "text": "doing this"
+      "text": "If they're not doing this--"
     },
     {
       "startMs": 300000,
-      "endMs": 302580,
-      "text": "at this security process entity."
+      "endMs": 303000,
+      "text": "that this security process isn't it."
     },
     {
-      "startMs": 302580,
-      "endMs": 307520,
-      "text": "And, yeah, I'm going to go to you to explain that."
+      "startMs": 303000,
+      "endMs": 307000,
+      "text": "And yeah, maybe you can explain that as well."
     },
     {
-      "startMs": 307520,
-      "endMs": 308360,
-      "text": "- Sure."
+      "startMs": 307000,
+      "endMs": 312000,
+      "text": "Sure. So, just to summarize, I think the key takeaways are,"
     },
     {
-      "startMs": 308360,
-      "endMs": 310000,
-      "text": "So, just to summarize,"
+      "startMs": 312000,
+      "endMs": 317000,
+      "text": "unlike on-chain security, where we did not have smart contracts"
     },
     {
-      "startMs": 310000,
-      "endMs": 312120,
-      "text": "the key takeaways are,"
+      "startMs": 317000,
+      "endMs": 320000,
+      "text": "10 years ago, more than 10 years ago,"
     },
     {
-      "startMs": 312120,
-      "endMs": 314940,
-      "text": "unlike on-chain security,"
+      "startMs": 320000,
+      "endMs": 323000,
+      "text": "where off-chain, the top set, the key factors,"
     },
     {
-      "startMs": 314940,
-      "endMs": 318500,
-      "text": "where we did not have smart contacts 10 years ago,"
+      "startMs": 323000,
+      "endMs": 326000,
+      "text": "we know what to do."
     },
     {
-      "startMs": 318500,
-      "endMs": 320080,
-      "text": "more than 10 years ago,"
+      "startMs": 326000,
+      "endMs": 329000,
+      "text": "We have known what to do for the last 10,000 years, right?"
     },
     {
-      "startMs": 320080,
-      "endMs": 322360,
-      "text": "where off-chain, the top set,"
+      "startMs": 329000,
+      "endMs": 332000,
+      "text": "A lot of these things don't change."
     },
     {
-      "startMs": 322360,
-      "endMs": 326360,
-      "text": "the key factors, we know what to do,"
+      "startMs": 332000,
+      "endMs": 336000,
+      "text": "The basic piece is really transparency, accountability,"
     },
     {
-      "startMs": 326360,
-      "endMs": 329700,
-      "text": "we have known what to do for the last 10,000 years, right?"
+      "startMs": 336000,
+      "endMs": 338000,
+      "text": "and incentives."
     },
     {
-      "startMs": 329700,
-      "endMs": 332160,
-      "text": "And a lot of these things don't change."
+      "startMs": 338000,
+      "endMs": 342000,
+      "text": "So a company, even as big as all the centralized exchanges,"
     },
     {
-      "startMs": 332160,
-      "endMs": 335680,
-      "text": "The missing piece is really transparency,"
+      "startMs": 342000,
+      "endMs": 344000,
+      "text": "we don't know if they're aware."
     },
     {
-      "startMs": 335680,
-      "endMs": 337980,
-      "text": "accountability, and incentives."
+      "startMs": 344000,
+      "endMs": 347000,
+      "text": "Let's take an example, whatever the centralized one, right?"
     },
     {
-      "startMs": 337980,
-      "endMs": 341580,
-      "text": "So, a company, even as big as all the centralized exchanges,"
-    },
-    {
-      "startMs": 342520,
-      "endMs": 344300,
-      "text": "we don't know if they're doing it."
-    },
-    {
-      "startMs": 344300,
-      "endMs": 345160,
-      "text": "Let's take an example."
-    },
-    {
-      "startMs": 345160,
-      "endMs": 346800,
-      "text": "Remember what the centralized one, right?"
-    },
-    {
-      "startMs": 346800,
-      "endMs": 350340,
+      "startMs": 347000,
+      "endMs": 350000,
       "text": "We don't know what the offset is or the protocol."
     },
     {
-      "startMs": 350340,
-      "endMs": 354280,
-      "text": "We know that a particular protocol has had a audit."
+      "startMs": 350000,
+      "endMs": 354000,
+      "text": "We may know that a particular protocol has had an audit, even that..."
     }
   ]
 }

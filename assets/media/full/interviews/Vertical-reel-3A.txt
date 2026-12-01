@@ -1,0 +1,9 @@
+[00:00:00.000 --> 00:00:01.220] What do you got hot takes for us?
+[00:00:01.260 --> 00:00:04.880] Yeah, you know, you've probably read the tweet from Binance that's on 7702.
+[00:00:05.160 --> 00:00:07.240] And I think that's one of the topics that we're discussing.
+[00:00:07.420 --> 00:00:13.780] Basically, 7702 was trying to capture as much as possible of the benefits of smart accounts into EOAs.
+[00:00:13.860 --> 00:00:17.080] But what it didn't capture is one of the key values for security,
+[00:00:17.280 --> 00:00:20.720] which is the ability to have spending policies, rate limits, those types of things.
+[00:00:21.160 --> 00:00:27.160] So unfortunately, 7702 is not adequate for this because it still allows revocation of delegation at any time.
+[00:00:27.160 --> 00:00:31.600] And so we're trying to figure out how can we expand this in a way where it doesn't have this flow
+[00:00:31.600 --> 00:00:33.740] and we can actually have spending policies for EOAs.

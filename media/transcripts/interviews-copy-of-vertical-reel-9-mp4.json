@@ -6,209 +6,180 @@
     "bytes": 842310932,
     "url": "https://drive.google.com/file/d/1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk/view?usp=drivesdk"
   },
-  "audioFormat": "Drive playback format 140 (AAC)",
-  "durationSeconds": 110.271565,
-  "model": "whisper.cpp large-v3-turbo",
+  "audioFormat": "Local original recording",
+  "durationSeconds": 110.208333,
+  "model": "ggml-large-v3-turbo.bin",
+  "engine": "whisper.cpp",
   "language": "en",
   "automaticTranscript": true,
   "complete": true,
   "chunks": [
     {
       "startSeconds": 0,
-      "endSeconds": 110.271565,
-      "segments": 38
+      "endSeconds": 60,
+      "segments": 22
+    },
+    {
+      "startSeconds": 60,
+      "endSeconds": 110.208333,
+      "segments": 9
     }
   ],
   "segments": [
     {
       "startMs": 0,
-      "endMs": 3080,
+      "endMs": 3040,
       "text": "What's up? I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit."
     },
     {
-      "startMs": 3520,
-      "endMs": 5800,
+      "startMs": 3480,
+      "endMs": 5760,
       "text": "I'm with the number one Griff in the space, Griff Green."
     },
     {
-      "startMs": 5820,
-      "endMs": 8160,
-      "text": "That's so, you are so the number one Griff in the space."
+      "startMs": 5780,
+      "endMs": 8120,
+      "text": "You are so the number one Griff in the space."
     },
     {
-      "startMs": 8280,
-      "endMs": 8640,
-      "text": "No, you, no you."
+      "startMs": 8240,
+      "endMs": 8600,
+      "text": "No, you."
     },
     {
-      "startMs": 8640,
-      "endMs": 9740,
+      "startMs": 8600,
+      "endMs": 9720,
       "text": "I guess you go by Austin."
     },
     {
-      "startMs": 9860,
-      "endMs": 10540,
+      "startMs": 9840,
+      "endMs": 10500,
       "text": "Yeah, that's right."
     },
     {
-      "startMs": 10660,
-      "endMs": 10880,
+      "startMs": 10580,
+      "endMs": 10860,
       "text": "It's true."
     },
     {
       "startMs": 11220,
-      "endMs": 14300,
-      "text": "Yes, so we're talking security. We're talking defense."
+      "endMs": 14260,
+      "text": "Yes. So we're talking security. We're talking defense."
     },
     {
-      "startMs": 14740,
-      "endMs": 18400,
+      "startMs": 14700,
+      "endMs": 18340,
       "text": "Any hot takes on security in the Web3 space and beyond?"
     },
     {
-      "startMs": 18920,
-      "endMs": 23100,
+      "startMs": 18880,
+      "endMs": 23060,
       "text": "I think the hottest take I can take is that hot keys are a huge mistake."
     },
     {
-      "startMs": 23100,
-      "endMs": 30320,
+      "startMs": 23060,
+      "endMs": 30280,
       "text": "In fact, private keys in general are the worst foundation for security that I can imagine."
     },
     {
-      "startMs": 30660,
-      "endMs": 37400,
+      "startMs": 30700,
+      "endMs": 37460,
       "text": "It's imagine your house has a button on it that you push the button and it just the whole house explodes."
     },
     {
-      "startMs": 37720,
-      "endMs": 37840,
+      "startMs": 37680,
+      "endMs": 37800,
       "text": "Right."
     },
     {
-      "startMs": 38020,
-      "endMs": 38900,
+      "startMs": 37980,
+      "endMs": 38860,
       "text": "Anyone can push it."
     },
     {
-      "startMs": 39020,
-      "endMs": 43120,
-      "text": "Yeah. No, no. You have the thing is the button exists, but you guard the button really well."
+      "startMs": 39000,
+      "endMs": 43100,
+      "text": "Yeah. No, no. You have. The thing is, the button exists, but you guard the button really well."
     },
     {
-      "startMs": 43260,
-      "endMs": 43400,
+      "startMs": 43200,
+      "endMs": 43360,
       "text": "Yeah."
     },
     {
-      "startMs": 43500,
-      "endMs": 44980,
+      "startMs": 43460,
+      "endMs": 44960,
       "text": "You know, you design the house with a button."
     },
     {
-      "startMs": 45080,
-      "endMs": 45420,
+      "startMs": 45040,
+      "endMs": 45380,
       "text": "But why is there a button?"
     },
     {
-      "startMs": 45580,
-      "endMs": 46820,
+      "startMs": 45560,
+      "endMs": 46780,
       "text": "There should not be a button."
     },
     {
-      "startMs": 47100,
-      "endMs": 50080,
+      "startMs": 47080,
+      "endMs": 50060,
       "text": "You should put money in a vault or something."
     },
     {
-      "startMs": 50080,
-      "endMs": 55500,
-      "text": "I mean, you can still have private keys for access control logic and things, but the private keys should not hold value."
+      "startMs": 50060,
+      "endMs": 55480,
+      "text": "You can still have private keys for access control logic and things, but the private key should not hold value."
     },
     {
-      "startMs": 55500,
-      "endMs": 73140,
-      "text": "You need, you should have some kind of, you know, security vault that holds value with daily limits, an escape hatch location, time delays, standard things that anyone who would design a security system from scratch and from first principles would put in."
+      "startMs": 55780,
+      "endMs": 60000,
+      "text": "You need, you should have some kind of, you know, security vault."
+    },
+    {
+      "startMs": 60000,
+      "endMs": 67320,
+      "text": "that holds value with daily limits, an escape hatch location, time delays, standard things that"
+    },
+    {
+      "startMs": 67320,
+      "endMs": 73120,
+      "text": "anyone who would design a security system from scratch and from first principles would put in."
     },
     {
       "startMs": 73520,
-      "endMs": 75740,
-      "text": "And that should be the default for onboarding."
+      "endMs": 79180,
+      "text": "And that should be the default for onboarding. But then also we need to somehow transition from"
     },
     {
-      "startMs": 75940,
-      "endMs": 80180,
-      "text": "But then also we need to somehow transition from where we are."
+      "startMs": 79180,
+      "endMs": 84400,
+      "text": "where we are. We already have EOAs. So we need to find a way to transition people in mainstream"
     },
     {
-      "startMs": 80240,
-      "endMs": 81300,
-      "text": "We already have EOAs."
+      "startMs": 84400,
+      "endMs": 89480,
+      "text": "wallets into vaults. You can do all the things that you just explained with a safe"
     },
     {
-      "startMs": 81580,
-      "endMs": 87300,
-      "text": "So we need to find a way to transition people in mainstream wallets into vaults."
+      "startMs": 89480,
+      "endMs": 95700,
+      "text": "and pass keys. Absolutely. And I think it's coming, hopefully. I mean, in 2017, Giveth had a vault"
     },
     {
-      "startMs": 87380,
-      "endMs": 90460,
-      "text": "You can do all the things that you just explained with the safe and pass keys."
+      "startMs": 95700,
+      "endMs": 101840,
+      "text": "that we launched. Like early 2017 is a response to the DAO. I mean, this is easy tech. The tech's"
     },
     {
-      "startMs": 90700,
-      "endMs": 91020,
-      "text": "Absolutely."
+      "startMs": 101840,
+      "endMs": 106940,
+      "text": "not the problem. It's user awareness. It's market demand. It's about getting people to actually"
     },
     {
-      "startMs": 91260,
-      "endMs": 92400,
-      "text": "And I think it's coming, hopefully."
-    },
-    {
-      "startMs": 92660,
-      "endMs": 96740,
-      "text": "I mean, in 2017, Giveth had a vault that we launched."
-    },
-    {
-      "startMs": 96900,
-      "endMs": 99160,
-      "text": "Like early 2017 is a response to the DAO."
-    },
-    {
-      "startMs": 99760,
-      "endMs": 101440,
-      "text": "I mean, this is easy tech."
-    },
-    {
-      "startMs": 101540,
-      "endMs": 102380,
-      "text": "The tech's not the problem."
-    },
-    {
-      "startMs": 102580,
-      "endMs": 103780,
-      "text": "It's user awareness."
-    },
-    {
-      "startMs": 104060,
-      "endMs": 104860,
-      "text": "It's market demand."
-    },
-    {
-      "startMs": 105280,
-      "endMs": 107300,
-      "text": "It's about getting people to actually care."
-    },
-    {
-      "startMs": 107580,
-      "endMs": 109320,
-      "text": "So I'm happy to give that hot take."
-    },
-    {
-      "startMs": 109560,
-      "endMs": 109940,
-      "text": "We care."
+      "startMs": 106940,
+      "endMs": 109980,
+      "text": "care. So I'm happy to give that hot take. We care. We care."
     }
   ]
 }

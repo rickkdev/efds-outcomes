@@ -6,9 +6,10 @@
     "bytes": 5637411789,
     "url": "https://drive.google.com/file/d/18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL/view?usp=drivesdk"
   },
-  "audioFormat": "Drive playback format 140 (AAC)",
-  "durationSeconds": 431.101678,
-  "model": "whisper.cpp large-v3-turbo",
+  "audioFormat": "Local original recording",
+  "durationSeconds": 431.04,
+  "model": "ggml-large-v3-turbo.bin",
+  "engine": "whisper.cpp",
   "language": "en",
   "automaticTranscript": true,
   "complete": true,
@@ -16,12 +17,12 @@
     {
       "startSeconds": 0,
       "endSeconds": 60,
-      "segments": 16
+      "segments": 21
     },
     {
       "startSeconds": 60,
       "endSeconds": 120,
-      "segments": 8
+      "segments": 7
     },
     {
       "startSeconds": 120,
@@ -31,139 +32,159 @@
     {
       "startSeconds": 180,
       "endSeconds": 240,
-      "segments": 11
+      "segments": 15
     },
     {
       "startSeconds": 240,
       "endSeconds": 300,
-      "segments": 10
+      "segments": 8
     },
     {
       "startSeconds": 300,
       "endSeconds": 360,
-      "segments": 3
+      "segments": 17
     },
     {
       "startSeconds": 360,
       "endSeconds": 420,
-      "segments": 9
+      "segments": 8
     },
     {
       "startSeconds": 420,
-      "endSeconds": 431.101678,
-      "segments": 1
+      "endSeconds": 431.04,
+      "segments": 4
     }
   ],
   "segments": [
     {
       "startMs": 0,
-      "endMs": 1000,
-      "text": "Alright."
+      "endMs": 2000,
+      "text": "All right..."
     },
     {
       "startMs": 10000,
-      "endMs": 11000,
+      "endMs": 12000,
       "text": "Okay."
     },
     {
       "startMs": 12000,
-      "endMs": 13000,
+      "endMs": 14000,
       "text": "Okay, yeah."
     },
     {
       "startMs": 14000,
       "endMs": 16000,
-      "text": "So you, you've loved a bunch of people."
+      "text": "So, we have plenty of people."
     },
     {
-      "startMs": 17000,
-      "endMs": 19000,
-      "text": "And it's around here we'll discuss the future threats."
+      "startMs": 16000,
+      "endMs": 20000,
+      "text": "We have a nice ground table to discuss the future threats."
     },
     {
       "startMs": 20000,
-      "endMs": 22000,
-      "text": "We discussed a few potential options."
+      "endMs": 24000,
+      "text": "We discussed a few potential options, such as"
     },
     {
-      "startMs": 23000,
+      "startMs": 24000,
       "endMs": 26000,
-      "text": "Uh, such as Agent Swarms when we walk."
+      "text": "agents going to be locked,"
     },
     {
-      "startMs": 27000,
-      "endMs": 31000,
-      "text": "And I left myself inside to go with one that's a little..."
+      "startMs": 26000,
+      "endMs": 28000,
+      "text": "and let one self decide to"
+    },
+    {
+      "startMs": 28000,
+      "endMs": 32000,
+      "text": "go with one that's a little..."
     },
     {
       "startMs": 32000,
+      "endMs": 34000,
+      "text": "I mean, I decided"
+    },
+    {
+      "startMs": 34000,
+      "endMs": 36000,
+      "text": "to go"
+    },
+    {
+      "startMs": 36000,
       "endMs": 38000,
-      "text": "I decided to go, um, with something that affected even that well."
+      "text": "with something that affected"
     },
     {
-      "startMs": 39000,
+      "startMs": 38000,
       "endMs": 40000,
-      "text": "Let me stop the stage."
+      "text": "even at all. So, let me stop the stage."
     },
     {
-      "startMs": 41000,
-      "endMs": 43000,
-      "text": "Um, we're gonna..."
+      "startMs": 42000,
+      "endMs": 44000,
+      "text": "We're doing..."
     },
     {
       "startMs": 44000,
-      "endMs": 45000,
+      "endMs": 46000,
       "text": "Okay, yeah."
     },
     {
       "startMs": 46000,
-      "endMs": 52000,
-      "text": "So imagine we're in a future world, there's like, you know, Moon L2, Mars L2, Agent Swarms when we walk."
+      "endMs": 48000,
+      "text": "So, imagine we're in a"
     },
     {
-      "startMs": 53000,
+      "startMs": 48000,
+      "endMs": 50000,
+      "text": "future world, there's like, you know, a moon L2,"
+    },
+    {
+      "startMs": 50000,
+      "endMs": 52000,
+      "text": "a Mars L2, maybe so it's going to"
+    },
+    {
+      "startMs": 52000,
       "endMs": 54000,
-      "text": "They're hacking every node."
+      "text": "block, they're hacking every node."
     },
     {
       "startMs": 54000,
-      "endMs": 57000,
-      "text": "We have like a hundred billion line, five promoted and inferior clients."
+      "endMs": 56000,
+      "text": "We have like a hundred billion line, bi-quoted"
     },
     {
-      "startMs": 58000,
+      "startMs": 56000,
       "endMs": 60000,
-      "text": "And suddenly there's, you know..."
+      "text": "into theory clients, and suddenly there's a"
     },
     {
       "startMs": 60000,
       "endMs": 68000,
-      "text": "a problem of the internet, and for an unknown amount of time, the actual internet itself is going to be partitioned."
+      "text": "a problem with the internet. And for an unknown amount of time, the actual internet itself is going to be partitioned."
     },
     {
       "startMs": 68000,
       "endMs": 72000,
-      "text": "So it's a very brief 2027."
+      "text": "So it's a very bleak 2027."
     },
     {
       "startMs": 72000,
       "endMs": 83000,
-      "text": "Alright, so just a very bare bones of Ethereum consensus, more or less, you need two-thirds of the stake,"
+      "text": "Alright, so just very bare bones of Ethereum consensus. More or less, you need two-thirds of the state."
     },
     {
       "startMs": 83000,
       "endMs": 92000,
-      "text": "otherwise you're not going to form finality, and you'll start, you'll basically just, not really anywhere,"
+      "text": "Otherwise, you're not going to form lineality and you'll start - you'll basically just not really get anywhere."
     },
     {
       "startMs": 92000,
-      "endMs": 100000,
-      "text": "you'll start penalizing parts of the stake that are on your island, and maybe eventually penalize at the point where you can't form consensus,"
-    },
-    {
-      "startMs": 100000,
       "endMs": 103000,
-      "text": "and then there might be a consensus break."
+      "text": "You'll start penalizing parts of the state that are on your island and maybe eventually penalize at the point where you can't form consensus and then there might be an consensus break."
     },
     {
       "startMs": 103000,
@@ -173,202 +194,272 @@
     {
       "startMs": 112000,
       "endMs": 120000,
-      "text": "And so we, we thought of some prep balls in this circumstance of where we have a,"
+      "text": "And so we - we thought of some prep balls in this circumstance of where we have a -"
     },
     {
       "startMs": 120000,
-      "endMs": 126560,
-      "text": "internet and obviously discuss that this would have repercussions for much broader forms of"
+      "endMs": 126480,
+      "text": "internet and obviously discussed that this would have repercussions for much broader forms of"
     },
     {
-      "startMs": 126560,
-      "endMs": 131360,
+      "startMs": 126480,
+      "endMs": 131280,
       "text": "infrastructure but we thought hey the ethereum network actually might be something that you"
     },
     {
-      "startMs": 131360,
+      "startMs": 131280,
       "endMs": 137920,
       "text": "really do want to rely on as a decentralized network in such a circumstance um so there's"
     },
     {
       "startMs": 137920,
-      "endMs": 142960,
-      "text": "plastic replay packs i mean this is not unique any kind of work the only things that you might"
+      "endMs": 142880,
+      "text": "plastic replay packs i mean this is not unique any kind of work the only thing is that you might"
     },
     {
-      "startMs": 142960,
-      "endMs": 149120,
-      "text": "have forks that are quite long-lived here and depending on what kind of transactions you make"
+      "startMs": 142880,
+      "endMs": 149040,
+      "text": "have uh forks that have quite long lift here and depending on what kind of transactions you make"
     },
     {
-      "startMs": 150000,
-      "endMs": 154560,
-      "text": "um they could then be replayed if it turns out that you're you know your entire island with"
+      "startMs": 150160,
+      "endMs": 154880,
+      "text": "they could then be replayed if it turns out that your entire island with the internet"
     },
     {
-      "startMs": 154560,
-      "endMs": 161760,
-      "text": "the internet up for life definitely one thing is that the oracle model breaks down the internet is"
+      "startMs": 157840,
+      "endMs": 162160,
+      "text": "definitely one thing is that the oracle model breaks down the internet is partitioned"
     },
     {
-      "startMs": 161760,
-      "endMs": 171440,
-      "text": "partitioned um a lot of a lot of the way we consider assets on ethereum is the idea that there's one"
+      "startMs": 163600,
+      "endMs": 171760,
+      "text": "a lot of a lot of the way we consider assets on ethereum is the idea that there's one price"
     },
     {
-      "startMs": 171440,
+      "startMs": 173760,
       "endMs": 180000,
-      "text": "price so there if you consider oracles i mean you can do various things"
+      "text": "so there if you consider oracles i mean you can do various things"
     },
     {
       "startMs": 180000,
-      "endMs": 187000,
-      "text": "to try and be less susceptible to oracle manipulation but you might have to put them at the cause."
+      "endMs": 184000,
+      "text": "to try and be less susceptible to oracle manipulation but you might have to"
     },
     {
-      "startMs": 187000,
-      "endMs": 190000,
-      "text": "You might have to figure out how to do that."
+      "startMs": 184000,
+      "endMs": 188000,
+      "text": "fundamentally pause. You might have to figure out how to do that."
     },
     {
-      "startMs": 190000,
-      "endMs": 195000,
-      "text": "So, if you're in a world where this is a credible threat,"
+      "startMs": 188000,
+      "endMs": 192000,
+      "text": "So, if you're in a world"
     },
     {
-      "startMs": 195000,
+      "startMs": 192000,
+      "endMs": 196000,
+      "text": "where this is a credible threat, one of the things we came up with"
+    },
+    {
+      "startMs": 196000,
       "endMs": 200000,
-      "text": "one of the things we keep up with is that it would be good to have some super-nones."
+      "text": "is that it would be good to have some super gnomes. So,"
     },
     {
       "startMs": 200000,
-      "endMs": 205000,
-      "text": "So, particularly, what would the super-nones be focused on?"
+      "endMs": 204000,
+      "text": "particularly, what would the super gnomes be"
     },
     {
-      "startMs": 205000,
+      "startMs": 204000,
+      "endMs": 208000,
+      "text": "focused on? Well, it really depends on what kind of"
+    },
+    {
+      "startMs": 208000,
       "endMs": 212000,
-      "text": "For example, it really depends what kind of model you have on how the internet still would happen."
+      "text": "model you have on how the internet split would happen."
     },
     {
       "startMs": 212000,
-      "endMs": 218000,
-      "text": "Let's say you really think that it would be regional in that, for whatever reason,"
+      "endMs": 216000,
+      "text": "Let's say you really think that it would be regional and that's"
     },
     {
-      "startMs": 218000,
+      "startMs": 216000,
+      "endMs": 220000,
+      "text": "for whatever reason, intentional, an attack,"
+    },
+    {
+      "startMs": 220000,
+      "endMs": 224000,
+      "text": "you have, you might want to plan"
+    },
+    {
+      "startMs": 224000,
       "endMs": 228000,
-      "text": "intentional attack, you might want to plan a super-node that uses some backup technology,"
+      "text": "a super gnomes that uses some backup technology,"
     },
     {
       "startMs": 228000,
       "endMs": 232000,
-      "text": "perhaps an EF launch a satellite."
+      "text": "perhaps an EF launch of satellites."
     },
     {
       "startMs": 232000,
-      "endMs": 238000,
-      "text": "And the idea is that there would be solid degraded states,"
+      "endMs": 236000,
+      "text": "And the idea is that there would be"
     },
     {
-      "startMs": 238000,
+      "startMs": 236000,
       "endMs": 240000,
-      "text": "maybe at least..."
+      "text": "solid degraded states, maybe at least"
     },
     {
       "startMs": 240000,
-      "endMs": 250800,
-      "text": "some consensus state of running a lower throughput or what have you based on the circumstance."
+      "endMs": 250000,
+      "text": "some consensus state running down lower throughput, or what have you, based on the circumstance."
     },
     {
-      "startMs": 252800,
-      "endMs": 259600,
+      "startMs": 253000,
+      "endMs": 259000,
       "text": "Another thing is that this becomes a harsh reality that the internet fundamentally breaks."
     },
     {
-      "startMs": 259600,
-      "endMs": 263600,
+      "startMs": 259000,
+      "endMs": 262000,
       "text": "We might consider regional L2s."
     },
     {
-      "startMs": 263600,
-      "endMs": 268600,
-      "text": "You know, I joked in this example, we have a moon L2, a Mars L2,"
+      "startMs": 265000,
+      "endMs": 268000,
+      "text": "I joked in this example, we have a moon L2 and a Mars L2."
     },
     {
-      "startMs": 268600,
-      "endMs": 276200,
-      "text": "both, you know, we're, in those cases, those aren't cases where we're so isolated,"
+      "startMs": 268000,
+      "endMs": 280000,
+      "text": "In those cases, those aren't cases where we're so isolated that it wouldn't really make sense to have consensus."
     },
     {
-      "startMs": 276200,
-      "endMs": 280200,
-      "text": "that it doesn't really make sense to have consensus."
+      "startMs": 280000,
+      "endMs": 286000,
+      "text": "This is kind of a sad reality, we're kind of not the point of crypto to do this,"
     },
     {
-      "startMs": 280200,
-      "endMs": 286600,
-      "text": "This is kind of a sad reality where we're kind of multiplying crypto to do this,"
+      "startMs": 286000,
+      "endMs": 291000,
+      "text": "but it could be practical in a case where the internet is truly fragmented."
     },
     {
-      "startMs": 286600,
-      "endMs": 291400,
-      "text": "but it could be practical in a case where the internet is truly pragmatic."
-    },
-    {
-      "startMs": 294200,
-      "endMs": 297200,
-      "text": "I think there would be basic consumer protections,"
-    },
-    {
-      "startMs": 297200,
+      "startMs": 294000,
       "endMs": 300000,
-      "text": "was, if this was a"
+      "text": "I think there would be basic consumer protections, wallets, if this was a"
     },
     {
       "startMs": 300000,
-      "endMs": 323000,
-      "text": "The knowledge that could be discovered for a while, it would show the tech finality issues, I mean a very basic thing is if you can't suddenly hit your RPC and it will all step down the money trade, but if you are and there's some sort of finality issues it probably should discourage major actions, it's similar to that you have for experience."
+      "endMs": 303000,
+      "text": "an outage that can be discovered for a while."
     },
     {
-      "startMs": 325000,
+      "startMs": 303000,
+      "endMs": 305500,
+      "text": "It would show the tech finality issues."
+    },
+    {
+      "startMs": 305500,
+      "endMs": 309000,
+      "text": "I mean, a very basic thing is if you can't suddenly"
+    },
+    {
+      "startMs": 309000,
+      "endMs": 313000,
+      "text": "hit your RPC, I think we're all set up on any trade."
+    },
+    {
+      "startMs": 313000,
+      "endMs": 316000,
+      "text": "But if you are and there's some sort of finality issues,"
+    },
+    {
+      "startMs": 316000,
+      "endMs": 320000,
+      "text": "it probably should discourage major actions."
+    },
+    {
+      "startMs": 320000,
+      "endMs": 324000,
+      "text": "It's similar to that for experience."
+    },
+    {
+      "startMs": 324000,
+      "endMs": 329000,
+      "text": "And yeah, this may be proactive management for apps."
+    },
+    {
+      "startMs": 329000,
+      "endMs": 333000,
+      "text": "So we have Jocelyn from Habe who was saying that, yeah,"
+    },
+    {
+      "startMs": 333000,
+      "endMs": 337000,
+      "text": "for them, they would want to pause in such a scenario"
+    },
+    {
+      "startMs": 337000,
+      "endMs": 339000,
+      "text": "or they might accumulate that debt."
+    },
+    {
+      "startMs": 339000,
+      "endMs": 342000,
+      "text": "There's an interesting thing, if you truly have a network split,"
+    },
+    {
+      "startMs": 342000,
+      "endMs": 346000,
+      "text": "you might have a whole thing that can connect to each other."
+    },
+    {
+      "startMs": 346000,
+      "endMs": 351000,
+      "text": "So, you have an interesting, yeah,"
+    },
+    {
+      "startMs": 351000,
       "endMs": 354000,
-      "text": "And yeah, this might be proactive management for apps, so we have Jocelyn from updating, he was saying that, yeah, for them they would want to pause in such a scenario or they might accumulate that debt, but there's an interesting thing, if you truly have a network split, you might have a multi-sign that can connect to each other, so you have an interesting, yeah, if you're really prepared for such a scenario,"
+      "text": "if you're really prepared for such a scenario,"
     },
     {
       "startMs": 354000,
+      "endMs": 358000,
+      "text": "you have an interesting idea, like, do you actually prepare"
+    },
+    {
+      "startMs": 358000,
       "endMs": 360000,
-      "text": "do you have an interesting idea of like, do you actually prepare for the horse or you can..."
+      "text": "a little bit worse for you to"
     },
     {
       "startMs": 360000,
       "endMs": 372000,
-      "text": "Paws independently in a region where you might have different you know or splits that might have the majority of it gets in your signature."
+      "text": "Paws independently in a region where you might have different networks that might have the majority, it gets interesting, true."
     },
     {
       "startMs": 372000,
-      "endMs": 378000,
-      "text": "And yeah, the takeaway is that Ethereum would be very weird if you have one money broke."
-    },
-    {
-      "startMs": 378000,
       "endMs": 387000,
-      "text": "And it would really require some credible threat modeling to prepare in general with Ethereum."
+      "text": "And yeah, the takeaway is that if you're very weird, one money broke, then it would really require some credible threat modeling to prepare, in general, with Ethereum."
     },
     {
       "startMs": 387000,
       "endMs": 396000,
-      "text": "But yeah, I mean, I think a lot of current, a lot of scary threats that we consider future threats are happening right now."
+      "text": "But yeah, I mean, I think a lot of scary threats that we consider future threats are happening right now."
     },
     {
       "startMs": 396000,
-      "endMs": 401000,
-      "text": "So if you want to hook something that hopefully really is a future threat in the model."
-    },
-    {
-      "startMs": 401000,
       "endMs": 405000,
-      "text": "Something that we might have to prepare for more than one."
+      "text": "And if you want to focus on something that hopefully really is a future threat, it's something that we might have to prepare for more."
     },
     {
       "startMs": 405000,
@@ -377,18 +468,38 @@
     },
     {
       "startMs": 414000,
+      "endMs": 415000,
+      "text": "Thank you."
+    },
+    {
+      "startMs": 415000,
       "endMs": 416000,
-      "text": "Great, I love this."
+      "text": "I love this."
     },
     {
       "startMs": 416000,
       "endMs": 420000,
-      "text": "I think next up we can do the form of a presentation table."
+      "text": "I think next up we can do the forward teaching table."
     },
     {
       "startMs": 420000,
-      "endMs": 425000,
-      "text": "and we will do next to the offset covers. Okay?"
+      "endMs": 422040,
+      "text": "- Are you sure I already had support?"
+    },
+    {
+      "startMs": 422040,
+      "endMs": 425820,
+      "text": "And we do next, the offset covers, okay?"
+    },
+    {
+      "startMs": 425820,
+      "endMs": 428120,
+      "text": "- Offset covers, that's it."
+    },
+    {
+      "startMs": 428120,
+      "endMs": 431040,
+      "text": "- Yeah, I was just looking through a lot."
     }
   ]
 }

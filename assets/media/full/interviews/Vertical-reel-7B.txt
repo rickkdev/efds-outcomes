@@ -1,0 +1,29 @@
+[00:00:00.000 --> 00:00:05.440] With AI, security, Web3, any hot takes across the board?
+[00:00:05.660 --> 00:00:06.500] Do you have any hot takes?
+[00:00:07.280 --> 00:00:09.940] So AI is obviously, everyone is talking about it.
+[00:00:10.480 --> 00:00:13.160] It amplifies the threat.
+[00:00:13.740 --> 00:00:16.580] It makes things, it makes attacks faster.
+[00:00:17.260 --> 00:00:19.460] So the speed and scale is something
+[00:00:19.460 --> 00:00:20.820] that we have not seen earlier.
+[00:00:21.000 --> 00:00:22.820] So that's only going to get worse, I think,
+[00:00:23.020 --> 00:00:24.020] from a security perspective.
+[00:00:24.880 --> 00:00:27.360] But a lot of, at least from an OPSEC perspective,
+[00:00:27.360 --> 00:00:29.020] it is still that human factor.
+[00:00:29.800 --> 00:00:31.640] It's still that device security.
+[00:00:31.820 --> 00:00:34.960] It is still that, you know, the processes that we know,
+[00:00:35.060 --> 00:00:36.780] but we do not follow, right?
+[00:00:36.880 --> 00:00:39.240] So somebody needs to take a serious look.
+[00:00:39.880 --> 00:00:41.480] There needs to be transparency, right?
+[00:00:42.280 --> 00:00:44.500] On-chain, we have the contracts.
+[00:00:45.200 --> 00:00:46.160] We use Sourcify.
+[00:00:46.420 --> 00:00:47.900] We use the blockchain explorers.
+[00:00:48.040 --> 00:00:50.020] We know that, hey, I mean, even there,
+[00:00:50.060 --> 00:00:51.220] there are issues that people think
+[00:00:51.220 --> 00:00:52.460] it's just a smart contract audit,
+[00:00:52.680 --> 00:00:53.600] but there's a lot more.
+[00:00:53.600 --> 00:00:56.960] But with OPSEC, as a user, there is no way that,
+[00:00:57.100 --> 00:01:00.000] I mean, there's no way that I can know that a particular team
+[00:01:00.000 --> 00:01:02.880] what a project has had good OPSEC.
+[00:01:02.880 --> 00:01:05.840] So tighten up your OPSEC from the top down,
+[00:01:05.840 --> 00:01:08.880] make sure everybody within your organization has tight OPSEC,
+[00:01:08.880 --> 00:01:11.480] make sure it's transparent, make sure they can communicate.

@@ -1,0 +1,534 @@
+# AI × Security
+Ethereum Forward Defense Summit · complete table knowledge dump
+
+## How to read this material
+The current page, original recording transcript, historical synthesis, working notes, and later follow-ups are kept separate below. Automatic transcripts and OCR can contain errors. Proposed work is not completed work. Later readbacks can supersede earlier uncertainties. Binary videos and PDFs are represented by their links and available extracted text. Local asset paths are relative to the website listed above.
+
+## Complete current page and recording metadata
+
+```json
+{
+  "table": {
+    "slug": "ai-security",
+    "name": "AI × Security",
+    "short": "Show us what AI missed.",
+    "color": "green",
+    "symbol": "✳",
+    "tagline": "Finding a bug ≠ completing an audit",
+    "status": "A proposed study",
+    "intro": "A competition on a new private codebase, followed by a human audit that can use every AI finding. Measure discovery honestly.",
+    "problem": "A plausible vulnerability report can be checked. What an autonomous audit missed is harder to establish. Prior exposure, different projects, and changing systems make comparisons difficult.",
+    "proposals": [
+      [
+        "Use fresh, private code",
+        "A willing project hosts a bounded competition. Multiple participants use autonomous AI agents to submit time-bounded reports. Proprietary pipelines may participate without mandatory agent releases."
+      ],
+      [
+        "AI first, then humans",
+        "All AI reports are submitted before the human audit starts. The host audit team sees every AI finding. Its final validated audit becomes the reference for measuring AI discovery."
+      ],
+      [
+        "Validate before scoring",
+        "The host validates reports and deduplicates root causes. Report coverage by severity, precision, run cost, and reviewer effort for triage."
+      ],
+      [
+        "Publish a study",
+        "Ask how well autonomous agents audit unseen code, which validated issues they miss, and whether their reports alone could have replaced the human audit on this engagement."
+      ]
+    ],
+    "nextSteps": [
+      "Secure one fresh-code partner, a neutral organizer, and funded independent adjudication.",
+      "Agree on the environment, compute and time budgets, permitted human involvement, disclosure, autonomy checks, and submission rules.",
+      "Require reports to explain affected code, impact, preconditions, attacker capabilities, trust assumptions, and evidence.",
+      "Run one evaluation and release adjudicated results when disclosure permits. Continue only with consistent adjudication and a pipeline of suitable projects."
+    ],
+    "caveats": [
+      "The final audit is a reference, not exhaustive ground truth. Humans and AI can both miss vulnerabilities.",
+      "The human audit is informed by the AI reports. It is not a blind competitor.",
+      "Host incentives, reputation risk, triage funding, prizes, and autonomy enforcement remain unresolved.",
+      "Changing codebases and participants prevent strict comparisons between rounds. This is a proposed study, not completed results."
+    ],
+    "sourceNote": "Presentation C7654 · 00:55–01:35 and 02:13–04:29. Supplemented by the supplied eight-slide AI × Security deck and its sequential study format. The table organizers said a proposal for concrete follow-up would be shared; that proposal is not included here.",
+    "sources": [
+      {
+        "label": "AI × Security presentation",
+        "href": "https://docs.google.com/presentation/d/1QfwhKfH7ZOs1EMZHFfR2OCBtWahRhgTERxWYBoNji44/edit"
+      },
+      {
+        "label": "Summaries & recommendations",
+        "href": "https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing"
+      }
+    ],
+    "presentationDetail": {
+      "recording": "C7654",
+      "chapters": [
+        {
+          "start": 45,
+          "title": "Finding one bug and finding every bug are different tasks",
+          "body": "The speaker distinguishes a verifiable individual finding from the harder claim that an audit has found everything relevant. The evaluation question is what an autonomous AI auditor misses, rather than whether it can produce a plausible report."
+        },
+        {
+          "start": 134,
+          "title": "Run a competition on fresh private code",
+          "body": "The group proposes inviting agent builders to assess a new private codebase. Previously exposed code creates a risk that an agent has already encountered a vulnerability or its solution. Freshness and controlled access are conditions of the proposed study."
+        },
+        {
+          "start": 174,
+          "title": "Use the human audit as an informed reference",
+          "body": "Participants submit agent reports, then the host carries out its human audit and triages the AI findings. Comparing validated issues can reveal omissions. The accompanying study format makes the human audit AI-informed, so it is not a blind head-to-head competition."
+        },
+        {
+          "start": 195,
+          "title": "Resolve incentives and repeatability",
+          "body": "Agent builders have incentives to participate, including evidence about their products. Hosts face different incentives and reputational concerns. Suitable new code arrives opportunistically, and a codebase loses its freshness after use. New rounds therefore cannot be assumed directly comparable."
+        }
+      ],
+      "outcomes": [
+        "The presentation proposes a study format. It reports no completed competition, winning agent, discovery rate, or evidence that AI can replace a human audit.",
+        "The intended result is an adjudicated comparison of autonomous findings against the final human audit, including what was missed.",
+        "The detailed continuation plan includes rules, budgets, disclosure, report validation, and independent adjudication. Those are prerequisites and recommendations, not completed arrangements."
+      ]
+    },
+    "context": {
+      "intro": "The eight-slide deck develops the roundtable idea into a proposed competition-based study of autonomous vulnerability discovery. The organizers also told Rick that a proposal for concrete follow-up work would be shared. That message records an intention; a finalized proposal or completed study is not supplied here.",
+      "sections": [
+        {
+          "label": "PEOPLE LISTED IN THE SLIDES",
+          "title": "A discussion across audit teams and protocol builders",
+          "paragraphs": [
+            "The deck lists Mohamad Mansouri, Harsh Methwani, Irene, Federico, Dominic, Rishad Yamnoor, Bhargava, Clement, and Josh K. The organizations listed alongside them include DeDaub, QuillAudits, Diligence, Safe, ChainSecurity, Octane Security, the Ethereum Foundation, Doppler, and Sigma Prime. The deck does not assign individual ownership of the proposed study."
+          ]
+        },
+        {
+          "label": "THE RESEARCH QUESTION",
+          "title": "Measure omissions, not report volume",
+          "paragraphs": [
+            "The group separates three problems: unknown vulnerabilities an agent missed, convincing reports that are incorrect, and comparisons distorted by prior exposure or different codebases. A large number of reports does not establish a good audit.",
+            "The slides use chess and an Elo-style comparison as motivation for measurement. The actual proposal is a bounded study on an unseen project, rather than a permanent leaderboard or a guarantee that every vulnerability was found."
+          ]
+        },
+        {
+          "label": "THE PROPOSED FORMAT",
+          "title": "AI reports first, an informed human audit second",
+          "items": [
+            "Choose a new private codebase and invite multiple autonomous-agent participants.",
+            "Set a bounded AI submission window. Participants submit reports; publishing their proprietary agent implementation is optional.",
+            "Start the host's human audit after all AI reports have been submitted. Give the human team full access to the AI findings.",
+            "Have the host validate the reports, resolve duplicate root causes, and produce the final validated audit.",
+            "Compare each agent's validated findings with that final reference and publish the study when disclosure permits."
+          ],
+          "paragraphs": [
+            "The order matters. The human audit is informed by the AI output, so the two are not blind competitors. The comparison asks which final findings the autonomous submissions already contained and what additional issues the human audit found."
+          ]
+        },
+        {
+          "label": "WHAT WOULD BE MEASURED",
+          "title": "Coverage has a defined denominator",
+          "paragraphs": [
+            "The deck defines AI coverage as validated AI findings divided by all validated findings in the final audit. It asks for coverage by severity, the capability of the best autonomous systems on unseen code, and whether the submitted reports alone could have replaced the human audit for that engagement.",
+            "The final audit is an empirical reference. Both humans and agents can miss vulnerabilities, so the ratio does not measure coverage of every vulnerability that exists. Precision, run cost, reviewer effort, and adjudication consistency are useful additional measures in the continuation plan."
+          ]
+        },
+        {
+          "label": "OPEN CONDITIONS AND FOLLOW-UP",
+          "title": "The study still needs hosts, rules, and funded review",
+          "paragraphs": [
+            "Autonomy checks, submission rules, prizes, and funded adjudication remain to be finalized. Hosts face extra triage work and reputation risk. Suitable fresh private projects and willing hosts may be scarce.",
+            "Once a codebase has been exposed, it cannot be assumed fresh for another round. Different projects, participants, and changing AI systems also prevent strict comparisons between rounds. The next concrete step is to turn the promised proposal into one agreed evaluation with a willing host. No study result or replacement claim is established yet."
+          ]
+        }
+      ]
+    }
+  },
+  "overview": {
+    "slug": "ai-security",
+    "lead": "",
+    "summary": "Finding a bug is one thing. Knowing what was missed is another.",
+    "points": [
+      "Run a bounded competition on fresh, private code.",
+      "Submit AI reports before the human audit starts.",
+      "Let human auditors use every AI finding.",
+      "Validate and deduplicate reports before scoring."
+    ],
+    "next": "Coordinate one fresh-code evaluation with a willing project and independent judges."
+  },
+  "presentation": {
+    "media": {
+      "title": "AI × Security",
+      "filename": "presentation-ai-security.mp4",
+      "src": "assets/media/full/presentations/C7654.mp4",
+      "poster": "assets/media/full/presentations/C7654-poster.jpg",
+      "preview": "assets/media/full/presentations/C7654-preview.mp4",
+      "captions": "assets/media/full/presentations/C7654.vtt",
+      "sourceUrl": "https://drive.google.com/file/d/1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj/view",
+      "description": "Evaluate autonomous AI auditors on fresh code, then use a human audit informed by their findings as the reference.",
+      "kind": "clip",
+      "fullRecording": true,
+      "transcript": "assets/media/full/presentations/C7654.txt"
+    },
+    "takeaway": "Show us what AI missed.",
+    "summary": "Evaluate autonomous AI auditors on fresh code, then use a human audit informed by their findings as the reference.",
+    "archivedHighlight": {
+      "title": "AI × Security",
+      "filename": "presentation-ai-security.mp4",
+      "src": "assets/media/presentation-ai-security.mp4",
+      "poster": "assets/media/presentation-ai-security-poster.jpg",
+      "preview": "assets/media/presentation-ai-security-preview.mp4",
+      "captions": "assets/media/presentation-ai-security.vtt",
+      "sourceUrl": "https://drive.google.com/file/d/1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj/view",
+      "excerpt": "00:55–01:20",
+      "description": "A 25-second presentation highlight. Evaluate autonomous AI auditors on fresh code, then use a human audit informed by their findings as the reference."
+    }
+  },
+  "recording": {
+    "group": "presentations",
+    "id": "1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj",
+    "name": "Copy of C7654.MP4",
+    "bytes": {
+      "video": 14672062,
+      "poster": 92531,
+      "preview": 347481
+    },
+    "url": "https://drive.google.com/file/d/1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj/view?usp=drivesdk",
+    "source_id": "1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj",
+    "outputs": {
+      "video": "assets/media/full/presentations/C7654.mp4",
+      "poster": "assets/media/full/presentations/C7654-poster.jpg",
+      "preview": "assets/media/full/presentations/C7654-preview.mp4"
+    },
+    "start": 0,
+    "duration": 282.72,
+    "fingerprint": "9cfa02cbb3c274f791edd724d8210b85c8cb2f7af491b20fc3d14ceaa42dc9b3",
+    "filename": "Copy of C7654.MP4",
+    "status": "ready",
+    "sha256": {
+      "video": "66a837610e6a7e18ad37d2de25c5196c68b5b128ba0ddc5bff5a84821b3fc14e",
+      "poster": "7a31470d4a969b99a10b4798e8182b54eff9be8ace0def511d3b727317412482",
+      "preview": "93441a77e1e477f3580fd17b3f6b7709c84fa0c78f13c1714337deb6d89c57b2"
+    },
+    "source_has_audio": true,
+    "captions": "assets/media/full/presentations/C7654.vtt",
+    "transcript": "assets/media/full/presentations/C7654.txt",
+    "assignment": "Assigned presentation"
+  },
+  "originalFileCheck": {
+    "code": "C7654",
+    "sourceId": "1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj",
+    "bytes": 3691205023,
+    "expectedBytes": 3691205023,
+    "durationSeconds": 282.72,
+    "existingTranscriptDurationSeconds": 282.772608,
+    "hasAudio": true,
+    "status": "matched"
+  },
+  "transcript": {
+    "source": {
+      "group": "presentations",
+      "id": "1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj",
+      "name": "Copy of C7654.MP4",
+      "bytes": 3691205023,
+      "url": "https://drive.google.com/file/d/1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj/view?usp=drivesdk"
+    },
+    "durationSeconds": 282.72,
+    "engine": "whisper.cpp",
+    "model": "ggml-large-v3-turbo.bin",
+    "language": "en",
+    "automaticTranscript": true,
+    "complete": true
+  },
+  "relatedInterviews": [
+    {
+      "reel": "2",
+      "id": "1ieqJqN9pfGFzQFAW2TE5X3WFJ1sHlgQ5",
+      "placement": "proofs",
+      "table": "ai-security",
+      "speaker": "Summit interview",
+      "topic": "AI and auditing",
+      "quote": "It's a bit of a weird space right now for traditional auditing.",
+      "start": 24,
+      "end": 36.7,
+      "context": "A question about pacing AI turns into a conversation about how auditing work is changing.",
+      "source": {
+        "group": "interviews",
+        "id": "1ieqJqN9pfGFzQFAW2TE5X3WFJ1sHlgQ5",
+        "name": "Copy of Vertical reel 2.mp4",
+        "bytes": 338535166,
+        "url": "https://drive.google.com/file/d/1ieqJqN9pfGFzQFAW2TE5X3WFJ1sHlgQ5/view?usp=drivesdk"
+      },
+      "recording": {
+        "source_id": "1ieqJqN9pfGFzQFAW2TE5X3WFJ1sHlgQ5",
+        "group": "interviews",
+        "filename": "Copy of Vertical reel 2.mp4",
+        "outputs": {
+          "video": "assets/media/full/interviews/Vertical-reel-2.mp4",
+          "poster": "assets/media/full/interviews/Vertical-reel-2-poster.jpg",
+          "preview": "assets/media/full/interviews/Vertical-reel-2-preview.mp4"
+        },
+        "start": 0,
+        "duration": 44.416667,
+        "source_has_audio": true,
+        "fingerprint": "0dd76d30caa2d229ff3769ed0f7a9ace2bca54bf418859df6730c57187f3c167",
+        "status": "ready",
+        "sha256": {
+          "video": "a2c6c7366fbfdad2c21074682c19fa3d4b949778478518ccfc8c2941658ed137",
+          "poster": "a3b43180e90a66fe7def2a7db22d4c8ebb96739e1edf5e5cc3c3c61b9161001e",
+          "preview": "9c3eb11d2a3ad45ec1ac031901e2eeb8efba93f66c09dfd2ae4c376842b25670"
+        },
+        "bytes": {
+          "video": 3818708,
+          "poster": 37758,
+          "preview": 453058
+        },
+        "captions": "assets/media/full/interviews/Vertical-reel-2.vtt",
+        "transcript": "assets/media/full/interviews/Vertical-reel-2.txt",
+        "originalSha256": "5e10694f6fb52885110700c4b1e7049463ea9a736935ee0c5d6e43e86c72a796",
+        "localSource": {
+          "archive": "Interviews-20261201T143640Z-1-003.zip",
+          "member": "Interviews/Vertical reel 2.mp4",
+          "bytes": 338535166
+        },
+        "transcriptEngine": "whisper.cpp",
+        "transcriptModel": "ggml-large-v3-turbo.bin",
+        "posterAt": 24.5
+      },
+      "durationSeconds": 44.416667,
+      "automaticTranscript": true
+    }
+  ]
+}
+```
+
+## Full timestamped recording transcript · C7654
+Automatic transcript, preserved without truncation. 
+
+[00:00:00.000 --> 00:00:21.000] The topic was about AI and security and the main question we were trying to solve is how good AI are doing to security targets.
+[00:00:21.000 --> 00:00:32.000] So it was Vini and Mohamed from Guido, Raj from Fuladez, Kere from Consistence, Kere from St. Dominic, from JCPFD.
+[00:00:32.000 --> 00:00:38.000] Bairam from the team Foundation, Fimo from Topper, and Josh from Zip.
+[00:00:38.000 --> 00:00:43.000] Okay, so let's start from the beginning.
+[00:00:43.000 --> 00:00:45.000] Take five minutes and let's start from the beginning.
+[00:00:45.000 --> 00:00:47.000] So what is AI audience actually?
+[00:00:47.000 --> 00:00:51.000] So AI audience is not that one.
+[00:00:51.000 --> 00:00:57.000] I will just try to answer the main definition of what AI are going to do and I am asking AI to do.
+[00:00:57.000 --> 00:01:00.000] Well basically AI is going to ask them to find
+[00:01:00.000 --> 00:01:04.000] all bugs in your face, right? This is a problem that AI is meant to do.
+[00:01:04.000 --> 00:01:11.000] I mean, for bug boundaries, you basically ask, "Can you find a bug in a project?"
+[00:01:11.000 --> 00:01:17.000] But for AI audits, you might be asking, "Can you find all bugs in a project?"
+[00:01:17.000 --> 00:01:21.000] Normally, AI is not good at these types of problems.
+[00:01:21.000 --> 00:01:25.000] So AI is good at types of problems where you can verify the solution.
+[00:01:25.000 --> 00:01:32.000] But if the solution to be verified, you have to include the work of solving the problem,
+[00:01:32.000 --> 00:01:35.000] like in the case of AI audits, it's not good enough.
+[00:01:35.000 --> 00:01:38.000] Because it doesn't know when to do it.
+[00:01:38.000 --> 00:01:45.000] And this is the kind of thing when Kasparov was trying to beat Deep Blue.
+[00:01:45.000 --> 00:01:49.000] So we are in this situation to see how good an AI is.
+[00:01:49.000 --> 00:02:00.000] So, how are we going to do this? How are we going to evaluate data audits?
+[00:02:00.000 --> 00:02:05.200] how many how many of the people uh apart from our table do work with companies in terms that
+[00:02:09.520 --> 00:02:15.680] there's much so it's interesting for you how we're gonna do this so our idea is basically
+[00:02:15.680 --> 00:02:22.320] to uh benchmark it within open contents like that do a competition process and to do this
+[00:02:22.320 --> 00:02:28.480] competition we need some requirements uh some conditions to be done so the project should be
+[00:02:28.480 --> 00:02:33.520] private and should be a new code based otherwise it doesn't make sense i mean everyone is doing
+[00:02:33.520 --> 00:02:39.760] benchmark these are known but it's not a good reference because uh they have seen the bugs
+[00:02:39.760 --> 00:02:44.240] somewhere and it's a problem and even if it's not public the client might have past the agent from
+[00:02:44.240 --> 00:02:50.080] this uh project so we want the new flash code base that is private but because we also don't want
+[00:02:50.080 --> 00:02:56.080] humans to be involved i've seen that code so we want to put like publish it everyone run your agent on
+[00:02:56.960 --> 00:03:00.000] And this is the idea of the number of centers
+[00:03:00.000 --> 00:03:05.000] to triage your results and you do the comparison.
+[00:03:05.000 --> 00:03:07.000] This way you can compare.
+[00:03:07.000 --> 00:03:10.000] This is the idea that you came up with.
+[00:03:10.000 --> 00:03:14.000] Of course, this has some problems and limitations.
+[00:03:14.000 --> 00:03:18.000] One of the main problems here, incentives.
+[00:03:18.000 --> 00:03:21.000] Like agents, builders, could be very incentivized.
+[00:03:21.000 --> 00:03:25.000] You can talk about pools and prices and they are also incentivized
+[00:03:25.000 --> 00:03:29.000] to see if their agents are very good and how good they are.
+[00:03:29.000 --> 00:03:32.000] And make use of marketing.
+[00:03:32.000 --> 00:03:37.000] But for companies, we don't want to get it as like
+[00:03:37.000 --> 00:03:40.000] we are benchmarking or like evaluating how good companies.
+[00:03:40.000 --> 00:03:43.000] So that's why we have one division of companies
+[00:03:43.000 --> 00:03:44.000] that we are trying to solve.
+[00:03:44.000 --> 00:03:46.000] We don't have a clear answer here.
+[00:03:46.000 --> 00:03:49.000] Also, this approach you want to do regularly.
+[00:03:49.000 --> 00:03:52.000] So that you can always see how AI is doing in this movement.
+[00:03:52.000 --> 00:03:55.000] The main thing is that this is opportunistic.
+[00:03:55.000 --> 00:03:58.000] You don't always get a project as an audit company
+[00:03:58.000 --> 00:04:00.000] company where the new project is.
+[00:04:00.000 --> 00:04:06.500] And once this happens, we need to take our opportunity for this to find all agents in the community.
+[00:04:06.500 --> 00:04:13.000] And another problem is not comparable, because once you run it once, you're going to run it again on that project, the new model.
+[00:04:13.000 --> 00:04:19.500] Because it will have turned on your previous, on this project before, previous time.
+[00:04:19.500 --> 00:04:24.000] So this is a main limitation, but we are looking to really see if this could work.
+[00:04:24.000 --> 00:04:35.000] And of course, again, I'm trying to make some structure for it to be public and in place for people to start testing their agents.
+[00:04:35.000 --> 00:04:36.000] Thank you.
+[00:04:36.000 --> 00:04:37.000] Thank you.
+
+## Full related interview transcript · reel 2 · AI and auditing
+Speaker: Summit interview
+Context: A question about pacing AI turns into a conversation about how auditing work is changing.
+This is a separate interview, not a table consensus or commitment. Automatic transcript, preserved without truncation.
+
+[00:00:00.000 --> 00:00:04.760] Do you think that, I mean, it's basically AI, like AI is the thing that is causing these problems.
+[00:00:04.920 --> 00:00:11.980] Do you think we should pace the frontier? Where is your mind on pacing? Is it too late? Is it
+[00:00:11.980 --> 00:00:17.240] already going to cause these problems? Do we have to rip the bandaid off? What's your take on pacing
+[00:00:17.240 --> 00:00:24.020] and then maybe even hot takes on AI in general? If I had to give one hot take in the Ethereum
+[00:00:24.020 --> 00:00:33.200] Security Summit is that a lot of companies nowadays with the models out there, it's a bit
+[00:00:33.200 --> 00:00:36.920] of a weird space right now for traditional auditing. It feels like a lot of the AI auditing is almost
+[00:00:36.920 --> 00:00:44.400] like a DevOps problem almost. So yeah, it is definitely, I guess that would be my hot take right now.
+
+## Source material · Historical synthesis excerpt · 26 November 2026
+Source: https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing
+Context: This is earlier source analysis. The current page and later source readbacks can supersede its uncertainties. Recommendations are not commitments.
+
+AI × Security
+Focus: Evaluating AI security auditors on fresh code.
+Source: C7654, 00:55–01:35 and 02:13–04:29.
+Presented idea: Finding a bug and establishing that an audit found all relevant bugs are different problems. The group proposed a competition using a new, initially private codebase, with agents producing reports and humans assessing results. Fresh code aims to reduce contamination from known public bugs. The presenters also identified incentive problems, irregular access to suitable projects and difficulty comparing rounds once code becomes public.
+Assessment: Worth continuing as a shared evaluation program if a neutral organizer can secure code and reviewers. Standardize the agent environment, permitted human involvement, time and compute budgets, disclosure rules and adjudication before building a leaderboard. Report validated findings, false positives, cost and reviewer effort. Recall against an adjudicated set of known issues is useful, but it cannot establish that all bugs were found.
+
+## Source material · Suggested pilot from the historical synthesis
+Source: https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing
+Context: Source analysis, not an agreed table deliverable.
+
+Coordinate before coding: AI-auditor evaluation
+Run one bounded evaluation with a fresh code partner and independent reviewers. Publish the protocol, budgets, environment versions and limitations, then release adjudicated results when disclosure permits. Count validated unique findings and false positives separately; report reviewer hours and run cost alongside coverage of known issues.
+Continue only if reviewers can adjudicate consistently and there is a credible pipeline of fresh projects. Seeded vulnerabilities may supplement evaluation, but label them separately from naturally occurring bugs. Do not compare different codebases as though their raw finding counts were equivalent. The first deliverable should be an evaluation method and a completed round, not a permanent ranking site.
+
+## Source material · Complete AI × Security slide text
+Source: https://docs.google.com/presentation/d/1QfwhKfH7ZOs1EMZHFfR2OCBtWahRhgTERxWYBoNji44/edit
+
+Slide 1
+AI X SECURITY TABLE
+How good are AI security audits?
+A competition-based study of autonomous vulnerability discovery
+AI x Security Table  /  Ethereum Forward Defence Summit · DevCon8
+01
+Ethereum Forward Defence Summit  ·  DevCon8
+Mohamad Mansouri
+DeDaub
+Harsh Methwani
+QuillAudits
+Irene
+Consensus Diligence
+Federico
+Safe
+Dominic
+ChainSecurity
+Rishad Yamnoor
+Octane Security
+Bhargava
+EF
+Clement
+Doppler
+Josh K
+Sigma Prime
+
+Slide 2
+01 / 1-MINUTE INTRODUCTION
+Finding a bug ≠ completing an audit
+What is an AI audit—and what can we actually evaluate?
+AI x Security Table  /  Ethereum Forward Defence Summit · DevCon8
+02
+01
+AI reviews code for security vulnerabilities
+A specific finding can be checked against code, assumptions, and impact.
+02
+The difficult question is what it missed
+Checking submitted findings does not establish audit completeness.
+03
+Chess is a framing analogy—not the metric
+“Elo for AI agents” motivates measurement; this proposal is a study, not a leaderboard.
+
+Slide 3
+02 / PROBLEMS
+We lack a clear picture of AI capability
+Separate useful evidence from convincing reports
+AI x Security Table  /  Ethereum Forward Defence Summit · DevCon8
+03
+01
+Unknown omissions
+Which validated vulnerabilities does AI miss that a human audit finds?
+02
+Unreliable signals
+Finding volume and plausible explanations are not measures of correctness.
+03
+Difficult comparisons
+Prior exposure, different projects, and changing systems complicate evaluation.
+
+Slide 4
+03 / IDEAS
+Start with an observable comparison
+Narrow the ambition to something we can test
+AI x Security Table  /  Ethereum Forward Defence Summit · DevCon8
+04
+01
+Compete on a real codebase
+Use a new, private project 
+02
+Accept reports, not mandatory agent releases
+Allow proprietary pipelines to participate; implementation disclosure is optional.
+03
+Measure AI against the final human audit
+Validate and deduplicate AI findings before drawing conclusions.
+
+Slide 5
+04 / DISCUSS THE IDEA
+One project. AI first, then humans.
+The human audit starts after all AI reports are submitted
+AI x Security Table  /  Ethereum Forward Defence Summit · DevCon8
+05
+PHASE 1 · AUTONOMOUS AI
+Multiple participants
+Time-bounded report submissions
+PHASE 2 · HUMAN AUDIT
+Host audit team
+Full access to all AI findings
+Final validated audit → Reference for measuring AI performance
+
+Slide 6
+05 / COMPETITION FORMAT
+How the competition works
+Working format—not a finalized rulebook
+AI x Security Table  /  Ethereum Forward Defence Summit · DevCon8
+06
+01
+AI COMPETITION
+New private codebase
+Agents submit reports
+02
+HUMAN AUDIT
+Starts after AI window
+Sees all AI findings
+03
+TRIAGE
+Host validates AI findings
+Resolves duplicate root causes
+04
+EVALUATE
+Score AI vs. final audit
+Publish the study
+To finalize: autonomy checks · submission rules · prizes · funded adjudication
+
+Slide 7
+06 / STUDY GOALS
+What the study aims to establish
+Can today’s AI agents replace a human security audit?
+AI x Security Table  /  Ethereum Forward Defence Summit · DevCon8
+07
+STATE OF THE ART
+How well do the best autonomous agents audit an unseen codebase?
+COVERAGE
+What share of the final validated findings did AI find, by severity?
+REPLACEMENT
+Could the AI reports alone have replaced the human audit?
+AI coverage = validated AI findings ÷ all validated findings in the final audit
+
+Slide 8
+07 / LIMITATIONS
+A study—not a completeness guarantee
+Four limitations explicitly captured in the handwritten notes
+AI x Security Table  /  Ethereum Forward Defence Summit · DevCon8
+08
+No guarantee all bugs are found
+Both AI and humans can miss vulnerabilities.
+Host incentives are unresolved
+Extra triage work and reputation risk may discourage hosting.
+Opportunistic availability
+Suitable private projects and willing hosts may be scarce.
+Not strictly comparable across rounds
+Projects, participants, and AI systems change.

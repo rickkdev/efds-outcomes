@@ -1,0 +1,602 @@
+# OpSec & Human Security
+Ethereum Forward Defense Summit · complete table knowledge dump
+
+## How to read this material
+The current page, original recording transcript, historical synthesis, working notes, and later follow-ups are kept separate below. Automatic transcripts and OCR can contain errors. Proposed work is not completed work. Later readbacks can supersede earlier uncertainties. Binary videos and PDFs are represented by their links and available extracted text. Local asset paths are relative to the website listed above.
+
+## Complete current page and recording metadata
+
+```json
+{
+  "table": {
+    "slug": "opsec",
+    "name": "OpSec & Human Security",
+    "short": "Security is human.",
+    "color": "orange",
+    "symbol": "◎",
+    "tagline": "Make operational security visible and accountable.",
+    "status": "Start with the review standard",
+    "intro": "An evidence-based way to review how organizations actually operate, with clear accountability for the assessment.",
+    "problem": "Technical controls cannot tell the whole story. Treasury operations, workspaces, policies, and training all shape an organization’s security.",
+    "proposals": [
+      [
+        "Review the organization",
+        "Assess treasury operations, workspaces, policies, and training through a repeatable evidence and review workflow."
+      ],
+      [
+        "Make assessments interpretable",
+        "The table discussed on-chain attestations, grades from multiple assessors, and potential transaction-system integration."
+      ],
+      [
+        "Align incentives",
+        "Financial stakes for assessors were discussed alongside transparency and avoiding a single central assessor."
+      ]
+    ],
+    "nextSteps": [
+      "Define an evidence checklist and a precise scope for each review.",
+      "Record reviewer identity, evidence date, expiry, and a revocation process.",
+      "Pilot the review workflow before introducing financial stakes for assessors.",
+      "Use attestations to describe reviewed controls, with explicit limitations."
+    ],
+    "caveats": [
+      "An organizational review does not certify that every transaction is safe.",
+      "Staking creates unresolved questions about responsibility and disputed failures.",
+      "Exact certification names and integration details are unclear in the recording."
+    ],
+    "sourceNote": "Presentation C7655 · 00:59–02:45 and 03:24–05:49. The evidence-first continuation is a source-document recommendation.",
+    "sources": [
+      {
+        "label": "Summaries & recommendations",
+        "href": "https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing"
+      }
+    ],
+    "presentationDetail": {
+      "recording": "C7655",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "The missing incentive to do operational security",
+          "body": "The presenters argue that organizations underinvest in the people and processes behind their contracts. They frame the problem as accountability and incentives, rather than a lack of known operational-security practices."
+        },
+        {
+          "start": 60,
+          "title": "Define what an assessment covers",
+          "body": "A proposed certification standard covers organizational domains such as treasury operations, workspaces, policies, and training. The table discusses publishing on-chain attestations that a review has taken place. The recording does not make every domain or certification name clear."
+        },
+        {
+          "start": 100,
+          "title": "Connect evidence to transaction decisions",
+          "body": "The group explores whether transaction-validation systems could use organizational attestations. This remains an integration idea with differing views in the room. A reviewed organization and a safe individual transaction are distinct claims."
+        },
+        {
+          "start": 193,
+          "title": "Independent assessors and financial responsibility",
+          "body": "The speakers ask who pays for assessments and how to avoid one company controlling the checklist. They describe multiple security companies issuing ratings and potentially staking money against assessments. The criteria for disputed failures and financial consequences remain unresolved."
+        },
+        {
+          "start": 310,
+          "title": "Transparency, accountability, and incentives",
+          "body": "The closing argument is that familiar off-chain controls need visible evidence and responsibility. The proposed rating and attestation system is a way to make those practices legible to other participants."
+        }
+      ],
+      "outcomes": [
+        "The table produced an organizational-assurance proposal involving review standards, attestations, independent ratings, and possible assessor stakes.",
+        "The presenters explicitly describe the design as unfinished. The recording contains no implemented standard, agreed staking mechanism, or demonstrated transaction integration.",
+        "A review workflow with scope, dated evidence, expiry, and revocation is the recommended starting point below. It is a continuation recommendation, not an announced program."
+      ]
+    }
+  },
+  "overview": {
+    "slug": "opsec",
+    "lead": "Pablo Sabbatella, Opsek",
+    "summary": "The people and processes behind a protocol need security too.",
+    "points": [
+      "Review treasury operations, workspaces, policies, and training.",
+      "Make evidence, scope, and reviewer accountability visible.",
+      "Explore attestations from multiple assessors.",
+      "Test the review workflow before introducing financial stakes."
+    ],
+    "next": "Define an evidence checklist, review scope, expiry, and revocation process."
+  },
+  "presentation": {
+    "media": {
+      "title": "OpSec & Human Security",
+      "filename": "presentation-opsec.mp4",
+      "src": "assets/media/full/presentations/C7655.mp4",
+      "poster": "assets/media/full/presentations/C7655-poster.jpg",
+      "preview": "assets/media/full/presentations/C7655-preview.mp4",
+      "captions": "assets/media/full/presentations/C7655.vtt",
+      "sourceUrl": "https://drive.google.com/file/d/1tFjRInzBKf1oDy8Ahk2opK0VTcBGfVXy/view",
+      "description": "Review the people, policies, and everyday operations behind a protocol, with evidence and clear accountability.",
+      "kind": "clip",
+      "fullRecording": true,
+      "transcript": "assets/media/full/presentations/C7655.txt"
+    },
+    "takeaway": "Make operational assurance visible.",
+    "summary": "Review the people, policies, and everyday operations behind a protocol, with evidence and clear accountability.",
+    "archivedHighlight": {
+      "title": "OpSec & Human Security",
+      "filename": "presentation-opsec.mp4",
+      "src": "assets/media/presentation-opsec.mp4",
+      "poster": "assets/media/presentation-opsec-poster.jpg",
+      "preview": "assets/media/presentation-opsec-preview.mp4",
+      "captions": "assets/media/presentation-opsec.vtt",
+      "sourceUrl": "https://drive.google.com/file/d/1tFjRInzBKf1oDy8Ahk2opK0VTcBGfVXy/view",
+      "excerpt": "00:59–01:24",
+      "description": "A 25-second presentation highlight. Review the people, policies, and everyday operations behind a protocol, with evidence and clear accountability."
+    }
+  },
+  "recording": {
+    "group": "presentations",
+    "id": "1tFjRInzBKf1oDy8Ahk2opK0VTcBGfVXy",
+    "name": "Copy of C7655.MP4",
+    "bytes": {
+      "video": 17021628,
+      "poster": 98873,
+      "preview": 264641
+    },
+    "url": "https://drive.google.com/file/d/1tFjRInzBKf1oDy8Ahk2opK0VTcBGfVXy/view?usp=drivesdk",
+    "source_id": "1tFjRInzBKf1oDy8Ahk2opK0VTcBGfVXy",
+    "outputs": {
+      "video": "assets/media/full/presentations/C7655.mp4",
+      "poster": "assets/media/full/presentations/C7655-poster.jpg",
+      "preview": "assets/media/full/presentations/C7655-preview.mp4"
+    },
+    "start": 0,
+    "duration": 354.24,
+    "fingerprint": "935751f6d4d79892c78f4a9bf44e8b52bfecef6bd462309ad5ab05c5c4c8d39a",
+    "filename": "Copy of C7655.MP4",
+    "status": "ready",
+    "sha256": {
+      "video": "71dafacc2604047ba928c4280f88edfa7c3b85306c254c2f9f68119669d4b5a8",
+      "poster": "994f2d5df882213a9e362e212b5cc094a69cfc749e8f0ca2be1bd6c56d820032",
+      "preview": "b9370d7a7e22fc85c268c61bb665c681d43b9e9076e62273f4b5034ee42cc6ad"
+    },
+    "source_has_audio": true,
+    "captions": "assets/media/full/presentations/C7655.vtt",
+    "transcript": "assets/media/full/presentations/C7655.txt",
+    "assignment": "Assigned presentation"
+  },
+  "originalFileCheck": {
+    "code": "C7655",
+    "sourceId": "1tFjRInzBKf1oDy8Ahk2opK0VTcBGfVXy",
+    "bytes": 4630756747,
+    "expectedBytes": 4630756747,
+    "durationSeconds": 354.24,
+    "existingTranscriptDurationSeconds": 354.290068,
+    "hasAudio": true,
+    "status": "matched"
+  },
+  "transcript": {
+    "source": {
+      "group": "presentations",
+      "id": "1tFjRInzBKf1oDy8Ahk2opK0VTcBGfVXy",
+      "name": "Copy of C7655.MP4",
+      "bytes": 4630756747,
+      "url": "https://drive.google.com/file/d/1tFjRInzBKf1oDy8Ahk2opK0VTcBGfVXy/view?usp=drivesdk"
+    },
+    "durationSeconds": 354.24,
+    "engine": "whisper.cpp",
+    "model": "ggml-large-v3-turbo.bin",
+    "language": "en",
+    "automaticTranscript": true,
+    "complete": true
+  },
+  "relatedInterviews": [
+    {
+      "reel": "6",
+      "id": "1ciMVdKLICdU_Ya5rXsS0mQxJwn_KFcCo",
+      "placement": "people",
+      "table": "opsec",
+      "speaker": "Pablo",
+      "topic": "Assume compromise",
+      "quote": "Something is already compromised",
+      "start": 52.7,
+      "end": 67.3,
+      "context": "Pablo on intrusions that begin long before an attacker decides to cash out.",
+      "source": {
+        "group": "interviews",
+        "id": "1ciMVdKLICdU_Ya5rXsS0mQxJwn_KFcCo",
+        "name": "Copy of Vertical reel 6.mp4",
+        "bytes": 607442566,
+        "url": "https://drive.google.com/file/d/1ciMVdKLICdU_Ya5rXsS0mQxJwn_KFcCo/view?usp=drivesdk"
+      },
+      "recording": {
+        "source_id": "1ciMVdKLICdU_Ya5rXsS0mQxJwn_KFcCo",
+        "group": "interviews",
+        "filename": "Copy of Vertical reel 6.mp4",
+        "outputs": {
+          "video": "assets/media/full/interviews/Vertical-reel-6.mp4",
+          "poster": "assets/media/full/interviews/Vertical-reel-6-poster.jpg",
+          "preview": "assets/media/full/interviews/Vertical-reel-6-preview.mp4"
+        },
+        "start": 0,
+        "duration": 79.5,
+        "source_has_audio": true,
+        "fingerprint": "43e6e041dc259afb640025c06e89410b5673b3fadd4269815788e85e2df2b8fd",
+        "status": "ready",
+        "sha256": {
+          "video": "bd0156cb695f63c49dfee20f415c13455c022bbea3674526f32117bac5d6edf3",
+          "poster": "f98359d1d26c7304ae7e45662cf5f7d0216e0fc3cefbc0ef5960b59388df4f4a",
+          "preview": "206e0ad62e17712ce215101d30f3d40973f3f727a93c9c7f86535d4dcf456a20"
+        },
+        "bytes": {
+          "video": 6411767,
+          "poster": 46294,
+          "preview": 499312
+        },
+        "captions": "assets/media/full/interviews/Vertical-reel-6.vtt",
+        "transcript": "assets/media/full/interviews/Vertical-reel-6.txt",
+        "originalSha256": "cce9bcb8800b773c30d685721140d5f08038ac73db77a8cec34955e263b5c36d",
+        "localSource": {
+          "archive": "Interviews-20261201T143640Z-1-002.zip",
+          "member": "Interviews/Vertical reel 6.mp4",
+          "bytes": 607442566
+        },
+        "transcriptEngine": "whisper.cpp",
+        "transcriptModel": "ggml-large-v3-turbo.bin",
+        "posterAt": 53.2
+      },
+      "durationSeconds": 79.5,
+      "automaticTranscript": true
+    },
+    {
+      "reel": "7A",
+      "id": "17h1ZvtMH6yLOaF8ZDaPEfqR4Hxcyumb0",
+      "placement": "people",
+      "table": "opsec",
+      "speaker": "0xRajiv",
+      "topic": "The weakest link",
+      "quote": "Security is all about the weakest link.",
+      "start": 34.8,
+      "end": 40.3,
+      "context": "One laptop, one downloaded binary, one person. Operational security reaches beyond smart contracts.",
+      "source": {
+        "group": "interviews",
+        "id": "17h1ZvtMH6yLOaF8ZDaPEfqR4Hxcyumb0",
+        "name": "Copy of Vertical reel 7A.mp4",
+        "bytes": 566523622,
+        "url": "https://drive.google.com/file/d/17h1ZvtMH6yLOaF8ZDaPEfqR4Hxcyumb0/view?usp=drivesdk"
+      },
+      "recording": {
+        "source_id": "17h1ZvtMH6yLOaF8ZDaPEfqR4Hxcyumb0",
+        "group": "interviews",
+        "filename": "Copy of Vertical reel 7A.mp4",
+        "outputs": {
+          "video": "assets/media/full/interviews/Vertical-reel-7A.mp4",
+          "poster": "assets/media/full/interviews/Vertical-reel-7A-poster.jpg",
+          "preview": "assets/media/full/interviews/Vertical-reel-7A-preview.mp4"
+        },
+        "start": 0,
+        "duration": 74.25,
+        "source_has_audio": true,
+        "fingerprint": "1e53111100ba1d99654f9b2e095518ee2a694b1b213e00e8d5e4ff7c6f6f9416",
+        "status": "ready",
+        "sha256": {
+          "video": "1039eeaf630ce582ca4a96ef75e4961e423ce6fb95f4bacabf2743dc0bcdb4fe",
+          "poster": "193b08bde9b9a88921335f10132725f8106ca50b4132178d66f392e6efd1d03d",
+          "preview": "0d3cba39c0742dc3a7e15db1729ba2be3ef63d48efcee511485e919d3c9eca69"
+        },
+        "bytes": {
+          "video": 5225290,
+          "poster": 43146,
+          "preview": 476107
+        },
+        "captions": "assets/media/full/interviews/Vertical-reel-7A.vtt",
+        "transcript": "assets/media/full/interviews/Vertical-reel-7A.txt",
+        "originalSha256": "ff463b9900e2e395d11502c9b501295fd248fce4fe5ccfe888678a8c10dcbcba",
+        "localSource": {
+          "archive": "Interviews-20261201T143640Z-1-003.zip",
+          "member": "Interviews/Vertical reel 7A.mp4",
+          "bytes": 566523622
+        },
+        "transcriptEngine": "whisper.cpp",
+        "transcriptModel": "ggml-large-v3-turbo.bin",
+        "posterAt": 35.3
+      },
+      "durationSeconds": 74.25,
+      "automaticTranscript": true
+    },
+    {
+      "reel": "8A",
+      "id": "1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6",
+      "placement": "people",
+      "table": "opsec",
+      "speaker": "Summit interview · Safe",
+      "topic": "Make room for OpSec",
+      "quote": "Let's sort out our OPSEC.",
+      "start": 40.8,
+      "end": 47.2,
+      "context": "The OpSec table was the last to fill. A reminder to give everyday security the attention it deserves.",
+      "source": {
+        "group": "interviews",
+        "id": "1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6",
+        "name": "Copy of Vertical reel 8A.mp4",
+        "bytes": 361310428,
+        "url": "https://drive.google.com/file/d/1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6/view?usp=drivesdk"
+      },
+      "recording": {
+        "source_id": "1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6",
+        "group": "interviews",
+        "filename": "Copy of Vertical reel 8A.mp4",
+        "outputs": {
+          "video": "assets/media/full/interviews/Vertical-reel-8A.mp4",
+          "poster": "assets/media/full/interviews/Vertical-reel-8A-poster.jpg",
+          "preview": "assets/media/full/interviews/Vertical-reel-8A-preview.mp4"
+        },
+        "start": 0,
+        "duration": 47.166667,
+        "source_has_audio": true,
+        "fingerprint": "be6b18216abf99c02beb57e8ad50117be37680ddc68e093c0e9170f746a7dff6",
+        "status": "ready",
+        "sha256": {
+          "video": "ff31ebd10cbfa39dcce91278c5ab142e2405a90c1f6f197c476ef36b871eab7f",
+          "poster": "f10ad361922fe41d7b4ccde814ab22a5559bd0eb3e4fcd9d2237657ad3f928fb",
+          "preview": "b61c1af4d9bebe360f7c99be3cfcf991bf7f14f64651b97eb5cadfa15cf095c0"
+        },
+        "bytes": {
+          "video": 4270523,
+          "poster": 40216,
+          "preview": 476978
+        },
+        "captions": "assets/media/full/interviews/Vertical-reel-8A.vtt",
+        "transcript": "assets/media/full/interviews/Vertical-reel-8A.txt",
+        "originalSha256": "10ad2dd66bb1faf6b54ec7ba0be2e58d16e2b45effc0851000683cbd3373ab66",
+        "localSource": {
+          "archive": "Interviews-20261201T143640Z-1-002.zip",
+          "member": "Interviews/Vertical reel 8A.mp4",
+          "bytes": 361310428
+        },
+        "transcriptEngine": "whisper.cpp",
+        "transcriptModel": "ggml-large-v3-turbo.bin",
+        "posterAt": 41.3
+      },
+      "durationSeconds": 47.166667,
+      "automaticTranscript": true
+    },
+    {
+      "reel": "7B",
+      "id": "1kAeK7ccKJEmk2vJJqhiu1e_noOD1ce0V",
+      "placement": "next",
+      "table": "opsec",
+      "speaker": "0xRajiv",
+      "topic": "The human factor",
+      "quote": "It is still that human factor.",
+      "start": 27.4,
+      "end": 39.4,
+      "context": "AI makes attacks faster. The guest returns to device security, everyday processes, and transparent OpSec.",
+      "source": {
+        "group": "interviews",
+        "id": "1kAeK7ccKJEmk2vJJqhiu1e_noOD1ce0V",
+        "name": "Copy of Vertical reel 7B.mp4",
+        "bytes": 547150656,
+        "url": "https://drive.google.com/file/d/1kAeK7ccKJEmk2vJJqhiu1e_noOD1ce0V/view?usp=drivesdk"
+      },
+      "recording": {
+        "source_id": "1kAeK7ccKJEmk2vJJqhiu1e_noOD1ce0V",
+        "group": "interviews",
+        "filename": "Copy of Vertical reel 7B.mp4",
+        "outputs": {
+          "video": "assets/media/full/interviews/Vertical-reel-7B.mp4",
+          "poster": "assets/media/full/interviews/Vertical-reel-7B-poster.jpg",
+          "preview": "assets/media/full/interviews/Vertical-reel-7B-preview.mp4"
+        },
+        "start": 0,
+        "duration": 71.5,
+        "source_has_audio": true,
+        "fingerprint": "a9b9c75f2c9919e9ac04c62594c5445d1eb75434759c9d515188428d4d76a452",
+        "status": "ready",
+        "sha256": {
+          "video": "cf0770f48dfe9f98b99bb49516df094fe8893f26c2d0e94b44c15c27af02b1a1",
+          "poster": "3a256b7051923e1f93ab38a542b1e2a5b482667a0262d593ee337450aaaef6cd",
+          "preview": "47ad894bd8b4081a1ff2235dda5aa405f11aa7c8a491348dd0be1a2ae3ff5329"
+        },
+        "bytes": {
+          "video": 5411297,
+          "poster": 42817,
+          "preview": 397162
+        },
+        "captions": "assets/media/full/interviews/Vertical-reel-7B.vtt",
+        "transcript": "assets/media/full/interviews/Vertical-reel-7B.txt",
+        "originalSha256": "5582aff726e3768b643fd05f3cfc78a8a326574f42bd607107e1fb2683d77026",
+        "localSource": {
+          "archive": "Interviews-20261201T143640Z-1-001.zip",
+          "member": "Interviews/Vertical reel 7B.mp4",
+          "bytes": 547150656
+        },
+        "transcriptEngine": "whisper.cpp",
+        "transcriptModel": "ggml-large-v3-turbo.bin",
+        "posterAt": 27.9
+      },
+      "durationSeconds": 71.5,
+      "automaticTranscript": true
+    }
+  ]
+}
+```
+
+## Full timestamped recording transcript · C7655
+Automatic transcript, preserved without truncation. 
+
+[00:00:00.000 --> 00:00:14.200] So, the problem that we solved is that most companies are going to be hacked because of
+[00:00:14.200 --> 00:00:15.400] offset issues, right?
+[00:00:15.400 --> 00:00:21.800] And there's no today, even with what has happened with buy and stuff like that, companies are
+[00:00:21.800 --> 00:00:22.800] not paying attention.
+[00:00:22.800 --> 00:00:28.800] In fact, the offset table was the table that had less people signed worldwide.
+[00:00:28.800 --> 00:00:33.800] So, we were thinking about 107 things that are necessary, right?
+[00:00:33.800 --> 00:00:37.800] For companies to start to put more attention here.
+[00:00:37.800 --> 00:00:41.800] So, we came up with an idea that it's not timely.
+[00:00:41.800 --> 00:00:45.800] We have many ways that we can approach it.
+[00:00:45.800 --> 00:00:51.800] But basically, the idea is that we've got a few, for now, a few companies that are being
+[00:00:51.800 --> 00:00:52.800] hospitalized.
+[00:00:52.800 --> 00:00:56.800] We expect that in the future there more.
+[00:00:56.800 --> 00:01:00.000] And it is that these companies
+[00:01:00.000 --> 00:01:07.240] First of all, to define the standard of certification, right, like two services for example.
+[00:01:07.240 --> 00:01:22.240] Two certifications today has six domains, like treasury, workspace, policies, trainings, etc.
+[00:01:22.240 --> 00:01:52.220] So the idea is that when a company does an operations video for a product for example, we can have an on-chain station saying that this company has done this process and has all of its six domains covered, right, we can put that on-chain and the idea, if you want to talk a little bit more about this now, is that it's to connect this with a safe net, so when a transaction is going to be broadcasting, keep this value,
+[00:01:52.220 --> 00:02:00.000] and the validators can use this on-chain assetation in order to
+[00:02:00.000 --> 00:02:08.400] let's say they're okay for that transaction we're not sure yet how to approach we have different
+[00:02:08.400 --> 00:02:16.400] dominions so if you want to share it more so the basic idea is that how can we make protocols
+[00:02:17.440 --> 00:02:22.880] accountable for their offset right because at the moment it seems like it's mostly reliant on each
+[00:02:22.880 --> 00:02:27.120] individual to take care of their own offset security and sometimes they're going to hire
+[00:02:27.120 --> 00:02:32.640] offset firms to make sure that all this is happening but wouldn't it be wonderful if
+[00:02:34.960 --> 00:02:43.200] a safe network were to differentiate between companies that are actually accredited for offset
+[00:02:43.200 --> 00:02:49.600] and are safe let's say the same way you know investors would think oh i'm going to put money
+[00:02:49.600 --> 00:02:55.360] in this company that's not folded but we should arrive to the same standard where if it's not
+[00:02:55.360 --> 00:03:00.000] Reviewed from a non-stop perspective, it's not safe, right?
+[00:03:00.000 --> 00:03:21.120] So we'll think about this often later, as we just discussed, and how this would interact specifically to, and what incentives can we align so that, A, the companies that are getting that website review aren't earning a full load of the risk and a full load of the initial payment for it, right?
+[00:03:22.340 --> 00:03:33.220] B, how do we manage, in this case, as a standard, the security or the checklists?
+[00:03:33.220 --> 00:03:42.240] And how do we do this in a decentralized way, or rather, not allowing a single company to test all these checklists, right?
+[00:03:42.940 --> 00:03:54.220] So the basic premise that we're at, as you said, full of goals, this is for our community, is a system where we have this rating system, right?
+[00:03:54.220 --> 00:04:00.000] So each independent security company decides what is a good system.
+[00:04:00.000 --> 00:04:03.700] checklist for them to complete object-wise, right?
+[00:04:03.700 --> 00:04:06.880] Maybe in my case, Consensitivist decides that
+[00:04:06.880 --> 00:04:09.100] sewer certification is a great starting point
+[00:04:09.100 --> 00:04:10.640] and we're only going to take this.
+[00:04:10.640 --> 00:04:12.320] Maybe another security company decides,
+[00:04:12.320 --> 00:04:13.540] oh, that's not enough.
+[00:04:13.540 --> 00:04:15.720] We need way more object security.
+[00:04:15.720 --> 00:04:18.940] And each one of these companies gives a grading
+[00:04:18.940 --> 00:04:23.500] to the company being .
+[00:04:23.500 --> 00:04:26.820] These gradings, at the same time, these companies,
+[00:04:26.820 --> 00:04:32.900] the same way as they log in a certain amount of money,
+[00:04:32.900 --> 00:04:39.000] a stake, or a stake towards that specific protocol.
+[00:04:39.000 --> 00:04:40.880] So they have scaling the game, right?
+[00:04:40.880 --> 00:04:45.340] These companies that are testing that these security
+[00:04:45.340 --> 00:04:48.300] companies that are reviewing, that are testing that these
+[00:04:48.300 --> 00:04:53.280] companies being reviewed are secure, have to be--
+[00:04:53.280 --> 00:04:54.940] they have to lose something.
+[00:04:54.940 --> 00:05:00.000] If they're not doing this--
+[00:05:00.000 --> 00:05:03.000] that this security process isn't it.
+[00:05:03.000 --> 00:05:07.000] And yeah, maybe you can explain that as well.
+[00:05:07.000 --> 00:05:12.000] Sure. So, just to summarize, I think the key takeaways are,
+[00:05:12.000 --> 00:05:17.000] unlike on-chain security, where we did not have smart contracts
+[00:05:17.000 --> 00:05:20.000] 10 years ago, more than 10 years ago,
+[00:05:20.000 --> 00:05:23.000] where off-chain, the top set, the key factors,
+[00:05:23.000 --> 00:05:26.000] we know what to do.
+[00:05:26.000 --> 00:05:29.000] We have known what to do for the last 10,000 years, right?
+[00:05:29.000 --> 00:05:32.000] A lot of these things don't change.
+[00:05:32.000 --> 00:05:36.000] The basic piece is really transparency, accountability,
+[00:05:36.000 --> 00:05:38.000] and incentives.
+[00:05:38.000 --> 00:05:42.000] So a company, even as big as all the centralized exchanges,
+[00:05:42.000 --> 00:05:44.000] we don't know if they're aware.
+[00:05:44.000 --> 00:05:47.000] Let's take an example, whatever the centralized one, right?
+[00:05:47.000 --> 00:05:50.000] We don't know what the offset is or the protocol.
+[00:05:50.000 --> 00:05:54.000] We may know that a particular protocol has had an audit, even that...
+
+## Full related interview transcript · reel 6 · Assume compromise
+Speaker: Pablo
+Context: Pablo on intrusions that begin long before an attacker decides to cash out.
+This is a separate interview, not a table consensus or commitment. Automatic transcript, preserved without truncation.
+
+[00:00:00.000 --> 00:00:03.600] what's up i'm austin griffith i'm here at the ethereum forward defense summit
+[00:00:03.600 --> 00:00:08.800] in mumbai we're talking security we're talking ai we're talking the future we've got pablo and
+[00:00:08.800 --> 00:00:13.760] zerox rajiv here pablo how you doing what are you discovering in here very good very good
+[00:00:15.520 --> 00:00:22.560] so my my take about security and what's happening is that companies realize that they have been
+[00:00:22.560 --> 00:00:27.920] hacked not the day that they were hacked but the day that the attacker decided to cash out
+[00:00:28.720 --> 00:00:37.360] and many companies and many people are in this precise moment compromised and the attacker is
+[00:00:37.360 --> 00:00:45.360] right now moving laterally understanding where they are escalating privileges and the day that they
+[00:00:45.360 --> 00:00:51.440] find where the money is and they decide that it's a moment they cash out but we should consider we
+[00:00:51.440 --> 00:00:57.440] should all start considering that we have something that is at this already compromised one laptop one
+[00:00:57.440 --> 00:01:00.000] One email account, one server,
+[00:01:00.000 --> 00:01:04.800] One API key, one seed phrase, something is already compromised?
+[00:01:04.800 --> 00:01:06.080] For sure.
+[00:01:06.080 --> 00:01:11.520] You are the OPSEC guy and you're saying basically people's OPSEC is already rugged.
+[00:01:11.520 --> 00:01:13.560] So you have to just make that consideration.
+[00:01:13.560 --> 00:01:16.900] When you're connecting your hardware wallet to your computer, you should assume the computer
+[00:01:16.900 --> 00:01:19.480] is already compromised and that's how they work, right?
+
+## Full related interview transcript · reel 7A · The weakest link
+Speaker: 0xRajiv
+Context: One laptop, one downloaded binary, one person. Operational security reaches beyond smart contracts.
+This is a separate interview, not a table consensus or commitment. Automatic transcript, preserved without truncation.
+
+[00:00:00.000 --> 00:00:01.240] What's up, I'm Austin Griffith.
+[00:00:01.240 --> 00:00:03.440] We're here at the Ethereum Forward Defense Summit.
+[00:00:03.440 --> 00:00:04.840] I'm here with 0xRajiv.
+[00:00:04.840 --> 00:00:07.300] We're talking about OPSEC right now.
+[00:00:07.300 --> 00:00:11.000] You said that basically it's about the weakest link
+[00:00:11.000 --> 00:00:12.940] in the chain and that's what we have to worry about
+[00:00:12.940 --> 00:00:14.180] right now with Web3 Security.
+[00:00:14.180 --> 00:00:15.480] Do you want to expound on that?
+[00:00:15.480 --> 00:00:16.320] Absolutely.
+[00:00:16.320 --> 00:00:20.100] So I think from an Ethereum ecosystem perspective,
+[00:00:20.100 --> 00:00:24.040] I think we've done a fantastic job in the last 10 years
+[00:00:24.040 --> 00:00:26.040] on smart contract security.
+[00:00:26.040 --> 00:00:29.320] So our on-chain, smart contract audits
+[00:00:29.320 --> 00:00:33.260] and just a lot of eyes on the code,
+[00:00:33.260 --> 00:00:36.640] on the processes, people's perceptions.
+[00:00:36.640 --> 00:00:37.980] We have done a fantastic job.
+[00:00:37.980 --> 00:00:40.360] But security is all about the weakest link.
+[00:00:40.360 --> 00:00:41.680] One dude's laptop.
+[00:00:41.680 --> 00:00:42.520] Exactly.
+[00:00:42.520 --> 00:00:45.020] One person's laptop, one person.
+[00:00:45.020 --> 00:00:46.520] It could be your supply chain.
+[00:00:46.520 --> 00:00:49.140] It could be that one binary that you download.
+[00:00:49.140 --> 00:00:50.860] It could be a single wallet.
+[00:00:50.860 --> 00:00:54.720] It could be using the same laptop for work
+[00:00:54.720 --> 00:00:57.060] as well as other things.
+[00:00:57.060 --> 00:00:58.640] All these things, right?
+[00:00:58.640 --> 00:01:00.000] not I think
+[00:01:00.000 --> 00:01:06.360] repeatedly where we have fallen short as a community and the biggest hacks as you
+[00:01:06.360 --> 00:01:14.240] know in the Ethereum ecosystem or broadly in crypto have been because of lack of OPSEC
+
+## Full related interview transcript · reel 8A · Make room for OpSec
+Speaker: Summit interview · Safe
+Context: The OpSec table was the last to fill. A reminder to give everyday security the attention it deserves.
+This is a separate interview, not a table consensus or commitment. Automatic transcript, preserved without truncation.
+
+[00:00:00.000 --> 00:00:04.100] GM. I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit. I'm here with
+[00:00:04.100 --> 00:00:10.320] Ani from SAFE. Hot takes on the whole security summit. What do you got? So many hot takes
+[00:00:10.320 --> 00:00:17.700] today. Well, one obvious hot... Yeah, it's really hot in Bombay. Obviously, one hot take
+[00:00:17.700 --> 00:00:22.980] was that, hey, when we were organizing these round tables, we saw, you know, all the round
+[00:00:22.980 --> 00:00:29.600] tables fill out, except the last one to fill out was the OPSEC tables. And hey, like, we
+[00:00:29.600 --> 00:00:33.660] can't have that. The problems we're facing are, of course, there are, you know, threats
+[00:00:33.660 --> 00:00:38.840] coming from AI and all that. So many of them are not cryptography breaking, right? Even
+[00:00:38.840 --> 00:00:43.820] though that is a real threat, we should work on that. But hey, let's sort out our OPSEC.
+[00:00:43.820 --> 00:00:47.140] It's, yeah, it's more important than we all think.
+
+## Full related interview transcript · reel 7B · The human factor
+Speaker: 0xRajiv
+Context: AI makes attacks faster. The guest returns to device security, everyday processes, and transparent OpSec.
+This is a separate interview, not a table consensus or commitment. Automatic transcript, preserved without truncation.
+
+[00:00:00.000 --> 00:00:05.440] With AI, security, Web3, any hot takes across the board?
+[00:00:05.660 --> 00:00:06.500] Do you have any hot takes?
+[00:00:07.280 --> 00:00:09.940] So AI is obviously, everyone is talking about it.
+[00:00:10.480 --> 00:00:13.160] It amplifies the threat.
+[00:00:13.740 --> 00:00:16.580] It makes things, it makes attacks faster.
+[00:00:17.260 --> 00:00:19.460] So the speed and scale is something
+[00:00:19.460 --> 00:00:20.820] that we have not seen earlier.
+[00:00:21.000 --> 00:00:22.820] So that's only going to get worse, I think,
+[00:00:23.020 --> 00:00:24.020] from a security perspective.
+[00:00:24.880 --> 00:00:27.360] But a lot of, at least from an OPSEC perspective,
+[00:00:27.360 --> 00:00:29.020] it is still that human factor.
+[00:00:29.800 --> 00:00:31.640] It's still that device security.
+[00:00:31.820 --> 00:00:34.960] It is still that, you know, the processes that we know,
+[00:00:35.060 --> 00:00:36.780] but we do not follow, right?
+[00:00:36.880 --> 00:00:39.240] So somebody needs to take a serious look.
+[00:00:39.880 --> 00:00:41.480] There needs to be transparency, right?
+[00:00:42.280 --> 00:00:44.500] On-chain, we have the contracts.
+[00:00:45.200 --> 00:00:46.160] We use Sourcify.
+[00:00:46.420 --> 00:00:47.900] We use the blockchain explorers.
+[00:00:48.040 --> 00:00:50.020] We know that, hey, I mean, even there,
+[00:00:50.060 --> 00:00:51.220] there are issues that people think
+[00:00:51.220 --> 00:00:52.460] it's just a smart contract audit,
+[00:00:52.680 --> 00:00:53.600] but there's a lot more.
+[00:00:53.600 --> 00:00:56.960] But with OPSEC, as a user, there is no way that,
+[00:00:57.100 --> 00:01:00.000] I mean, there's no way that I can know that a particular team
+[00:01:00.000 --> 00:01:02.880] what a project has had good OPSEC.
+[00:01:02.880 --> 00:01:05.840] So tighten up your OPSEC from the top down,
+[00:01:05.840 --> 00:01:08.880] make sure everybody within your organization has tight OPSEC,
+[00:01:08.880 --> 00:01:11.480] make sure it's transparent, make sure they can communicate.
+
+## Source material · Historical synthesis excerpt · 26 November 2026
+Source: https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing
+Context: This is earlier source analysis. The current page and later source readbacks can supersede its uncertainties. Recommendations are not commitments.
+
+OpSec & Human Security
+Focus: Operational-security assurance and accountability.
+Source: C7655, 00:59–02:45 and 03:24–05:49. Exact certification names and integration details are unclear.
+Presented idea: Make organizational security more visible and accountable through reviews covering areas such as treasury operations, workspaces, policies and training. The group discussed on-chain attestations, possible transaction-system integration, grades from multiple assessors and financial stakes for assessors. Transparency, incentives and avoiding a single central assessor were recurring concerns.
+Assessment: Continue the evidence and review workflow first. An attestation needs a precise scope, reviewer identity, evidence date, expiry and revocation process to be interpretable. It should attest to a review or observed controls, not label every transaction safe. Staking adds difficult questions about responsibility and disputed failures; defer it until the review model works.

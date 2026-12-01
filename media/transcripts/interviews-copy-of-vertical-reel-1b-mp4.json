@@ -6,79 +6,105 @@
     "bytes": 577128824,
     "url": "https://drive.google.com/file/d/1dNQwZHXoRWeVt7Zpdc8sC2LTKCD9rPcV/view?usp=drivesdk"
   },
-  "audioFormat": "Drive playback format 140 (AAC)",
-  "durationSeconds": 75.813152,
-  "model": "whisper.cpp large-v3-turbo",
+  "audioFormat": "Local original recording",
+  "durationSeconds": 75.75,
+  "model": "ggml-large-v3-turbo.bin",
+  "engine": "whisper.cpp",
   "language": "en",
   "automaticTranscript": true,
   "complete": true,
   "chunks": [
     {
       "startSeconds": 0,
-      "endSeconds": 75.813152,
+      "endSeconds": 60,
       "segments": 12
+    },
+    {
+      "startSeconds": 60,
+      "endSeconds": 75.75,
+      "segments": 4
     }
   ],
   "segments": [
     {
       "startMs": 0,
-      "endMs": 5080,
-      "text": "It does seem like there's this kind of like we need to pull that we need to rip the band-aid off moment right now in security."
+      "endMs": 5040,
+      "text": "It does seem like there's this kind of, like, we need to pull the, we need to rip the band-aid off moment right now in security."
     },
     {
-      "startMs": 5440,
-      "endMs": 16080,
-      "text": "Mostly web 2. We'll see some web 3 hacks, but do you think that we will be past the inflection point of bad security things happening by that 2028?"
+      "startMs": 5420,
+      "endMs": 16060,
+      "text": "Mostly Web 2. We'll see some Web 3 hacks, but do you think that we will be past the inflection point of bad security things happening by that 2028?"
     },
     {
-      "startMs": 17620,
-      "endMs": 23500,
-      "text": "I hope, yes, but that's because I think the world will be like burned to a crisp if we haven't by then maybe."
+      "startMs": 17360,
+      "endMs": 23440,
+      "text": "I hope, yes, but that's because I think the world will be, like, burned to a crisp if we haven't by then, maybe."
     },
     {
-      "startMs": 24060,
-      "endMs": 28580,
-      "text": "But genuinely, like we are seeing a lot of wake-up calls to like, you know, the impact AI has."
+      "startMs": 24000,
+      "endMs": 28540,
+      "text": "But genuinely, like, we are seeing a lot of wake-up calls to, like, you know, the impact AI has."
     },
     {
-      "startMs": 28580,
-      "endMs": 37340,
-      "text": "Like the analogy I've used is that we've always lived in a world where the Internet's been in a dangerous place and a lot of security vulnerabilities exist that anyone could exploit with an Internet connection."
+      "startMs": 28540,
+      "endMs": 33100,
+      "text": "Like, the analogy I've used is that we've always lived in a world where the Internet's been in a dangerous place,"
     },
     {
-      "startMs": 37500,
-      "endMs": 43160,
-      "text": "And crypto's been the most susceptible to that because it's so public and permissionless and the code is open."
+      "startMs": 33160,
+      "endMs": 37300,
+      "text": "and a lot of security vulnerabilities exist that anyone could exploit with an Internet connection,"
     },
     {
-      "startMs": 44260,
-      "endMs": 51020,
-      "text": "So it's like, you know, it's like imagine that, you know, you lock your door at night or maybe you leave it unlocked if you're in a safe neighborhood or you feel like you're a safe neighborhood."
+      "startMs": 37420,
+      "endMs": 43120,
+      "text": "and crypto's been the most susceptible to that because it's so public and permissionless, and the code is open."
     },
     {
-      "startMs": 51060,
-      "endMs": 55580,
-      "text": "But it turns out anyone can teleport from anywhere in the world into your front door and try to open the lock."
+      "startMs": 44160,
+      "endMs": 47340,
+      "text": "So it's like, you know, it's like, imagine that, you know, you lock your door at night,"
     },
     {
-      "startMs": 55580,
-      "endMs": 57800,
+      "startMs": 47680,
+      "endMs": 50980,
+      "text": "or maybe you leave it unlocked if you're in a safe neighborhood, or you feel like you're in a safe neighborhood,"
+    },
+    {
+      "startMs": 51000,
+      "endMs": 55540,
+      "text": "but it turns out anyone can teleport from anywhere in the world into your front door and try to open the lock."
+    },
+    {
+      "startMs": 55540,
+      "endMs": 57760,
       "text": "If you haven't locked it properly, they're going to get in."
     },
     {
-      "startMs": 58380,
-      "endMs": 62880,
-      "text": "We've exist, that is the world that crypto has existed in for many years."
+      "startMs": 58280,
+      "endMs": 60000,
+      "text": "We've existed, that is the world"
     },
     {
-      "startMs": 63320,
-      "endMs": 71700,
-      "text": "But now it's a world where you can also have someone clone a bunch of robots that will go out and try every door simultaneously as soon as they learn something new."
+      "startMs": 60000,
+      "endMs": 65040,
+      "text": "that crypto has existed in for many years but now it's a world where you can"
     },
     {
-      "startMs": 71900,
-      "endMs": 75520,
-      "text": "So the impact of that, of that openness is even broader."
+      "startMs": 65040,
+      "endMs": 68120,
+      "text": "also have someone clone a bunch of robots that will go out and try every"
+    },
+    {
+      "startMs": 68120,
+      "endMs": 73500,
+      "text": "door simultaneously as soon as they learn something new so the the impact of"
+    },
+    {
+      "startMs": 73500,
+      "endMs": 75750,
+      "text": "that of that openness is even broader"
     }
   ]
 }

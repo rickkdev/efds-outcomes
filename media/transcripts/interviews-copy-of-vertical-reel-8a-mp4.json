@@ -6,59 +6,65 @@
     "bytes": 361310428,
     "url": "https://drive.google.com/file/d/1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6/view?usp=drivesdk"
   },
-  "audioFormat": "Drive playback format 140 (AAC)",
-  "durationSeconds": 47.206168,
-  "model": "whisper.cpp large-v3-turbo",
+  "audioFormat": "Local original recording",
+  "durationSeconds": 47.166667,
+  "model": "ggml-large-v3-turbo.bin",
+  "engine": "whisper.cpp",
   "language": "en",
   "automaticTranscript": true,
   "complete": true,
   "chunks": [
     {
       "startSeconds": 0,
-      "endSeconds": 47.206168,
-      "segments": 8
+      "endSeconds": 47.166667,
+      "segments": 9
     }
   ],
   "segments": [
     {
       "startMs": 0,
-      "endMs": 4880,
-      "text": "GM, I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit. I'm here with Ani from"
+      "endMs": 4100,
+      "text": "GM. I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit. I'm here with"
     },
     {
-      "startMs": 4880,
-      "endMs": 11460,
-      "text": "SAFE. Hot takes on the whole security summit. What do you got? So many hot takes today. Well,"
+      "startMs": 4100,
+      "endMs": 10320,
+      "text": "Ani from SAFE. Hot takes on the whole security summit. What do you got? So many hot takes"
     },
     {
-      "startMs": 11560,
-      "endMs": 18840,
-      "text": "one obvious hot. Yeah, it's really hot in Bombay. Obviously, one hot take was that, hey, when we"
+      "startMs": 10320,
+      "endMs": 17700,
+      "text": "today. Well, one obvious hot... Yeah, it's really hot in Bombay. Obviously, one hot take"
     },
     {
-      "startMs": 18840,
-      "endMs": 24920,
-      "text": "were organizing these roundtables, we saw, you know, all the roundtables fill out, except the"
+      "startMs": 17700,
+      "endMs": 22980,
+      "text": "was that, hey, when we were organizing these round tables, we saw, you know, all the round"
     },
     {
-      "startMs": 24920,
-      "endMs": 31380,
-      "text": "last one to fill out was the OPSEC tables. And hey, like, we can't have that. The problems"
+      "startMs": 22980,
+      "endMs": 29600,
+      "text": "tables fill out, except the last one to fill out was the OPSEC tables. And hey, like, we"
     },
     {
-      "startMs": 31380,
-      "endMs": 36160,
-      "text": "we're facing are, of course, there are, you know, threats coming from AI and all that. So many of"
+      "startMs": 29600,
+      "endMs": 33660,
+      "text": "can't have that. The problems we're facing are, of course, there are, you know, threats"
     },
     {
-      "startMs": 36160,
-      "endMs": 40860,
-      "text": "them are not cryptography breaking, right? Even though that is a real threat, we should work on"
+      "startMs": 33660,
+      "endMs": 38840,
+      "text": "coming from AI and all that. So many of them are not cryptography breaking, right? Even"
     },
     {
-      "startMs": 40860,
-      "endMs": 47180,
-      "text": "that. But hey, let's sort out our OPSEC. It's, yeah, it's more important than we all."
+      "startMs": 38840,
+      "endMs": 43820,
+      "text": "though that is a real threat, we should work on that. But hey, let's sort out our OPSEC."
+    },
+    {
+      "startMs": 43820,
+      "endMs": 47140,
+      "text": "It's, yeah, it's more important than we all think."
     }
   ]
 }

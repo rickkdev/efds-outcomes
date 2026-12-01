@@ -1,0 +1,877 @@
+# Future Threats
+Ethereum Forward Defense Summit · complete table knowledge dump
+
+## How to read this material
+The current page, original recording transcript, historical synthesis, working notes, and later follow-ups are kept separate below. Automatic transcripts and OCR can contain errors. Proposed work is not completed work. Later readbacks can supersede earlier uncertainties. Binary videos and PDFs are represented by their links and available extracted text. Local asset paths are relative to the website listed above.
+
+## Complete current page and recording metadata
+
+```json
+{
+  "table": {
+    "slug": "future-threats",
+    "name": "Future Threats",
+    "short": "When the internet breaks.",
+    "color": "yellow",
+    "symbol": "☄",
+    "tagline": "It is 2027, and it is a bit bleak",
+    "status": "A resilience thought experiment",
+    "intro": "A Moon L2. A Mars L2. Agent swarms attacking nodes. Every Ethereum client is 100 million lines of autoresearched vibe code. Then the internet splits.",
+    "problem": "What happens to Ethereum consensus, and to applications such as Lido and Aave, when connectivity fragments into disconnected regions for an unknown amount of time?",
+    "proposals": [
+      [
+        "Simulate the break",
+        "Explore different internet partitions, disrupted finality, and broken consensus on real Ethereum nodes. Show transaction replay attacks and compare cases and potential solutions."
+      ],
+      [
+        "Explore backup connectivity",
+        "Investigate supernodes that help with alternate consensus using satellites and alternate peer-to-peer radio networks. These are brainstorming proposals, not validated designs."
+      ],
+      [
+        "Test replay and oracle failures",
+        "On forks sharing a chain ID, a signed transaction may be replayed if its nonce and balance permit. Explore frozen oracle prices, thin local markets that are easier to manipulate, and divergent prices for the same collateral."
+      ],
+      [
+        "Protect wallet users",
+        "Distinguish an unreachable RPC from a reachable RPC with impaired finality. If the wallet can connect, show prominent warnings discouraging trading and most activity."
+      ],
+      [
+        "Rehearse application responses",
+        "Aave-like applications could pause through their multisigs when oracle prices diverge. A geographically distributed multisig may need presigned pause transactions if its signers cannot communicate."
+      ],
+      [
+        "Plan for degraded operation",
+        "Moon and Mars L2s may need to buffer settlement while local sequencers keep ordering transactions. Withdrawal and forced-inclusion windows would need to outlast outages. Lido could fail to report until consensus repairs."
+      ]
+    ],
+    "nextSteps": [
+      "Build a scenario pack covering different partition durations, replay attacks, finality, and consensus outcomes.",
+      "Run a wallet exercise that distinguishes connection loss from impaired finality.",
+      "Run a protocol pause exercise across disconnected regions, including signer availability and oracle failure.",
+      "Test assumptions on isolated real-node networks before investing in regional infrastructure."
+    ],
+    "caveats": [
+      "The 2027 setting is a fictional scenario for the exercise, not a forecast.",
+      "Alternate consensus, supernodes, and pause mechanisms require further threat modeling. Backup relays can become targets and points of failure, so independent operators matter. The PDF’s simulator claim has not been independently verified here.",
+      "The full local original was machine-transcribed and contains uncertainty. Names and garbled technical details have been omitted."
+    ],
+    "sourceNote": "Presentation C7651, supplemented and corrected with the supplied Future Threats notes and PDF. Suggested exercises are continuation recommendations.",
+    "sources": [
+      {
+        "label": "Watch the original presentation",
+        "href": "https://drive.google.com/file/d/18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL/view"
+      },
+      {
+        "label": "Future Threats scenario PDF",
+        "href": "assets/future-threats.pdf"
+      },
+      {
+        "label": "Supplementary transcript with uncertainty markers",
+        "href": "assets/future-threats-retranscript.txt"
+      },
+      {
+        "label": "Summaries & recommendations",
+        "href": "https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing"
+      }
+    ],
+    "presentationDetail": {
+      "recording": "C7651",
+      "chapters": [
+        {
+          "start": 17,
+          "title": "A fictional future with a partitioned internet",
+          "body": "The table chooses a network-wide disruption after considering other future threats. Its fictional setting includes Moon and Mars L2s and AI-heavy clients. The useful question is how Ethereum and its applications behave when disconnected regions cannot communicate for an unknown period."
+        },
+        {
+          "start": 72,
+          "title": "Finality and long-lived disagreement",
+          "body": "The speaker introduces the role of stake participation in finality and asks how the length of an outage changes recovery. This is a scenario to investigate with real nodes, rather than a claim that every internet partition produces the same consensus outcome."
+        },
+        {
+          "start": 133,
+          "title": "Replay and broken price assumptions",
+          "body": "The presentation considers signed transactions replayed across persistent forks and oracles that can no longer support one shared view of price. The supplied scenario notes add the consequences for thin local markets, collateral prices, and liquidation risk."
+        },
+        {
+          "start": 190,
+          "title": "Backup connectivity and regional operation",
+          "body": "The table discusses special nodes with alternate communication technology and considers regional L2s under extreme isolation. These are brainstorming options. Their trust assumptions, operator independence, and behavior during reconnection need testing."
+        },
+        {
+          "start": 294,
+          "title": "Warn users and rehearse protocol pauses",
+          "body": "Wallets should distinguish a failed RPC connection from a reachable chain with impaired finality. Applications may want to pause, but geographically separated multisig signers may be unable to coordinate. The discussion asks how a pause can be prepared before the network splits."
+        }
+      ],
+      "outcomes": [
+        "The table produced a resilience scenario and a set of failure modes spanning consensus, wallets, oracles, and application operations.",
+        "Alternate links, regional systems, and prepared pause transactions are ideas for investigation. The recording does not validate them as safe solutions.",
+        "The next useful artifact is an exercise that records partition duration, finality, replay conditions, signer availability, and application behavior. The proposed scenario pack below makes those questions testable."
+      ]
+    },
+    "context": {
+      "intro": "The local folder adds a separate Whisper retranscription dated 26 November 2026, with uncertain phrases explicitly marked. The scenario PDF supplies the clearest written outline of the exercise. Its fictional setting is 2027; the year is part of the scenario, not a forecast.",
+      "sections": [
+        {
+          "label": "THE TABLE AND THE EXERCISE",
+          "title": "Start with a world that no longer has one reliable network",
+          "paragraphs": [
+            "The PDF lists Adam of Exfun.app, Bogdan K and Yuri T of Lido, Anmol, Tomer G of Tomer Security, Josselin F of Aave, and George K of Consensys Diligence. Adam presents the group's discussion.",
+            "The scenario combines Moon and Mars L2s, clients with 100 million lines of AI-produced code, and agent swarms attacking nodes. A cable cut, firewall, attack, or client failure then splits the network for an unknown period. The off-planet examples emphasize the difference between local ordering and settlement across long communication delays."
+          ]
+        },
+        {
+          "label": "CONSENSUS AND ASSET RISKS",
+          "title": "A reachable chain can still be unsafe to treat as final",
+          "paragraphs": [
+            "The discussion asks which isolated regions can retain finality, how stake participation and penalties change over time, and whether the split remains recoverable. The important variables are the stake distribution, connectivity, and duration of the partition. The archive does not treat every split as the same consensus failure.",
+            "The PDF illustrates replay with one signed transfer broadcast on two forks sharing a chain ID. If the nonce, balance, and other validity conditions allow execution on both, the user can pay on both branches. A signature accepted locally is not evidence that the wider network agrees."
+          ]
+        },
+        {
+          "label": "ORACLES AND LENDING",
+          "title": "The same collateral can have different prices on different islands",
+          "items": [
+            "A region without enough oracle participation can keep a stale price while outside markets move. Loans can look healthy until liquidations are too late.",
+            "Thin local markets can make price manipulation cheaper. An application can read a distorted local price as if it represented a broader market.",
+            "The same lending position can exist on both forks with different collateral valuations. The PDF asks how an attacker could borrow where that collateral appears most valuable."
+          ],
+          "paragraphs": [
+            "These failures connect the network exercise to application losses. Restoring an RPC connection does not by itself resolve stale prices, disagreement about finality, or inconsistent positions."
+          ]
+        },
+        {
+          "label": "FOUR RESPONSE IDEAS",
+          "title": "The table considered infrastructure, regional operation, wallets, and applications",
+          "items": [
+            "Backup relays: well-connected nodes could use satellite links or HF radio mesh to move consensus votes and headers over alternate paths. The table also identifies the danger of concentrating connectivity in targets that attackers can disable.",
+            "Regional L2s: a local sequencer could keep ordering while settlement waits for L1 finality. Withdrawal and forced-inclusion windows would need to account for the outage.",
+            "Wallets: show a clear finality warning and discourage trades, bridges, and large transfers when a split is detected. Distinguish an unreachable RPC from a reachable chain with impaired finality.",
+            "Application circuit breakers: explore pausing lending and liquidations when prices go stale or finality is lost. The PDF contrasts this with a Lido reporting delay until finality returns."
+          ]
+        },
+        {
+          "label": "REHEARSAL AND EVIDENCE",
+          "title": "Test the response before relying on it",
+          "paragraphs": [
+            "The presentation asks how a geographically distributed multisig could coordinate a pause when its own signers cannot communicate. Prepared pause transactions and independent regional responses are questions for an exercise, with their own authorization and replay risks.",
+            "The PDF reports that a thin relay kept one chain in its simulator's split cases. No simulator code, configuration, or reproducible results were supplied, so the archive preserves that as a source claim. It does not establish that backup relays prevent forks in general.",
+            "A useful exercise would record partition topology, duration, finality, oracle freshness, transaction replay conditions, signer availability, and application behavior before and after reconnection. That makes the table's questions testable without presenting the brainstorming as a validated resilience design."
+          ]
+        }
+      ]
+    }
+  },
+  "overview": {
+    "slug": "future-threats",
+    "lead": "Adam Domurad",
+    "summary": "What happens to Ethereum when the internet splits?",
+    "points": [
+      "Explore impaired finality, forks, and transaction replay.",
+      "Test oracle failures and divergent local prices.",
+      "Warn wallet users when finality is impaired.",
+      "Rehearse protocol pauses across disconnected regions."
+    ],
+    "next": "Build a partition scenario pack and run wallet and protocol response exercises."
+  },
+  "presentation": {
+    "media": {
+      "kind": "clip",
+      "title": "Future Threats",
+      "filename": "presentation-future-threats.mp4",
+      "poster": "assets/media/full/presentations/C7651-poster.jpg",
+      "sourceUrl": "https://drive.google.com/file/d/18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL/view",
+      "description": "A fictional 2027 scenario asks how Ethereum and its applications could respond when the network splits.",
+      "fullRecording": true,
+      "src": "assets/media/full/presentations/C7651.mp4",
+      "preview": "assets/media/full/presentations/C7651-preview.mp4",
+      "captions": "assets/media/full/presentations/C7651.vtt",
+      "transcript": "assets/media/full/presentations/C7651.txt"
+    },
+    "takeaway": "When the internet breaks.",
+    "summary": "A fictional 2027 scenario asks how Ethereum and its applications could respond when the network splits."
+  },
+  "recording": {
+    "group": "presentations",
+    "id": "18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL",
+    "name": "Copy of C7651.MP4",
+    "bytes": {
+      "video": 19850054,
+      "poster": 107259,
+      "preview": 187605
+    },
+    "url": "https://drive.google.com/file/d/18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL/view?usp=drivesdk",
+    "source_id": "18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL",
+    "outputs": {
+      "video": "assets/media/full/presentations/C7651.mp4",
+      "poster": "assets/media/full/presentations/C7651-poster.jpg",
+      "preview": "assets/media/full/presentations/C7651-preview.mp4"
+    },
+    "start": 0,
+    "duration": 431.04,
+    "fingerprint": "9df4edea2a14fcdcacaa03da22b7e8cf48f8ca44c49525293af5b8541bd7852b",
+    "filename": "Copy of C7651.MP4",
+    "status": "ready",
+    "sha256": {
+      "video": "93967f7ff8fe20561ba65e923bed330577a7e5d129563a3f0182633c4ca96786",
+      "poster": "48a50ed67beabb297994ef75b857d15cd46edcc5533bf44dba0f853a3f5c0307",
+      "preview": "00b041fbf54e55f018fd5f6d7eb3513390e38114a411fd95aa9cbf303a3f3ae4"
+    },
+    "source_has_audio": true,
+    "captions": "assets/media/full/presentations/C7651.vtt",
+    "transcript": "assets/media/full/presentations/C7651.txt",
+    "assignment": "Assigned presentation"
+  },
+  "originalFileCheck": {
+    "code": "C7651",
+    "sourceId": "18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL",
+    "bytes": 5637411789,
+    "expectedBytes": 5637411789,
+    "durationSeconds": 431.04,
+    "existingTranscriptDurationSeconds": 431.101678,
+    "hasAudio": true,
+    "status": "matched"
+  },
+  "transcript": {
+    "source": {
+      "group": "presentations",
+      "id": "18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL",
+      "name": "Copy of C7651.MP4",
+      "bytes": 5637411789,
+      "url": "https://drive.google.com/file/d/18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL/view?usp=drivesdk"
+    },
+    "durationSeconds": 431.04,
+    "engine": "whisper.cpp",
+    "model": "ggml-large-v3-turbo.bin",
+    "language": "en",
+    "automaticTranscript": true,
+    "complete": true
+  },
+  "relatedInterviews": [
+    {
+      "reel": "8B",
+      "id": "1PqfWc05tKmS09XnNVQ9_SiUE_66bplPz",
+      "placement": "opening",
+      "table": "future-threats",
+      "speaker": "Summit interview",
+      "topic": "A shared responsibility",
+      "quote": "Everything is downstream of security.",
+      "start": 13.2,
+      "end": 24.7,
+      "context": "A conversation about getting the community to work together on the threats ahead.",
+      "source": {
+        "group": "interviews",
+        "id": "1PqfWc05tKmS09XnNVQ9_SiUE_66bplPz",
+        "name": "Copy of Vertical reel 8B.mp4",
+        "bytes": 615444134,
+        "url": "https://drive.google.com/file/d/1PqfWc05tKmS09XnNVQ9_SiUE_66bplPz/view?usp=drivesdk"
+      },
+      "recording": {
+        "source_id": "1PqfWc05tKmS09XnNVQ9_SiUE_66bplPz",
+        "group": "interviews",
+        "filename": "Copy of Vertical reel 8B.mp4",
+        "outputs": {
+          "video": "assets/media/full/interviews/Vertical-reel-8B.mp4",
+          "poster": "assets/media/full/interviews/Vertical-reel-8B-poster.jpg",
+          "preview": "assets/media/full/interviews/Vertical-reel-8B-preview.mp4"
+        },
+        "start": 0,
+        "duration": 80.416667,
+        "source_has_audio": true,
+        "fingerprint": "2413869af6584a4daeaf6c193008e27ffd4afdc863ea8b3cb034c225044f24df",
+        "status": "ready",
+        "sha256": {
+          "video": "cd05b3410ca3decf6b44f082186d3edf2931fc0d6a8cadcde5fa49ccf4d8a619",
+          "poster": "7c0a505bd2bcd42c60544e1e8737b866a9cb953fcc73bfdb5edf3b415c63aed1",
+          "preview": "015bc78369c3c4867c865f1c99d187c3cec93fb6dbfbb5ec869efa3932fb0ff4"
+        },
+        "bytes": {
+          "video": 7541533,
+          "poster": 41417,
+          "preview": 412868
+        },
+        "captions": "assets/media/full/interviews/Vertical-reel-8B.vtt",
+        "transcript": "assets/media/full/interviews/Vertical-reel-8B.txt",
+        "originalSha256": "0ecffc942ac5a697b3fffd7d97dcd65388a3d8cedd9000516d1fb9f5f7deaabf",
+        "localSource": {
+          "archive": "Interviews-20261201T143640Z-1-002.zip",
+          "member": "Interviews/Vertical reel 8B.mp4",
+          "bytes": 615444134
+        },
+        "transcriptEngine": "whisper.cpp",
+        "transcriptModel": "ggml-large-v3-turbo.bin",
+        "posterAt": 13.7
+      },
+      "durationSeconds": 80.416667,
+      "automaticTranscript": true
+    },
+    {
+      "reel": "1B",
+      "id": "1dNQwZHXoRWeVt7Zpdc8sC2LTKCD9rPcV",
+      "placement": "next",
+      "table": "future-threats",
+      "speaker": "Summit interview",
+      "topic": "AI and the attack surface",
+      "quote": "If you haven't locked it properly, they're going to get in.",
+      "start": 51,
+      "end": 57.8,
+      "context": "A front-door analogy for an internet where automated attackers can try every lock.",
+      "source": {
+        "group": "interviews",
+        "id": "1dNQwZHXoRWeVt7Zpdc8sC2LTKCD9rPcV",
+        "name": "Copy of Vertical reel 1B.mp4",
+        "bytes": 577128824,
+        "url": "https://drive.google.com/file/d/1dNQwZHXoRWeVt7Zpdc8sC2LTKCD9rPcV/view?usp=drivesdk"
+      },
+      "recording": {
+        "source_id": "1dNQwZHXoRWeVt7Zpdc8sC2LTKCD9rPcV",
+        "group": "interviews",
+        "filename": "Copy of Vertical reel 1B.mp4",
+        "outputs": {
+          "video": "assets/media/full/interviews/Vertical-reel-1B.mp4",
+          "poster": "assets/media/full/interviews/Vertical-reel-1B-poster.jpg",
+          "preview": "assets/media/full/interviews/Vertical-reel-1B-preview.mp4"
+        },
+        "start": 0,
+        "duration": 75.75,
+        "source_has_audio": true,
+        "fingerprint": "643e90589f3fb749da143dd2fbd548a0ed048af3a35e6fab4b57279a9920798d",
+        "status": "ready",
+        "sha256": {
+          "video": "57f0adaeb955bace34698a9cec009f924a2e9c463ddd0c057d1293188e16403c",
+          "poster": "c59f49984ad432b6083e721e79903356c6725d52c30e6b6b2ed118d392e4f4e4",
+          "preview": "3a9b92fc23bcb76bede87039c71f83ce1fb00199bbb81ef7e90e290ff1f17352"
+        },
+        "bytes": {
+          "video": 7901445,
+          "poster": 51555,
+          "preview": 353854
+        },
+        "captions": "assets/media/full/interviews/Vertical-reel-1B.vtt",
+        "transcript": "assets/media/full/interviews/Vertical-reel-1B.txt",
+        "originalSha256": "e8bfb7e5d4b362ae5697e0bc2ee26656b9ad2d1a6c25b58823c773b71a0a30e1",
+        "localSource": {
+          "archive": "Interviews-20261201T143640Z-1-003.zip",
+          "member": "Interviews/Vertical reel 1B.mp4",
+          "bytes": 577128824
+        },
+        "transcriptEngine": "whisper.cpp",
+        "transcriptModel": "ggml-large-v3-turbo.bin",
+        "posterAt": 51.5
+      },
+      "durationSeconds": 75.75,
+      "automaticTranscript": true
+    }
+  ]
+}
+```
+
+## Full timestamped recording transcript · C7651
+Automatic transcript, preserved without truncation. 
+
+[00:00:00.000 --> 00:00:02.000] All right...
+[00:00:10.000 --> 00:00:12.000] Okay.
+[00:00:12.000 --> 00:00:14.000] Okay, yeah.
+[00:00:14.000 --> 00:00:16.000] So, we have plenty of people.
+[00:00:16.000 --> 00:00:20.000] We have a nice ground table to discuss the future threats.
+[00:00:20.000 --> 00:00:24.000] We discussed a few potential options, such as
+[00:00:24.000 --> 00:00:26.000] agents going to be locked,
+[00:00:26.000 --> 00:00:28.000] and let one self decide to
+[00:00:28.000 --> 00:00:32.000] go with one that's a little...
+[00:00:32.000 --> 00:00:34.000] I mean, I decided
+[00:00:34.000 --> 00:00:36.000] to go
+[00:00:36.000 --> 00:00:38.000] with something that affected
+[00:00:38.000 --> 00:00:40.000] even at all. So, let me stop the stage.
+[00:00:42.000 --> 00:00:44.000] We're doing...
+[00:00:44.000 --> 00:00:46.000] Okay, yeah.
+[00:00:46.000 --> 00:00:48.000] So, imagine we're in a
+[00:00:48.000 --> 00:00:50.000] future world, there's like, you know, a moon L2,
+[00:00:50.000 --> 00:00:52.000] a Mars L2, maybe so it's going to
+[00:00:52.000 --> 00:00:54.000] block, they're hacking every node.
+[00:00:54.000 --> 00:00:56.000] We have like a hundred billion line, bi-quoted
+[00:00:56.000 --> 00:01:00.000] into theory clients, and suddenly there's a
+[00:01:00.000 --> 00:01:08.000] a problem with the internet. And for an unknown amount of time, the actual internet itself is going to be partitioned.
+[00:01:08.000 --> 00:01:12.000] So it's a very bleak 2027.
+[00:01:12.000 --> 00:01:23.000] Alright, so just very bare bones of Ethereum consensus. More or less, you need two-thirds of the state.
+[00:01:23.000 --> 00:01:32.000] Otherwise, you're not going to form lineality and you'll start - you'll basically just not really get anywhere.
+[00:01:32.000 --> 00:01:43.000] You'll start penalizing parts of the state that are on your island and maybe eventually penalize at the point where you can't form consensus and then there might be an consensus break.
+[00:01:43.000 --> 00:01:52.000] And based on how long this is, this might be a recoverable or not recoverable consensus break.
+[00:01:52.000 --> 00:02:00.000] And so we - we thought of some prep balls in this circumstance of where we have a -
+[00:02:00.000 --> 00:02:06.480] internet and obviously discussed that this would have repercussions for much broader forms of
+[00:02:06.480 --> 00:02:11.280] infrastructure but we thought hey the ethereum network actually might be something that you
+[00:02:11.280 --> 00:02:17.920] really do want to rely on as a decentralized network in such a circumstance um so there's
+[00:02:17.920 --> 00:02:22.880] plastic replay packs i mean this is not unique any kind of work the only thing is that you might
+[00:02:22.880 --> 00:02:29.040] have uh forks that have quite long lift here and depending on what kind of transactions you make
+[00:02:30.160 --> 00:02:34.880] they could then be replayed if it turns out that your entire island with the internet
+[00:02:37.840 --> 00:02:42.160] definitely one thing is that the oracle model breaks down the internet is partitioned
+[00:02:43.600 --> 00:02:51.760] a lot of a lot of the way we consider assets on ethereum is the idea that there's one price
+[00:02:53.760 --> 00:03:00.000] so there if you consider oracles i mean you can do various things
+[00:03:00.000 --> 00:03:04.000] to try and be less susceptible to oracle manipulation but you might have to
+[00:03:04.000 --> 00:03:08.000] fundamentally pause. You might have to figure out how to do that.
+[00:03:08.000 --> 00:03:12.000] So, if you're in a world
+[00:03:12.000 --> 00:03:16.000] where this is a credible threat, one of the things we came up with
+[00:03:16.000 --> 00:03:20.000] is that it would be good to have some super gnomes. So,
+[00:03:20.000 --> 00:03:24.000] particularly, what would the super gnomes be
+[00:03:24.000 --> 00:03:28.000] focused on? Well, it really depends on what kind of
+[00:03:28.000 --> 00:03:32.000] model you have on how the internet split would happen.
+[00:03:32.000 --> 00:03:36.000] Let's say you really think that it would be regional and that's
+[00:03:36.000 --> 00:03:40.000] for whatever reason, intentional, an attack,
+[00:03:40.000 --> 00:03:44.000] you have, you might want to plan
+[00:03:44.000 --> 00:03:48.000] a super gnomes that uses some backup technology,
+[00:03:48.000 --> 00:03:52.000] perhaps an EF launch of satellites.
+[00:03:52.000 --> 00:03:56.000] And the idea is that there would be
+[00:03:56.000 --> 00:04:00.000] solid degraded states, maybe at least
+[00:04:00.000 --> 00:04:10.000] some consensus state running down lower throughput, or what have you, based on the circumstance.
+[00:04:13.000 --> 00:04:19.000] Another thing is that this becomes a harsh reality that the internet fundamentally breaks.
+[00:04:19.000 --> 00:04:22.000] We might consider regional L2s.
+[00:04:25.000 --> 00:04:28.000] I joked in this example, we have a moon L2 and a Mars L2.
+[00:04:28.000 --> 00:04:40.000] In those cases, those aren't cases where we're so isolated that it wouldn't really make sense to have consensus.
+[00:04:40.000 --> 00:04:46.000] This is kind of a sad reality, we're kind of not the point of crypto to do this,
+[00:04:46.000 --> 00:04:51.000] but it could be practical in a case where the internet is truly fragmented.
+[00:04:54.000 --> 00:05:00.000] I think there would be basic consumer protections, wallets, if this was a
+[00:05:00.000 --> 00:05:03.000] an outage that can be discovered for a while.
+[00:05:03.000 --> 00:05:05.500] It would show the tech finality issues.
+[00:05:05.500 --> 00:05:09.000] I mean, a very basic thing is if you can't suddenly
+[00:05:09.000 --> 00:05:13.000] hit your RPC, I think we're all set up on any trade.
+[00:05:13.000 --> 00:05:16.000] But if you are and there's some sort of finality issues,
+[00:05:16.000 --> 00:05:20.000] it probably should discourage major actions.
+[00:05:20.000 --> 00:05:24.000] It's similar to that for experience.
+[00:05:24.000 --> 00:05:29.000] And yeah, this may be proactive management for apps.
+[00:05:29.000 --> 00:05:33.000] So we have Jocelyn from Habe who was saying that, yeah,
+[00:05:33.000 --> 00:05:37.000] for them, they would want to pause in such a scenario
+[00:05:37.000 --> 00:05:39.000] or they might accumulate that debt.
+[00:05:39.000 --> 00:05:42.000] There's an interesting thing, if you truly have a network split,
+[00:05:42.000 --> 00:05:46.000] you might have a whole thing that can connect to each other.
+[00:05:46.000 --> 00:05:51.000] So, you have an interesting, yeah,
+[00:05:51.000 --> 00:05:54.000] if you're really prepared for such a scenario,
+[00:05:54.000 --> 00:05:58.000] you have an interesting idea, like, do you actually prepare
+[00:05:58.000 --> 00:06:00.000] a little bit worse for you to
+[00:06:00.000 --> 00:06:12.000] Paws independently in a region where you might have different networks that might have the majority, it gets interesting, true.
+[00:06:12.000 --> 00:06:27.000] And yeah, the takeaway is that if you're very weird, one money broke, then it would really require some credible threat modeling to prepare, in general, with Ethereum.
+[00:06:27.000 --> 00:06:36.000] But yeah, I mean, I think a lot of scary threats that we consider future threats are happening right now.
+[00:06:36.000 --> 00:06:45.000] And if you want to focus on something that hopefully really is a future threat, it's something that we might have to prepare for more.
+[00:06:45.000 --> 00:06:48.000] That was a presentation.
+[00:06:54.000 --> 00:06:55.000] Thank you.
+[00:06:55.000 --> 00:06:56.000] I love this.
+[00:06:56.000 --> 00:07:00.000] I think next up we can do the forward teaching table.
+[00:07:00.000 --> 00:07:02.040] - Are you sure I already had support?
+[00:07:02.040 --> 00:07:05.820] And we do next, the offset covers, okay?
+[00:07:05.820 --> 00:07:08.120] - Offset covers, that's it.
+[00:07:08.120 --> 00:07:11.040] - Yeah, I was just looking through a lot.
+
+## Full related interview transcript · reel 8B · A shared responsibility
+Speaker: Summit interview
+Context: A conversation about getting the community to work together on the threats ahead.
+This is a separate interview, not a table consensus or commitment. Automatic transcript, preserved without truncation.
+
+[00:00:00.000 --> 00:00:06.460] Okay, you said that the OPSEC table was one of the last to fill, but any other like meta
+[00:00:06.460 --> 00:00:09.660] observations of the Ethereum forward security?
+[00:00:09.920 --> 00:00:13.100] Everybody knows that this is worth working on.
+[00:00:13.220 --> 00:00:17.860] Like everybody is committed to contribute their best because they know that, hey, everything
+[00:00:17.860 --> 00:00:19.080] is downstream of security.
+[00:00:19.600 --> 00:00:26.420] My joke today, my opening joke was, I want to put an ERC to rename crops to scrop because
+[00:00:26.420 --> 00:00:28.000] S is in the front.
+[00:00:28.140 --> 00:00:28.400] Okay.
+[00:00:28.400 --> 00:00:35.660] Front load security because, you know, censorship resistant, open source, private is all nice.
+[00:00:36.100 --> 00:00:37.060] But security has got to come from it.
+[00:00:37.060 --> 00:00:42.740] But if it's not secure, everything is downstream of security and everybody is committed to kind
+[00:00:42.740 --> 00:00:47.120] of working on this and building this together because, yeah, we better.
+[00:00:47.360 --> 00:00:53.120] Like the threats that are coming to our industry and to beyond our industry, like to web 2, like
+[00:00:53.120 --> 00:01:00.000] with AI, it's really sophisticated and there's high leverage available for people to attack
+[00:01:00.000 --> 00:01:02.100] with very low resources, you know?
+[00:01:02.100 --> 00:01:04.040] You with an obliterated model
+[00:01:04.040 --> 00:01:06.380] and a little bit of Mac minis can stitch up
+[00:01:06.380 --> 00:01:08.440] very sophisticated attacks, that's crazy.
+[00:01:08.440 --> 00:01:09.940] And we need to make sure
+[00:01:09.940 --> 00:01:12.240] that we have all our best minds working on this.
+[00:01:12.240 --> 00:01:14.140] - We hosted a CTF at DevCon
+[00:01:14.140 --> 00:01:16.760] and the winner was using his phone.
+[00:01:16.760 --> 00:01:18.920] Winner and third place was using their phone,
+[00:01:18.920 --> 00:01:20.400] kind of CTF, imagine that, yeah.
+
+## Full related interview transcript · reel 1B · AI and the attack surface
+Speaker: Summit interview
+Context: A front-door analogy for an internet where automated attackers can try every lock.
+This is a separate interview, not a table consensus or commitment. Automatic transcript, preserved without truncation.
+
+[00:00:00.000 --> 00:00:05.040] It does seem like there's this kind of, like, we need to pull the, we need to rip the band-aid off moment right now in security.
+[00:00:05.420 --> 00:00:16.060] Mostly Web 2. We'll see some Web 3 hacks, but do you think that we will be past the inflection point of bad security things happening by that 2028?
+[00:00:17.360 --> 00:00:23.440] I hope, yes, but that's because I think the world will be, like, burned to a crisp if we haven't by then, maybe.
+[00:00:24.000 --> 00:00:28.540] But genuinely, like, we are seeing a lot of wake-up calls to, like, you know, the impact AI has.
+[00:00:28.540 --> 00:00:33.100] Like, the analogy I've used is that we've always lived in a world where the Internet's been in a dangerous place,
+[00:00:33.160 --> 00:00:37.300] and a lot of security vulnerabilities exist that anyone could exploit with an Internet connection,
+[00:00:37.420 --> 00:00:43.120] and crypto's been the most susceptible to that because it's so public and permissionless, and the code is open.
+[00:00:44.160 --> 00:00:47.340] So it's like, you know, it's like, imagine that, you know, you lock your door at night,
+[00:00:47.680 --> 00:00:50.980] or maybe you leave it unlocked if you're in a safe neighborhood, or you feel like you're in a safe neighborhood,
+[00:00:51.000 --> 00:00:55.540] but it turns out anyone can teleport from anywhere in the world into your front door and try to open the lock.
+[00:00:55.540 --> 00:00:57.760] If you haven't locked it properly, they're going to get in.
+[00:00:58.280 --> 00:01:00.000] We've existed, that is the world
+[00:01:00.000 --> 00:01:05.040] that crypto has existed in for many years but now it's a world where you can
+[00:01:05.040 --> 00:01:08.120] also have someone clone a bunch of robots that will go out and try every
+[00:01:08.120 --> 00:01:13.500] door simultaneously as soon as they learn something new so the the impact of
+[00:01:13.500 --> 00:01:15.750] that of that openness is even broader
+
+## Source material · Historical synthesis excerpt · 26 November 2026
+Source: https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing
+Context: This is earlier source analysis. The current page and later source readbacks can supersede its uncertainties. Recommendations are not commitments.
+
+Future Threats
+Focus: Ethereum resilience during internet partitions. The new recognition pass explicitly recovers a reference to a round table discussing future threats at 00:17, strengthening this table assignment. The exact official table name is not spoken clearly.
+Source: C7651, retranscribed from its audio with Whisper large-v3-turbo on 26 November 2026. See the “Future Threats — new transcript” tab for timestamped recognition output and uncertainty markers.
+Presented idea: Explore what happens when the internet remains partitioned for an unknown period. The speaker discusses disrupted finality and consensus (01:14–01:50), long-lived forks and replayed transactions (02:16–02:36), and oracle assumptions about a single asset price breaking down (02:37–03:08). Possible responses include backup connectivity and degraded operation (03:09–04:10), regional L2s (04:13–04:51), wallet protections during finality problems (04:53–05:28), and the ability to pause independently across disconnected regions (05:28–06:12). Names, the precise consensus explanation, and parts of the connectivity and pause mechanisms remain unreliable in recognition.
+Assessment: Continue as resilience research and exercises. The clearest practical follow-up is a wallet/app exercise distinguishing an unreachable RPC from an RPC that still responds while finality is impaired; the speaker suggests discouraging major actions in the latter case. Pair it with a protocol pause exercise across partitioned regions. These are proposed follow-ups, not validated designs. Do not fund regional infrastructure or treat the unclear consensus mechanics as established from this transcript.
+Recording completeness: The new pass reaches closing thanks at approximately 06:44–06:47, followed by the host’s transition through 07:11. This supports the view that the presentation ending is present; the remaining problem is recognition quality, not an obviously truncated ending.
+
+## Source material · Scenario PDF text
+Source: assets/future-threats.pdf
+
+Future Threats Brainstorm
+Adam - Exfun.app
+Bogdan K - Lido
+Yuri T - Lido
+Anmol - Dhiman
+Tomer G - Tomer Security
+Josselin F - Aave
+George K - Consensys Diligence
+A world where...
+A Moon L2 and a Mars L2
+Settlement still lives on Earth. The Moon is 1.3 light-
+seconds away. Mars is 3 to 22 light-minutes away.
+100M-line clients
+Every Ethereum client is 100 million lines of
+autoresearched vibe code. Glamsterdam is still
+being delayed.
+Agent swarms running amok
+Autonomous agents probe, spam and attack nodes
+around the clock.
+Internet woopsie
+A cable cut, a firewall, a swarm, a client bug: the
+network splits.
+It is 2027, and it is a bit bleak.
+the non-islanders
+⅔must vote together, or the islands penalize
+finality only if an island has over 2/3 stake
+REPLAY ATTACKS
+One signature, spent on both chains
+1 · Alice signs
+10 ETH to an exchange on fork A.
+chainId 1, nonce 7.
+2 · A bot copies it
+The same raw transaction is
+broadcast on fork B.
+3 · It can land twice
+Same chainId, same nonce, same
+signature. If Alice has the
+balance on B, she pays twice.
+ORACLE ATTACKS
+Prices stop telling the truth
+Frozen prices
+An island without enough oracle
+nodes keeps its last price while
+the real market falls. Bad loans
+look healthy, so liquidations
+come too late.
+Cheap manipulation
+Each island trades in a thin local
+market. Moving the price there is
+cheap, and lending apps read it
+as truth.
+Two prices, one loan
+After a split, the same position
+exists on both chains with
+different prices. Attackers
+borrow where collateral looks
+worth most.
+PROPOSAL 1 · INFRASTRUCTURE
+Supernodes, backup technology
+What it is
+Well-connected relays peered on every path at once
+Satellite links and HF radio mesh as backup paths
+Carry only what consensus needs: votes and headers
+But: point of failure
+Why it works
+Votes are tiny. In our simulator a thin, slow
+relay kept one chain in every split case: no
+fork, no reorg, no replay window.
+Risk: supernodes become targets for agent swarms, so we need many independent operators.
+PROPOSAL 2 · REGIONAL L2s
+Regional L2s keep each island running
+What it is
+Local sequencer keeps ordering transactions in a split
+Settlement is buffered until L1 finality returns
+Withdrawal and forced-inclusion windows
+outlast outages
+Why it helps
+Everyday payments keep working inside
+an island
+PROPOSAL 3 · WALLETS
+Wallets clearly show the risk to users
+⚠ Network split detected
+No finality for 6h 12m. Your
+transaction could be reversed, or
+copied onto another chain.
+Detect finality issues
+Discourage trades, bridges and big transfers.
+Trading paused · hold to override
+PROPOSAL 4 · ORACLE APPS
+Apps trigger circuit breakers
+What it is
+Some apps may be fine, Lido does not report
+positions until finality restored
+Pause lending and liquidations when prices go stale or
+finality is lost
+Geo-split multisigs may be problematic
+Why it helps
+Apps like Aave can accumulate bad debt
+TAKEAWAY
+Ethereum gets weird when the
+internet breaks
+We don't truly know what a world with credible threats to the internet will look like
+for defi, but let's prepare for the worst
+
+## Source material · Supplementary retranscription with uncertainty markers
+Source: assets/future-threats-retranscript.txt
+
+# Future Threats — retranscription of C7651
+
+
+
+Source: https://drive.google.com/file/d/18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL/view
+
+
+
+New local speech-recognition pass using Whisper large-v3-turbo, 26 November 2026. Timestamps are relative to the recording. This is a machine transcript, not a manually verified verbatim transcript. Uncertain or garbled segments are explicitly marked; text inside those markers is raw recognition output, not a corrected quotation. Other errors may remain. Original raw TXT, JSON and SRT outputs are retained alongside this file.
+
+
+
+00:00:00  Alright.
+
+00:00:10  Okay.
+
+00:00:12  Okay, yeah.
+
+00:00:14  [Unclear — automatic recognition: So you, you've loved a bunch of people,]
+
+00:00:17  had a nice round table to discuss some future threats.
+
+00:00:20  We discussed a few potential options,
+
+00:00:24  [Unclear — automatic recognition: such as agents going to be locked,]
+
+00:00:27  [Unclear — automatic recognition: and we thought about myself and decided to go with one that's a little...]
+
+00:00:32  [Unclear — automatic recognition: I decided to go with something that affected even that well.]
+
+00:00:39  [Unclear — automatic recognition: Let me stop the stage.]
+
+00:00:45  Okay, yeah, so imagine we're in a future world,
+
+00:00:49  there's like, you know, a moon L2, a Mars L2,
+
+00:00:52  [Unclear — automatic recognition: they're attacking every node.]
+
+00:00:54  [Unclear — automatic recognition: We have like a hundred billion line, five voted Ethereum clients,]
+
+00:00:58  [Unclear — automatic recognition: and suddenly there's a, a fall of the internet.]
+
+00:01:02  And for an unknown amount of time,
+
+00:01:05  [Unclear — automatic recognition: the actual waiternet itself is going to be partitioned.]
+
+00:01:09  And so it's a very bleak 2027.
+
+00:01:14  Alright, so just, uh, very bare bones of Ethereum, uh, consensus,
+
+00:01:19  more or less, you need two or three, two-thirds of the stake,
+
+00:01:23  otherwise, you're not going to form fineality,
+
+00:01:26  and you'll start, uh, um,
+
+00:01:29  you'll, you'll basically just,
+
+00:01:31  [Unclear — automatic recognition: not really anywhere, you'll start penalizing]
+
+00:01:34  parts of the stake that aren't in your island,
+
+00:01:37  [Unclear — automatic recognition: and eventually penalize it to the point where you can't form consensus,]
+
+00:01:40  and then, it might be a consensus break.
+
+00:01:42  Um, and they, based on how long this is,
+
+00:01:47  this might be a, uh, recoverable or not recoverable consensus break.
+
+00:01:51  [Unclear — automatic recognition: And, uh, so we, we thought of some prep models in this circumstance]
+
+00:01:57  where we have, uh, we, uh, split internet,
+
+00:02:01  and obviously, we discussed that this would have repercussions
+
+00:02:04  for much broader forms of infrastructure,
+
+00:02:07  where we thought, hey, the Ethereum network actually might be something
+
+00:02:11  [Unclear — automatic recognition: that you really do not rely on as a decentralized network in such a circumstance.]
+
+00:02:16  [Unclear — automatic recognition: Um, so there's plastic replay packs, I mean, this is not unique to any kind of fork.]
+
+00:02:21  Uh, the only things that you might have, uh, forks that are quite long-lived here,
+
+00:02:26  and, uh, depending on what kind of transactions you make,
+
+00:02:29  uh, they could then be replayed,
+
+00:02:31  [Unclear — automatic recognition: if it turns out that you're, you know, your entire island]
+
+00:02:34  [Unclear — automatic recognition: with the internet up for a while.]
+
+00:02:37  Um, definitely one thing is that the Oracle model breaks down,
+
+00:02:41  the internet is partitioned.
+
+00:02:43  Um, a lot of, a lot of the, the way we consider assets on Ethereum
+
+00:02:50  is the idea that there's one price.
+
+00:02:53  Um, so, there, you know,
+
+00:02:55  there, if you consider Oracles, I mean,
+
+00:02:58  you can do various things to try and be less susceptible to Oracle manipulation,
+
+00:03:03  [Unclear — automatic recognition: but you might have to put them at the pause.]
+
+00:03:06  Um, you might have to figure out how to do that.
+
+00:03:09  Um, so, if you're in a world where this is a credible threat,
+
+00:03:14  [Unclear — automatic recognition: uh, one of the things we came up with is that it would be good to have some super no's.]
+
+00:03:19  [Unclear — automatic recognition: So, particularly, like, what would the super no's be, uh, focused on?]
+
+00:03:25  Well, if, it really depends what kind of model you have,
+
+00:03:29  [Unclear — automatic recognition: on how the internet still would happen.]
+
+00:03:31  Um, but say you really think that it would be regional,
+
+00:03:35  and that's, for whatever reason, intentional, an attack, uh, you have,
+
+00:03:42  [Unclear — automatic recognition: um, you might want to plan, um, a per-week super no that uses some backup technology,]
+
+00:03:48  [Unclear — automatic recognition: perhaps an EF once launched a satellite.]
+
+00:03:51  Um, and the idea is that there would be some degraded states,
+
+00:03:58  um, maybe at least some consensus state, um,
+
+00:04:04  um, running on lower throughput, or, or what have you,
+
+00:04:08  based on, on the circumstances.
+
+00:04:13  Um, another thing is that this becomes a,
+
+00:04:16  a harsh reality that the internet fundamentally breaks.
+
+00:04:19  Uh, we might consider regional L2s.
+
+00:04:22  Um, you know, we, I joked in this example,
+
+00:04:26  [Unclear — automatic recognition: we have a Rumen L2, Lamar L2.]
+
+00:04:28  Both, you know, we're, in, in those cases, um,
+
+00:04:32  [Unclear — automatic recognition: those aren't cases where we're so isolated]
+
+00:04:36  [Unclear — automatic recognition: that it, it, it wouldn't really make sense]
+
+00:04:38  [Unclear — automatic recognition: to have, like, consensus and knowledge.]
+
+00:04:41  This is kind of a sad reality where,
+
+00:04:43  kind of, not the point of crypto to, to do this,
+
+00:04:47  but, um, it could be practical in a case where
+
+00:04:49  [Unclear — automatic recognition: the internet is truly pragmatic.]
+
+00:04:53  Um, I think, like, there would be basic concerns,
+
+00:04:55  um, the basic consumer protections, uh, wallets,
+
+00:04:58  [Unclear — automatic recognition: if this was a, an outage that could be]
+
+00:05:01  [Unclear — automatic recognition: discovered for a while, it would show the,]
+
+00:05:04  [Unclear — automatic recognition: the tech finality issues.]
+
+00:05:05  I mean, a very basic thing is,
+
+00:05:06  if you can't suddenly, um, hit your RPC,
+
+00:05:10  and, well, your wallet's definitely not going to let you trade.
+
+00:05:12  But, if, if, if you are, and there's some sort of finality issues,
+
+00:05:16  it probably should discourage major actions.
+
+00:05:18  And, uh, yeah, this might be proactive management for apps.
+
+00:05:28  [Unclear — automatic recognition: Um, so we have Jocelyn from updating, he was saying that, yeah,]
+
+00:05:33  for them, they would want to, uh, pause in such a scenario,
+
+00:05:36  [Unclear — automatic recognition: or they might accumulate that debt.]
+
+00:05:38  If there's an interesting thing, if you truly have a network split,
+
+00:05:41  [Unclear — automatic recognition: you might have a multi-state that can connect to each other.]
+
+00:05:45  So, you have an interesting, uh, yeah, you, if you're really prepared for such a scenario,
+
+00:05:52  you have an interesting idea of, like, do you, you actually prepare for a course where you can pause independently in every region,
+
+00:06:02  [Unclear — automatic recognition: where you might have, um, different, you know, or splits that might have, um, the majority of bits,]
+
+00:06:10  [Unclear — automatic recognition: it gets interesting to me, sure.]
+
+00:06:12  [Unclear — automatic recognition: Um, yeah, I mean, the takeaway is that if you're, if you're very weird,]
+
+00:06:17  [Unclear — automatic recognition: when money broke, uh, and it would really require some credible threat modeling,]
+
+00:06:23  [Unclear — automatic recognition: um, things to prepare in general, again, breaking with Ethereum.]
+
+00:06:27  But, uh, yeah, I mean, I think a lot of current, a lot of scary threats that we consider future threats are happening right now.
+
+00:06:36  [Unclear — automatic recognition: So, and if you want to hook something that hopefully really is a future threat,]
+
+00:06:40  something that we might have to prepare for worse down the line.
+
+00:06:44  Thank you.
+
+00:06:46  Thank you.
+
+00:06:47  That was a presentation.
+
+00:06:53  Great.
+
+00:06:54  I love this.
+
+00:06:55  [Unclear — automatic recognition: Uh, I think next up, we can do, uh, the former PC table.]
+
+00:06:59  [Unclear — automatic recognition: They should already have, what?]
+
+00:07:01  [Unclear — automatic recognition: And we can do next, uh, the offset powers, okay?]
+
+00:07:05  [Unclear — automatic recognition: Offset powers?]
+
+00:07:06  [Unclear — automatic recognition: Offset powers?]
+
+00:07:07  Yes.
+
+00:07:08  [Unclear — automatic recognition: No, we can do that.]
+
+00:07:09  [Unclear — automatic recognition: No, we can do that.]
+
+00:07:10  [Unclear — automatic recognition: No, we can do that.]

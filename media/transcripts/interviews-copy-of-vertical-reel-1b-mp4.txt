@@ -1,12 +1,16 @@
-[00:00:00.000 --> 00:00:05.080] It does seem like there's this kind of like we need to pull that we need to rip the band-aid off moment right now in security.
-[00:00:05.440 --> 00:00:16.080] Mostly web 2. We'll see some web 3 hacks, but do you think that we will be past the inflection point of bad security things happening by that 2028?
-[00:00:17.620 --> 00:00:23.500] I hope, yes, but that's because I think the world will be like burned to a crisp if we haven't by then maybe.
-[00:00:24.060 --> 00:00:28.580] But genuinely, like we are seeing a lot of wake-up calls to like, you know, the impact AI has.
-[00:00:28.580 --> 00:00:37.340] Like the analogy I've used is that we've always lived in a world where the Internet's been in a dangerous place and a lot of security vulnerabilities exist that anyone could exploit with an Internet connection.
-[00:00:37.500 --> 00:00:43.160] And crypto's been the most susceptible to that because it's so public and permissionless and the code is open.
-[00:00:44.260 --> 00:00:51.020] So it's like, you know, it's like imagine that, you know, you lock your door at night or maybe you leave it unlocked if you're in a safe neighborhood or you feel like you're a safe neighborhood.
-[00:00:51.060 --> 00:00:55.580] But it turns out anyone can teleport from anywhere in the world into your front door and try to open the lock.
-[00:00:55.580 --> 00:00:57.800] If you haven't locked it properly, they're going to get in.
-[00:00:58.380 --> 00:01:02.880] We've exist, that is the world that crypto has existed in for many years.
-[00:01:03.320 --> 00:01:11.700] But now it's a world where you can also have someone clone a bunch of robots that will go out and try every door simultaneously as soon as they learn something new.
-[00:01:11.900 --> 00:01:15.520] So the impact of that, of that openness is even broader.
+[00:00:00.000 --> 00:00:05.040] It does seem like there's this kind of, like, we need to pull the, we need to rip the band-aid off moment right now in security.
+[00:00:05.420 --> 00:00:16.060] Mostly Web 2. We'll see some Web 3 hacks, but do you think that we will be past the inflection point of bad security things happening by that 2028?
+[00:00:17.360 --> 00:00:23.440] I hope, yes, but that's because I think the world will be, like, burned to a crisp if we haven't by then, maybe.
+[00:00:24.000 --> 00:00:28.540] But genuinely, like, we are seeing a lot of wake-up calls to, like, you know, the impact AI has.
+[00:00:28.540 --> 00:00:33.100] Like, the analogy I've used is that we've always lived in a world where the Internet's been in a dangerous place,
+[00:00:33.160 --> 00:00:37.300] and a lot of security vulnerabilities exist that anyone could exploit with an Internet connection,
+[00:00:37.420 --> 00:00:43.120] and crypto's been the most susceptible to that because it's so public and permissionless, and the code is open.
+[00:00:44.160 --> 00:00:47.340] So it's like, you know, it's like, imagine that, you know, you lock your door at night,
+[00:00:47.680 --> 00:00:50.980] or maybe you leave it unlocked if you're in a safe neighborhood, or you feel like you're in a safe neighborhood,
+[00:00:51.000 --> 00:00:55.540] but it turns out anyone can teleport from anywhere in the world into your front door and try to open the lock.
+[00:00:55.540 --> 00:00:57.760] If you haven't locked it properly, they're going to get in.
+[00:00:58.280 --> 00:01:00.000] We've existed, that is the world
+[00:01:00.000 --> 00:01:05.040] that crypto has existed in for many years but now it's a world where you can
+[00:01:05.040 --> 00:01:08.120] also have someone clone a bunch of robots that will go out and try every
+[00:01:08.120 --> 00:01:13.500] door simultaneously as soon as they learn something new so the the impact of
+[00:01:13.500 --> 00:01:15.750] that of that openness is even broader

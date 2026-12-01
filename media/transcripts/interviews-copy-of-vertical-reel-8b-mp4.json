@@ -6,84 +6,145 @@
     "bytes": 615444134,
     "url": "https://drive.google.com/file/d/1PqfWc05tKmS09XnNVQ9_SiUE_66bplPz/view?usp=drivesdk"
   },
-  "audioFormat": "Drive playback format 140 (AAC)",
-  "durationSeconds": 80.480363,
-  "model": "whisper.cpp large-v3-turbo",
+  "audioFormat": "Local original recording",
+  "durationSeconds": 80.416667,
+  "model": "ggml-large-v3-turbo.bin",
+  "engine": "whisper.cpp",
   "language": "en",
   "automaticTranscript": true,
   "complete": true,
   "chunks": [
     {
       "startSeconds": 0,
-      "endSeconds": 80.480363,
-      "segments": 13
+      "endSeconds": 60,
+      "segments": 14
+    },
+    {
+      "startSeconds": 60,
+      "endSeconds": 80.416667,
+      "segments": 10
     }
   ],
   "segments": [
     {
       "startMs": 0,
-      "endMs": 6500,
+      "endMs": 6460,
       "text": "Okay, you said that the OPSEC table was one of the last to fill, but any other like meta"
     },
     {
-      "startMs": 6500,
-      "endMs": 13120,
-      "text": "observations of the Ethereum forward security? Everybody knows that this is worth working on,"
+      "startMs": 6460,
+      "endMs": 9660,
+      "text": "observations of the Ethereum forward security?"
+    },
+    {
+      "startMs": 9920,
+      "endMs": 13100,
+      "text": "Everybody knows that this is worth working on."
     },
     {
       "startMs": 13220,
-      "endMs": 18100,
-      "text": "like everybody is committed to contribute their best because they know that, hey, everything is"
+      "endMs": 17860,
+      "text": "Like everybody is committed to contribute their best because they know that, hey, everything"
     },
     {
-      "startMs": 18100,
-      "endMs": 24680,
-      "text": "downstream of security. My joke today, my opening joke was, I want to put an ERC to rename crops"
+      "startMs": 17860,
+      "endMs": 19080,
+      "text": "is downstream of security."
     },
     {
-      "startMs": 24680,
-      "endMs": 32960,
-      "text": "to scrop because S is in the front, front load security because, you know, censorship resistant,"
+      "startMs": 19600,
+      "endMs": 26420,
+      "text": "My joke today, my opening joke was, I want to put an ERC to rename crops to scrop because"
     },
     {
-      "startMs": 33100,
-      "endMs": 38520,
-      "text": "open source, private is all nice. But security has got to come from it. But if it's not secure,"
+      "startMs": 26420,
+      "endMs": 28000,
+      "text": "S is in the front."
     },
     {
-      "startMs": 38940,
-      "endMs": 44300,
-      "text": "everything is downstream of security and everybody is committed to kind of working on this and"
+      "startMs": 28140,
+      "endMs": 28400,
+      "text": "Okay."
     },
     {
-      "startMs": 44300,
-      "endMs": 50140,
-      "text": "building this together because, yeah, we better, like the threats that are coming to our industry"
+      "startMs": 28400,
+      "endMs": 35660,
+      "text": "Front load security because, you know, censorship resistant, open source, private is all nice."
     },
     {
-      "startMs": 50140,
-      "endMs": 56920,
-      "text": "and to beyond our industry, like to Web2, like with AI, it's really sophisticated and there's high"
+      "startMs": 36100,
+      "endMs": 37060,
+      "text": "But security has got to come from it."
     },
     {
-      "startMs": 56920,
-      "endMs": 63620,
-      "text": "leverage available for people to attack with very low resources. You know, you with an obliterated"
+      "startMs": 37060,
+      "endMs": 42740,
+      "text": "But if it's not secure, everything is downstream of security and everybody is committed to kind"
     },
     {
-      "startMs": 63620,
-      "endMs": 68740,
-      "text": "model and a little bit of Mac minis can stitch up very sophisticated attacks. That's crazy. And we"
+      "startMs": 42740,
+      "endMs": 47120,
+      "text": "of working on this and building this together because, yeah, we better."
     },
     {
-      "startMs": 68740,
-      "endMs": 74880,
-      "text": "need to make sure that we have all our best minds working on this. We hosted a CTF at DevCon and the"
+      "startMs": 47360,
+      "endMs": 53120,
+      "text": "Like the threats that are coming to our industry and to beyond our industry, like to web 2, like"
     },
     {
-      "startMs": 74880,
-      "endMs": 80260,
-      "text": "winner was using his phone. Winner and third place was using their phone, kind of CTF. Imagine that. Yeah."
+      "startMs": 53120,
+      "endMs": 60000,
+      "text": "with AI, it's really sophisticated and there's high leverage available for people to attack"
+    },
+    {
+      "startMs": 60000,
+      "endMs": 62100,
+      "text": "with very low resources, you know?"
+    },
+    {
+      "startMs": 62100,
+      "endMs": 64040,
+      "text": "You with an obliterated model"
+    },
+    {
+      "startMs": 64040,
+      "endMs": 66380,
+      "text": "and a little bit of Mac minis can stitch up"
+    },
+    {
+      "startMs": 66380,
+      "endMs": 68440,
+      "text": "very sophisticated attacks, that's crazy."
+    },
+    {
+      "startMs": 68440,
+      "endMs": 69940,
+      "text": "And we need to make sure"
+    },
+    {
+      "startMs": 69940,
+      "endMs": 72240,
+      "text": "that we have all our best minds working on this."
+    },
+    {
+      "startMs": 72240,
+      "endMs": 74140,
+      "text": "- We hosted a CTF at DevCon"
+    },
+    {
+      "startMs": 74140,
+      "endMs": 76760,
+      "text": "and the winner was using his phone."
+    },
+    {
+      "startMs": 76760,
+      "endMs": 78920,
+      "text": "Winner and third place was using their phone,"
+    },
+    {
+      "startMs": 78920,
+      "endMs": 80400,
+      "text": "kind of CTF, imagine that, yeah."
     }
   ]
 }

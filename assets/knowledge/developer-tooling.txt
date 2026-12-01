@@ -1,0 +1,334 @@
+# Security Developer Tooling
+Ethereum Forward Defense Summit · complete table knowledge dump
+
+## How to read this material
+The current page, original recording transcript, historical synthesis, working notes, and later follow-ups are kept separate below. Automatic transcripts and OCR can contain errors. Proposed work is not completed work. Later readbacks can supersede earlier uncertainties. Binary videos and PDFs are represented by their links and available extracted text. Local asset paths are relative to the website listed above.
+
+## Complete current page and recording metadata
+
+```json
+{
+  "table": {
+    "slug": "developer-tooling",
+    "name": "Security Developer Tooling",
+    "short": "Know your state.",
+    "color": "blue",
+    "symbol": "⌘",
+    "tagline": "You cannot protect what you cannot see.",
+    "status": "An inventory to investigate",
+    "intro": "A live map of what a protocol has deployed, what it depends on, and where a new incident could reach.",
+    "problem": "A few familiar contract addresses are not a complete picture of a deployed system. During an incident, teams need a reliable answer to “Are we affected?”",
+    "proposals": [
+      [
+        "Start with what is known",
+        "Use known contracts, tokens, and treasuries as starting points. Follow deployers, factories, proxies, and their relationships."
+      ],
+      [
+        "Map behavior and dependencies",
+        "Inspect deployed behavior, maintain an on-chain inventory, and connect the estate to a severity-ranked threat model."
+      ],
+      [
+        "Make the map useful in an incident",
+        "Expose evidence, freshness, and unresolved relationships so responders can distinguish a confirmed dependency from a guess."
+      ]
+    ],
+    "nextSteps": [
+      "Compare existing inventory tools against a manually reconciled deployment inventory for one chain and three volunteer protocols.",
+      "Record missed assets, false ownership links, stale relationships, and the time needed to answer one incident question.",
+      "Build only a demonstrated gap, such as exportable discovery with provenance or protocol-specific recovery context.",
+      "Continue if at least two teams identify a consequential unmet need and the prototype improves an incident exercise."
+    ],
+    "caveats": [
+      "Ownership and interaction are different. Discovery must account for indirect dependencies and upgrades.",
+      "The source notes overlap with Forta Risk’s advertised capabilities. Those descriptions were not independently tested.",
+      "A graph alone does not establish complete coverage. Maintaining the inventory must cost less than the uncertainty it removes."
+    ],
+    "sourceNote": "Presentation C7650 · 00:30–03:40. Continuation steps are source-document recommendations, not presenter commitments.",
+    "sources": [
+      {
+        "label": "Summaries & recommendations",
+        "href": "https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing"
+      }
+    ],
+    "presentationDetail": {
+      "recording": "C7650",
+      "chapters": [
+        {
+          "start": 30,
+          "title": "Know your state",
+          "body": "The presentation asks for a live map of a protocol's on-chain estate, its dependencies, and the threats attached to them. The problem is operational: teams can know a few familiar addresses without knowing everything they have deployed."
+        },
+        {
+          "start": 73,
+          "title": "Discover dependencies before an incident",
+          "body": "The speaker describes teams tracing connected protocols reactively after an exploit. An up-to-date inventory would let responders investigate exposure before an incident and answer whether a new exploit affects their protocol."
+        },
+        {
+          "start": 104,
+          "title": "Start with addresses, then discover the rest",
+          "body": "Seed discovery with known contracts, tokens, treasuries, and Safes. Read the live chain and follow deployers, factories, and proxies to find contracts missing from the original list. AI orchestration is proposed as an aid to that discovery."
+        },
+        {
+          "start": 174,
+          "title": "Turn the inventory into a threat model",
+          "body": "Inspect what the discovered contracts do, connect their dependencies, and produce a threat model ranked by severity. Include both what the protocol relies on and what relies on it. The intended outputs are a maintained inventory and an actionable account of exposure."
+        }
+      ],
+      "outcomes": [
+        "The table presented a discovery workflow with two outputs: an on-chain inventory and a severity-ranked threat model.",
+        "The recording describes a proposal. It does not demonstrate a complete discovery tool or establish its accuracy.",
+        "The practical handoff is an incident question: can a team use the map to identify which assets and dependencies are affected? The comparative pilot below is suggested continuation work."
+      ]
+    }
+  },
+  "overview": {
+    "slug": "developer-tooling",
+    "lead": "@AugmentedMode, Blockaid",
+    "summary": "Know the whole deployment, not just a few contract addresses.",
+    "points": [
+      "Start from known contracts, tokens, and treasuries.",
+      "Follow deployers, factories, and proxies to find the rest.",
+      "Map dependencies and rank threats.",
+      "Answer “Are we affected?” quickly during an incident."
+    ],
+    "next": "Compare existing tools on three protocols. Build only what is missing."
+  },
+  "presentation": {
+    "media": {
+      "title": "Security Developer Tooling",
+      "filename": "presentation-developer-tooling.mp4",
+      "src": "assets/media/full/presentations/C7650.mp4",
+      "poster": "assets/media/full/presentations/C7650-poster.jpg",
+      "preview": "assets/media/full/presentations/C7650-preview.mp4",
+      "captions": "assets/media/full/presentations/C7650.vtt",
+      "sourceUrl": "https://drive.google.com/file/d/1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg/view",
+      "description": "A live deployment inventory helps teams see their dependencies and answer whether an incident affects them.",
+      "kind": "clip",
+      "fullRecording": true,
+      "transcript": "assets/media/full/presentations/C7650.txt"
+    },
+    "takeaway": "Know your state.",
+    "summary": "A live deployment inventory helps teams see their dependencies and answer whether an incident affects them.",
+    "archivedHighlight": {
+      "title": "Security Developer Tooling",
+      "filename": "presentation-developer-tooling.mp4",
+      "src": "assets/media/presentation-developer-tooling.mp4",
+      "poster": "assets/media/presentation-developer-tooling-poster.jpg",
+      "preview": "assets/media/presentation-developer-tooling-preview.mp4",
+      "captions": "assets/media/presentation-developer-tooling.vtt",
+      "sourceUrl": "https://drive.google.com/file/d/1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg/view",
+      "excerpt": "00:30–00:55",
+      "description": "A 25-second presentation highlight. A live deployment inventory helps teams see their dependencies and answer whether an incident affects them."
+    }
+  },
+  "recording": {
+    "group": "presentations",
+    "id": "1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg",
+    "name": "Copy of C7650.MP4",
+    "bytes": {
+      "video": 10408486,
+      "poster": 101218,
+      "preview": 305007
+    },
+    "url": "https://drive.google.com/file/d/1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg/view?usp=drivesdk",
+    "source_id": "1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg",
+    "outputs": {
+      "video": "assets/media/full/presentations/C7650.mp4",
+      "poster": "assets/media/full/presentations/C7650-poster.jpg",
+      "preview": "assets/media/full/presentations/C7650-preview.mp4"
+    },
+    "start": 0,
+    "duration": 230.4,
+    "fingerprint": "1a18084ad32fb80ac49a7f3448f086635e7a80bef8496484afcb0d93ee09c61f",
+    "filename": "Copy of C7650.MP4",
+    "status": "ready",
+    "sha256": {
+      "video": "16da7c675966d3898d3f741436a1b110aad89d4451a48250129a4fbda5d0b801",
+      "poster": "12328aeae43f0700146ce8d1c64182e23435eb3003fdc8ce61b09b2257863238",
+      "preview": "24eb8928e8d76dc2c18744fecce3dad41016d2c1c1a60c0e91bedb50b7261ec8"
+    },
+    "source_has_audio": true,
+    "captions": "assets/media/full/presentations/C7650.vtt",
+    "transcript": "assets/media/full/presentations/C7650.txt",
+    "assignment": "Assigned presentation"
+  },
+  "originalFileCheck": {
+    "code": "C7650",
+    "sourceId": "1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg",
+    "bytes": 3020102647,
+    "expectedBytes": 3020102647,
+    "durationSeconds": 230.4,
+    "existingTranscriptDurationSeconds": 230.45805,
+    "hasAudio": true,
+    "status": "matched"
+  },
+  "transcript": {
+    "source": {
+      "group": "presentations",
+      "id": "1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg",
+      "name": "Copy of C7650.MP4",
+      "bytes": 3020102647,
+      "url": "https://drive.google.com/file/d/1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg/view?usp=drivesdk"
+    },
+    "durationSeconds": 230.4,
+    "engine": "whisper.cpp",
+    "model": "ggml-large-v3-turbo.bin",
+    "language": "en",
+    "automaticTranscript": true,
+    "complete": true
+  },
+  "relatedInterviews": [
+    {
+      "reel": "4",
+      "id": "1PDQmE-dL8FTXp4u80vUplFbRvLSCbenk",
+      "placement": "next",
+      "table": "developer-tooling",
+      "speaker": "Jacob · Blockaid",
+      "topic": "A deliberately hot take",
+      "quote": "Security by obfuscation is back.",
+      "start": 27.2,
+      "end": 31.8,
+      "context": "Jacob questions openness in an era of AI scanning, then discusses agents and on-chain monitoring. This is his view.",
+      "source": {
+        "group": "interviews",
+        "id": "1PDQmE-dL8FTXp4u80vUplFbRvLSCbenk",
+        "name": "Copy of Vertical reel 4.mp4",
+        "bytes": 596174309,
+        "url": "https://drive.google.com/file/d/1PDQmE-dL8FTXp4u80vUplFbRvLSCbenk/view?usp=drivesdk"
+      },
+      "recording": {
+        "source_id": "1PDQmE-dL8FTXp4u80vUplFbRvLSCbenk",
+        "group": "interviews",
+        "filename": "Copy of Vertical reel 4.mp4",
+        "outputs": {
+          "video": "assets/media/full/interviews/Vertical-reel-4.mp4",
+          "poster": "assets/media/full/interviews/Vertical-reel-4-poster.jpg",
+          "preview": "assets/media/full/interviews/Vertical-reel-4-preview.mp4"
+        },
+        "start": 0,
+        "duration": 78.125,
+        "source_has_audio": true,
+        "fingerprint": "86b6b7d26b2824fb11d480cb775f1f7d63c2eac76004390d75e94311c6b29992",
+        "status": "ready",
+        "sha256": {
+          "video": "624a09441421c990041b65cd21671903614ae52ef65fa70682d8cb751323f321",
+          "poster": "1612e2cc864566b8961ad6e85af7f6c7e8ecc3b8741712f1b27c21f6fb81dc8a",
+          "preview": "0c55a7b29deb40031c33f75f30e795d461497c65684a75eb2044ea81bc7dcb67"
+        },
+        "bytes": {
+          "video": 6444178,
+          "poster": 43663,
+          "preview": 594679
+        },
+        "captions": "assets/media/full/interviews/Vertical-reel-4.vtt",
+        "transcript": "assets/media/full/interviews/Vertical-reel-4.txt",
+        "originalSha256": "3a8459c9b93656fc7f3c5873b810b036c889352608b4c2972b694c92e263918f",
+        "localSource": {
+          "archive": "Interviews-20261201T143640Z-1-004.zip",
+          "member": "Interviews/Vertical reel 4.mp4",
+          "bytes": 596174309
+        },
+        "transcriptEngine": "whisper.cpp",
+        "transcriptModel": "ggml-large-v3-turbo.bin",
+        "posterAt": 27.7
+      },
+      "durationSeconds": 78.125,
+      "automaticTranscript": true
+    }
+  ]
+}
+```
+
+## Full timestamped recording transcript · C7650
+Automatic transcript, preserved without truncation. 
+
+[00:00:00.000 --> 00:00:29.980] Thank you.
+[00:00:30.000 --> 00:00:48.280] Hi everyone, my name is Jacob, I'm from the Wauke team, and our table is the security developer
+[00:00:48.280 --> 00:00:49.280] tooling.
+[00:00:49.280 --> 00:00:51.640] Our topic today is going to be know your state.
+[00:00:51.640 --> 00:00:57.680] I wish you could see the slides, but it's complicated, so, oh we can, let's go.
+[00:00:57.680 --> 00:01:00.000] Yeah, a live map of what you
+[00:01:00.000 --> 00:01:07.200] own what you would depend on and what you want to know that goes wrong before it does so this is
+[00:01:07.200 --> 00:01:14.000] the team a little little picture it's a must for an act like this and let's get into the problem
+[00:01:14.560 --> 00:01:21.920] so teams lack a clear ultimate view of their own chain of states and so ideally they don't find
+[00:01:21.920 --> 00:01:28.320] what's risky as well what's the risk of exposure until after the incident right for example with
+[00:01:28.320 --> 00:01:34.080] the capital the team has actually traced the connected protocols their dependencies reactively
+[00:01:34.080 --> 00:01:40.000] after the incident and the idea here is to be able to understand your arm chain of state and
+[00:01:40.000 --> 00:01:48.960] their dependencies and the threats alongside that before something goes wrong so what's the idea here
+[00:01:48.960 --> 00:01:56.000] the goal is to start with a few known addresses our team here has talked to many teams in space and
+[00:01:56.000 --> 00:02:00.000] sometimes they're aware of a few of the contracts that they have on chain
+[00:02:00.000 --> 00:02:02.900] they don't actually know their entire on-chain state.
+[00:02:02.900 --> 00:02:06.460] So the goal here is to use AI orchestration,
+[00:02:06.460 --> 00:02:10.920] basically to feed through a few known addresses,
+[00:02:10.920 --> 00:02:13.960] use AI-driven discovery, and then map their entire
+[00:02:13.960 --> 00:02:17.840] on-chain state and from their threat model.
+[00:02:17.840 --> 00:02:21.840] Two things here, one, to be able to prevent
+[00:02:21.840 --> 00:02:23.820] and understand what can actually go wrong,
+[00:02:23.820 --> 00:02:25.700] and then two, to actually be able to respond
+[00:02:25.700 --> 00:02:27.660] when something does great.
+[00:02:27.660 --> 00:02:29.680] I'll go quickly, since I know we're out of time,
+[00:02:29.680 --> 00:02:33.160] but basically, how it works is start with a few addresses
+[00:02:33.160 --> 00:02:34.820] and end with a threat model.
+[00:02:34.820 --> 00:02:38.280] So start with a few known contracts, tokens,
+[00:02:38.280 --> 00:02:41.040] treasuries, saves, maybe, with your deployer.
+[00:02:41.040 --> 00:02:44.280] From there, you can actually go ahead and read the live chain,
+[00:02:45.480 --> 00:02:48.140] read the live chain, all the deployers, factories,
+[00:02:48.140 --> 00:02:52.060] and any proxies to find contracts that nobody has listed.
+[00:02:52.060 --> 00:02:55.500] From there, you can actually read the contracts or programs
+[00:02:55.500 --> 00:02:58.500] and understand exactly what it does on-chain,
+[00:02:58.500 --> 00:03:00.000] and cause of greater events.
+[00:03:00.000 --> 00:03:06.000] and then actually understand the dependencies and then end up with the threat model.
+[00:03:06.000 --> 00:03:10.000] And so, yeah, basically the idea is your protocol is bigger than just your repo.
+[00:03:10.000 --> 00:03:16.000] You need to understand everything that it relies on and who relies on you.
+[00:03:16.000 --> 00:03:25.000] And then lastly, you end with the second output being your threat model broken down by severity.
+[00:03:25.000 --> 00:03:33.000] Yeah, so the idea basically is you can now leverage AI and to be able to understand your on-chain estate
+[00:03:33.000 --> 00:03:39.000] and know before, when an exploit does happen, are you impacted?
+[00:03:39.000 --> 00:03:40.000] Does that actually impact you?
+[00:03:40.000 --> 00:03:43.000] Know your on-chain estate and be able to lift up.
+[00:03:43.000 --> 00:03:45.000] Thanks, everyone.
+
+## Full related interview transcript · reel 4 · A deliberately hot take
+Speaker: Jacob · Blockaid
+Context: Jacob questions openness in an era of AI scanning, then discusses agents and on-chain monitoring. This is his view.
+This is a separate interview, not a table consensus or commitment. Automatic transcript, preserved without truncation.
+
+[00:00:00.000 --> 00:00:02.960] What's up? I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit.
+[00:00:03.120 --> 00:00:06.260] I got Jacob from Blockade. So, what are you guys discovering inside here?
+[00:00:06.360 --> 00:00:08.360] What table were you sitting at? What did you guys come up with?
+[00:00:08.480 --> 00:00:10.600] Yeah, we're at the Security Developer Tooling.
+[00:00:11.100 --> 00:00:18.540] We're having some pretty good discussions about how we can use AI to keep organizations safer
+[00:00:18.540 --> 00:00:22.880] by understanding their on-chain estates. And so far, some good talks.
+[00:00:23.100 --> 00:00:27.200] Awesome. And hot takes on security, AI, anything open-ended?
+[00:00:27.200 --> 00:00:31.760] Yeah, I would say my hot take is security by obfuscation is back.
+[00:00:32.040 --> 00:00:37.520] You know, I think nowadays everything is open-source, and we appreciated that because you were able
+[00:00:37.520 --> 00:00:42.720] to find vulnerabilities. However, nowadays with AI constantly scanning open-source repos,
+[00:00:42.820 --> 00:00:47.100] it's a little bit scary. So, maybe Ledger being closed-source isn't the worst thing anymore.
+[00:00:47.580 --> 00:00:53.820] Wow. Okay. Wow. There's a good hot take. Okay. And Blockade, basically, you're scanning things
+[00:00:53.820 --> 00:00:59.140] and giving people warnings. How much of that is AI and how much of that is like deterministic systems
+[00:00:59.140 --> 00:01:00.000] versus non-deterministic?
+[00:01:00.000 --> 00:01:01.340] like, what does that even look like?
+[00:01:01.380 --> 00:01:03.840] Yeah, I mean, in production, it's very much rule-based,
+[00:01:03.940 --> 00:01:05.980] and then, of course, more traditional machine learning.
+[00:01:06.640 --> 00:01:10.400] However, agents are incredibly powerful at reading on-chain,
+[00:01:10.560 --> 00:01:15.740] and so I think there's many, many more security infrastructure
+[00:01:15.740 --> 00:01:18.080] to come built off agents, yeah.
+
+## Source material · Historical synthesis excerpt · 26 November 2026
+Source: https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing
+Context: This is earlier source analysis. The current page and later source readbacks can supersede its uncertainties. Recommendations are not commitments.
+
+Security Developer Tooling
+Focus: Know Your State — live on-chain inventory and dependencies.
+Source: C7650, 00:30–03:40.
+Presented idea: Teams may know a few contract addresses without understanding their full deployed estate. Start from known contracts, tokens and treasuries; follow deployers, factories and proxies; inspect deployed behavior; map dependencies; and produce a severity-ranked threat model. The intended outcomes are prevention and faster answers to “Are we affected?” during an incident.
+Assessment: A strong user problem with an understandable output. The useful product is a maintained, evidence-backed inventory that helps a responder make a decision. Discovery must distinguish ownership from mere interaction, account for upgrades and indirect dependencies, and expose uncertainty rather than imply complete coverage.
+Current context: Forta Risk advertises live dependency graphs, ownership attribution, exposure analysis, monitoring, and API access. That is substantial overlap with the presentation. These are vendor descriptions, not independently tested capabilities. The recommendation is therefore to test an open, exportable inventory or protocol-specific discovery gap before building a general dashboard.
+
+## Source material · Suggested pilot from the historical synthesis
+Source: https://docs.google.com/document/d/1--ndbqCy7cA1Uy6u3Iia-pY16i61xKfRmnJJDzz-XSg/edit?usp=sharing
+Context: Source analysis, not an agreed table deliverable.
+
+Conditional pilot: Know Your State
+User: protocol operators and incident responders. Start with one chain and three volunteer protocols. Compare existing inventory and dependency tools with a manually reconciled deployment inventory. Record missed assets, incorrect ownership links, stale relationships and time required to answer one concrete incident question.
+Build only the demonstrated gap: for example, evidence-linked discovery from deployers and proxies, an exportable inventory, or ownership and recovery context needed by responders. The minimum output is an address list and dependency graph with provenance, freshness and unresolved relationships.
+Proposed continuation gate: at least two teams identify a consequential gap existing tools do not solve and confirm the prototype improves an incident exercise. Stop a standalone product build if an integration or configuration of existing tooling delivers the same result. A graph is useful only if maintaining it costs less than the uncertainty it removes.

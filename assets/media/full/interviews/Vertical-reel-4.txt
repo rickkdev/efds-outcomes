@@ -1,0 +1,20 @@
+[00:00:00.000 --> 00:00:02.960] What's up? I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit.
+[00:00:03.120 --> 00:00:06.260] I got Jacob from Blockade. So, what are you guys discovering inside here?
+[00:00:06.360 --> 00:00:08.360] What table were you sitting at? What did you guys come up with?
+[00:00:08.480 --> 00:00:10.600] Yeah, we're at the Security Developer Tooling.
+[00:00:11.100 --> 00:00:18.540] We're having some pretty good discussions about how we can use AI to keep organizations safer
+[00:00:18.540 --> 00:00:22.880] by understanding their on-chain estates. And so far, some good talks.
+[00:00:23.100 --> 00:00:27.200] Awesome. And hot takes on security, AI, anything open-ended?
+[00:00:27.200 --> 00:00:31.760] Yeah, I would say my hot take is security by obfuscation is back.
+[00:00:32.040 --> 00:00:37.520] You know, I think nowadays everything is open-source, and we appreciated that because you were able
+[00:00:37.520 --> 00:00:42.720] to find vulnerabilities. However, nowadays with AI constantly scanning open-source repos,
+[00:00:42.820 --> 00:00:47.100] it's a little bit scary. So, maybe Ledger being closed-source isn't the worst thing anymore.
+[00:00:47.580 --> 00:00:53.820] Wow. Okay. Wow. There's a good hot take. Okay. And Blockade, basically, you're scanning things
+[00:00:53.820 --> 00:00:59.140] and giving people warnings. How much of that is AI and how much of that is like deterministic systems
+[00:00:59.140 --> 00:01:00.000] versus non-deterministic?
+[00:01:00.000 --> 00:01:01.340] like, what does that even look like?
+[00:01:01.380 --> 00:01:03.840] Yeah, I mean, in production, it's very much rule-based,
+[00:01:03.940 --> 00:01:05.980] and then, of course, more traditional machine learning.
+[00:01:06.640 --> 00:01:10.400] However, agents are incredibly powerful at reading on-chain,
+[00:01:10.560 --> 00:01:15.740] and so I think there's many, many more security infrastructure
+[00:01:15.740 --> 00:01:18.080] to come built off agents, yeah.

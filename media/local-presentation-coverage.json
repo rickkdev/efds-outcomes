@@ -1,0 +1,86 @@
+{
+  "expected": 8,
+  "found": 8,
+  "recordings": [
+    {
+      "code": "C7649",
+      "sourceId": "1HBWq58_4AcP_p9Ift6Wtubxs-fGJkJB5",
+      "bytes": 2013449023,
+      "expectedBytes": 2013449023,
+      "durationSeconds": 151.68,
+      "existingTranscriptDurationSeconds": 151.742404,
+      "hasAudio": true,
+      "status": "matched"
+    },
+    {
+      "code": "C7650",
+      "sourceId": "1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg",
+      "bytes": 3020102647,
+      "expectedBytes": 3020102647,
+      "durationSeconds": 230.4,
+      "existingTranscriptDurationSeconds": 230.45805,
+      "hasAudio": true,
+      "status": "matched"
+    },
+    {
+      "code": "C7651",
+      "sourceId": "18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL",
+      "bytes": 5637411789,
+      "expectedBytes": 5637411789,
+      "durationSeconds": 431.04,
+      "existingTranscriptDurationSeconds": 431.101678,
+      "hasAudio": true,
+      "status": "matched"
+    },
+    {
+      "code": "C7652",
+      "sourceId": "1SC2Pje5_deVUgndHYnzb534_94KqAit3",
+      "bytes": 604134907,
+      "expectedBytes": 604134907,
+      "durationSeconds": 45.12,
+      "existingTranscriptDurationSeconds": 45.186032,
+      "hasAudio": true,
+      "status": "matched"
+    },
+    {
+      "code": "C7653",
+      "sourceId": "1aiA2hljE2BUmmJ_Dk7zPSNbWcNi0Z72x",
+      "bytes": 6778287869,
+      "expectedBytes": 6778287869,
+      "durationSeconds": 519.36,
+      "existingTranscriptDurationSeconds": 519.407166,
+      "hasAudio": true,
+      "status": "matched"
+    },
+    {
+      "code": "C7654",
+      "sourceId": "1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj",
+      "bytes": 3691205023,
+      "expectedBytes": 3691205023,
+      "durationSeconds": 282.72,
+      "existingTranscriptDurationSeconds": 282.772608,
+      "hasAudio": true,
+      "status": "matched"
+    },
+    {
+      "code": "C7655",
+      "sourceId": "1tFjRInzBKf1oDy8Ahk2opK0VTcBGfVXy",
+      "bytes": 4630756747,
+      "expectedBytes": 4630756747,
+      "durationSeconds": 354.24,
+      "existingTranscriptDurationSeconds": 354.290068,
+      "hasAudio": true,
+      "status": "matched"
+    },
+    {
+      "code": "C7656",
+      "sourceId": "1mnToZQwKRkGxfZeaEQ7Xew8sRUF7EvSp",
+      "bytes": 6241404537,
+      "expectedBytes": 6241404537,
+      "durationSeconds": 476.16,
+      "existingTranscriptDurationSeconds": 476.21805,
+      "hasAudio": true,
+      "status": "matched"
+    }
+  ]
+}
