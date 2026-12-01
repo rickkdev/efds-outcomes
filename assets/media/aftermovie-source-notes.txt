@@ -1,5 +1,5 @@
-EFDS aftermovie v6. Local voice-led revision.
-60-second picture. 1920x1080, 30 fps. B desktop-window design retained.
+EFDS aftermovie v10. Three source-audio ending corrections.
+66.167-second picture. 1920x1080, 30 fps. B desktop-window design retained.
 
 Original dialogue drives the room montage, interview reveals and proposals. Independent audio/picture timelines provide J-cuts and L-cuts. No synthesized speech.
 The dialogue-only sequence was generated and its fresh transcription reviewed against source records before any picture rendering. Listening was unavailable.
@@ -8,57 +8,57 @@ Music: Faster Does It by Kevin MacLeod (incompetech.com).
 https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100794
 Creative Commons Attribution 4.0.
 https://creativecommons.org/licenses/by/4.0/
-Edited continuous excerpt 00:08.0341–01:08.0341, original tempo. Loudness normalized, faded and ducked under speech. Original synthesized click effects.
+Edited continuous excerpt 00:08.0341–01:14.2008, original tempo. Loudness normalized, faded and ducked under speech. Original synthesized click effects.
 
 Interview and introduction sources. Each excerpt is contiguous original speech; separate cuts are listed separately.
 
-Film 0.40–3.43s · Austin Griffith · Summit introduction
-Original recording 0.00–3.03s
+Film 0.40–3.80s · Austin Griffith · Summit introduction
+Original recording 0.00–3.40s
 https://drive.google.com/file/d/1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk/view
 What's up? I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit.
 
-Film 3.73–10.10s · Michael · Off-chain security · interview
-Original recording 10.40–16.77s
+Film 4.20–10.67s · Michael · Off-chain security · interview
+Original recording 10.40–16.87s
 https://drive.google.com/file/d/17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM/view
 It's going to get worse, and I think that people are going to have to focus a lot on the off-chain infrastructure first.
 
-Film 10.53–14.73s · Griff Green · Key custody · interview
-Original recording 18.88–23.08s
+Film 11.00–15.43s · Griff Green · Key custody · interview
+Original recording 18.88–23.31s
 https://drive.google.com/file/d/1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk/view
 I think the hottest take I can take is that hot keys are a huge mistake.
 
-Film 15.07–18.03s · Griff Green · Vaults · interview
-Original recording 47.08–50.05s
+Film 15.73–24.43s · Griff Green · Vaults · interview
+Original recording 47.08–55.78s
 https://drive.google.com/file/d/1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk/view
-You should put money in a vault or something.
+You should put money in a vault or something. You can still have private keys for access control logic and things, but the private key should not hold value.
 
-Film 18.37–23.30s · Ben · Verity · Formal verification · interview
-Original recording 17.82–22.75s
+Film 25.30–30.30s · Ben · Verity · Formal verification · interview
+Original recording 17.82–22.82s
 https://drive.google.com/file/d/1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi/view
 I would say that there's many lines of defense, but the first line of defense should be at the code level.
 
-Film 23.67–26.63s · Ben · Verity · Formal verification · interview
-Original recording 25.34–28.31s
+Film 30.60–33.63s · Ben · Verity · Formal verification · interview
+Original recording 25.34–28.37s
 https://drive.google.com/file/d/1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi/view
 And formal verification is, to me, the best weapon we have to do that.
 
-Film 27.10–30.63s · Summit participant · AI auditing · interview
-Original recording 35.34–38.87s
+Film 34.03–39.37s · Summit participant · AI auditing · interview
+Original recording 35.34–40.67s
 https://drive.google.com/file/d/1ieqJqN9pfGFzQFAW2TE5X3WFJ1sHlgQ5/view
 It feels like a lot of AI auditing is almost like a DevOps problem, almost.
 
-Film 32.30–38.27s · Summit participant · Account policies · interview
+Film 39.70–45.67s · Summit participant · Account policies · interview
 Original recording 23.36–29.33s
 https://drive.google.com/file/d/1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ/view
 So I think we need frame transactions, but also still more to get account-level spending policies actually implemented on EOAs.
 
-Film 39.90–46.37s · Griff Green · On vault adoption · interview
+Film 46.07–52.53s · Griff Green · On vault adoption · interview
 Original recording 101.30–107.77s
 https://drive.google.com/file/d/1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk/view
 The tech's not the problem. It's user awareness. It's market demand. It's about getting people to actually care.
 
-Film 48.57–58.63s · A voice from the summit · Working together · interview
-Original recording 37.06–47.13s
+Film 54.73–65.00s · A voice from the summit · Working together · interview
+Original recording 37.06–47.33s
 https://drive.google.com/file/d/1PqfWc05tKmS09XnNVQ9_SiUE_66bplPz/view
 But if it's not secure, everything is downstream of security and everybody's committed to kind of working on this and building this together because, yeah, we better.
 
@@ -93,3 +93,5 @@ Unidentified discussion footage is illustrative and is never assigned to a speci
 Model and tools: GPT-6.1-Sol through the Codex harness in T3 Code, Remotion 4.0.548 and FFmpeg.
 Poteto principles: Model the Domain keeps dialogue, picture and attribution in explicit data. Prove It Works checks the actual encoded film and playback.
 Listening limitation: this session cannot hear output. Decode, audio levels and automatic transcription check the audio; they are not an auditory review.
+
+The strict one-minute limit was relaxed by the user. The film is 66.167 seconds. Griff’s vault excerpt continues through the full qualification that private keys can control access but should not hold value. No extra frozen picture holds. The jazz continues at its original tempo for the longer passage. Embedded sharing cover included; sharing apps may choose their own thumbnail.

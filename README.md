@@ -1,12 +1,12 @@
 # Ethereum Forward Defense Summit outcomes
 
-A static outcomes archive with seven table pages, a one-minute documentary summit film, presentation windows, and a full-recording library.
+A static outcomes archive with seven table pages, a 66-second documentary summit film, presentation windows, and a full-recording library.
 
 Run `npm run dev` and open http://localhost:5173. Run `npm run build` to create the deployable static site in `dist/`.
 
 Content lives in `data.js`. Each table brings together the discussion, opportunities to explore, open questions, and supporting sources. Presentation chapters and transcripts sit in an expandable section. Media paths live in the `MEDIA` registry. The site uses native browser video controls and does not require external application services.
 
-The one-minute aftermovie uses the site's desktop-window design and ten original interview and introduction excerpts. Speech continues over room, discussion, presentation, and proposal footage. The three proposals are labeled as ideas discussed at the summit. `media/aftermovie-edit.json` owns the independent picture, dialogue, caption, and musical-event timelines. The published film has embedded English captions and an optional VTT track.
+The 66-second aftermovie uses the site's desktop-window design and ten original interview and introduction excerpts. Speech continues over room, discussion, presentation, and proposal footage. The three proposals are labeled as ideas discussed at the summit. `media/aftermovie-edit.json` owns the independent picture, dialogue, caption, and musical-event timelines. The published film has embedded English captions and an optional VTT track.
 
 The Remotion source lives in `film/`. With Node.js, Python 3 and FFmpeg installed, run `npm ci --prefix film` once, then `npm run film:render`. This prepares the source footage and ducked jazz, then renders a local copy to `film/out/aftermovie.mp4` with embedded cover artwork. The separate sharing cover is `film/out/aftermovie-cover.jpg`; some sharing apps choose their own thumbnail. The approved website export lives at `assets/media/aftermovie.mp4`. Source ranges and music credits are in `assets/media/aftermovie-source-notes.txt`. The Future Threats PDF is linked from its table page.
 

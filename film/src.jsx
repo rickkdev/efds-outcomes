@@ -48,13 +48,17 @@ function OpeningB() {
      </Window>;
    })}
    {closing&&<><Window name="discussions.mov" x={38} y={95} w={760} h={475} open={171} angle={-1} z={9}><Sequence from={171}><Footage clip="C0044" trim={2}/></Sequence></Window><Window name="eight-tables.txt" x={810} y={83} w={428} h={525} open={171} z={10}><Index at={171} x={20} y={16} w={385}/></Window></>}
-   {f>=211&&f<303&&<Window name="michael-interview.mov" x={39} y={97} w={355} h={492} open={211} z={15}><Portrait dialogue={edit.dialogue.find(d=>d.id==='michael')} frame={f}/></Window>}
+   {f>=225&&f<317&&<Window name="michael-interview.mov" x={39} y={97} w={355} h={492} open={225} z={15}><Portrait dialogue={edit.dialogue.find(d=>d.id==='michael')} frame={f}/></Window>}
 
  </Desktop>;
 }
 function Portrait({dialogue,frame}) {
  const sourceFrame=Math.max(0,Math.min(dialogue.frames-1,frame-(dialogue.from)));
  return <Freeze frame={sourceFrame}><OffthreadVideo muted src={source(dialogue.id)} style={{width:'100%',height:'100%',objectFit:'cover'}}/></Freeze>;
+}
+function VoiceWindow({scene,frame}) {
+ if(!scene.voiceId||frame<scene.voiceReveal||frame>=scene.voiceHide)return null;
+ return <Window name={`${scene.voiceId}-interview.mov`} x={49} y={113} w={330} h={480} open={scene.voiceReveal-scene.from} z={8}><Portrait dialogue={edit.dialogue.find(d=>d.id===scene.voiceId)} frame={frame}/></Window>;
 }
 function InterviewScene({scene}) {
  const f=useCurrentFrame();const global=scene.from+f;
@@ -67,7 +71,7 @@ function InterviewScene({scene}) {
    <Window name={scene.brollKind==='presentation'?'formal-verification.mov':'discussions.mov'} x={Math.round(493-448*takeOver)} y={Math.round(245-160*takeOver)} w={Math.round(733+457*takeOver)} h={Math.round(377+205*takeOver)} open={scene.brollAt} angle={takeOver*.4} focus={takeOver>=.5} z={5}>
      <Footage clip={scene.broll} trim={scene.sourceStart}/>
    </Window>
-
+   <VoiceWindow scene={scene} frame={global}/>
  </Desktop>;
 }
 function ProposalScene({scene}) {
@@ -77,7 +81,7 @@ function ProposalScene({scene}) {
    <Window name={`${scene.id}-proposal.txt`} x={789} y={88} w={450} h={504} open={0} z={4}>
      <div className="proposal-copy"><Words at={0} className="proposal-status">{scene.status}</Words><Words at={0} className="proposal-topic">{scene.topic}</Words><Words at={0}><h2>{scene.title}</h2></Words><Words at={scene.detailAt}><p>{scene.detail}</p></Words><Words at={scene.caveatAt} className="proposal-caveat">Discussed at the summit.<br/>Not a completed result.</Words><div className="proposal-source">{scene.sourceLabel}</div></div>
    </Window>
-   {scene.voiceId&&scene.from+f>=scene.voiceReveal&&scene.from+f<scene.voiceHide&&<Window name={`${scene.voiceId}-interview.mov`} x={49} y={113} w={330} h={480} open={scene.voiceReveal-scene.from} z={8}><Portrait dialogue={edit.dialogue.find(d=>d.id===scene.voiceId)} frame={scene.from+f}/></Window>}
+   <VoiceWindow scene={scene} frame={scene.from+f}/>
 
  </Desktop>;
 }
@@ -111,8 +115,8 @@ function Cover() {
  return <AbsoluteFill><div className="film-canvas"><Freeze frame={30}><Desktop>
    <Window name="one-room-eight-tables.mov" x={45} y={83} w={1190} h={547}><Footage clip="C7548" trim={2}/></Window>
    <div className="closing-lockup"><div>Ethereum</div><div>Forward Defense Summit</div><p>one room. eight tables. work to carry forward.</p></div>
-   <div className="cover-label">THE AFTERMOVIE · 01:00</div>
+   <div className="cover-label">THE AFTERMOVIE · {Math.floor(edit.frames / 30 / 60)}:{String(Math.round(edit.frames / 30) % 60).padStart(2,'0')}</div>
  </Desktop></Freeze></div></AbsoluteFill>;
 }
-const Root=()=> <><Composition id="SummitFilm" component={Film} fps={30} width={1920} height={1080} durationInFrames={1800}/><Composition id="SummitCover" component={Cover} fps={30} width={1920} height={1080} durationInFrames={60}/></>;
+const Root=()=> <><Composition id="SummitFilm" component={Film} fps={30} width={1920} height={1080} durationInFrames={edit.frames}/><Composition id="SummitCover" component={Cover} fps={30} width={1920} height={1080} durationInFrames={60}/></>;
 registerRoot(Root);

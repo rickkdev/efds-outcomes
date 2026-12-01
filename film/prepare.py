@@ -10,6 +10,7 @@ REPO = ROOT.parent
 PUBLIC = ROOT / 'public'
 EDIT = json.loads((REPO / 'media/aftermovie-edit.json').read_text())
 FPS = EDIT['fps']
+DURATION = EDIT['frames'] / FPS
 
 
 def run(*args):
@@ -52,7 +53,7 @@ for scene in EDIT['scenes']:
 
 run('-ss', EDIT['music']['sourceStart'], '-i', REPO / 'assets/media/music/faster-does-it.mp3',
     '-t', EDIT['frames'] / FPS, '-af',
-    'loudnorm=I=-18:TP=-2:LRA=9,afade=t=out:st=58.6:d=1.4',
+    f'loudnorm=I=-18:TP=-2:LRA=9,afade=t=out:st={DURATION-1.4}:d=1.4',
     '-ar', '48000', PUBLIC / 'music.wav')
 subprocess.run([sys.executable, str(ROOT / 'mix-audio.py')], check=True)
 print('Prepared original footage, dialogue, fonts and ducked jazz for Remotion.')

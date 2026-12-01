@@ -3,72 +3,79 @@ WEBVTT
 00:00:00.400 --> 00:00:01.700
 What's up? I'm Austin Griffith.
 
-00:00:01.700 --> 00:00:03.433
+00:00:01.700 --> 00:00:03.800
 We're here at the Ethereum Forward Defense Summit.
 
-00:00:03.733 --> 00:00:06.133
+00:00:04.200 --> 00:00:06.600
 It's going to get worse, and I think that
 
-00:00:06.133 --> 00:00:08.333
+00:00:06.600 --> 00:00:08.800
 people are going to have to focus a lot
 
-00:00:08.333 --> 00:00:10.100
+00:00:08.800 --> 00:00:10.667
 on the off-chain infrastructure first.
 
-00:00:10.533 --> 00:00:12.733
+00:00:11.000 --> 00:00:13.200
 I think the hottest take I can take
 
-00:00:12.733 --> 00:00:14.733
+00:00:13.200 --> 00:00:15.433
 is that hot keys are a huge mistake.
 
-00:00:15.067 --> 00:00:18.033
+00:00:15.733 --> 00:00:18.833
 You should put money in a vault or something.
 
-00:00:18.367 --> 00:00:21.167
+00:00:18.833 --> 00:00:22.167
+You can still have private keys
+for access control logic and things,
+
+00:00:22.167 --> 00:00:24.433
+but the private key should not hold value.
+
+00:00:25.300 --> 00:00:28.100
 I would say that there's many lines of defense,
 
-00:00:21.167 --> 00:00:23.300
+00:00:28.100 --> 00:00:30.300
 but the first line of defense should be at the code level.
 
-00:00:23.667 --> 00:00:26.633
+00:00:30.600 --> 00:00:33.633
 And formal verification is, to me,
 the best weapon we have to do that.
 
-00:00:27.100 --> 00:00:29.000
+00:00:34.033 --> 00:00:35.933
 It feels like a lot of AI auditing is almost
 
-00:00:29.000 --> 00:00:30.633
+00:00:35.933 --> 00:00:39.367
 like a DevOps problem, almost.
 
-00:00:32.300 --> 00:00:34.300
+00:00:39.700 --> 00:00:41.700
 So I think we need frame transactions,
 
-00:00:34.300 --> 00:00:36.100
+00:00:41.700 --> 00:00:43.500
 but also still more to get account-level
 
-00:00:36.100 --> 00:00:38.267
+00:00:43.500 --> 00:00:45.667
 spending policies actually implemented on EOAs.
 
-00:00:39.900 --> 00:00:41.300
+00:00:46.067 --> 00:00:47.467
 The tech's not the problem.
 
-00:00:41.300 --> 00:00:43.400
+00:00:47.467 --> 00:00:49.567
 It's user awareness. It's market demand.
 
-00:00:43.400 --> 00:00:46.367
+00:00:49.567 --> 00:00:52.533
 It's about getting people to actually care.
 
-00:00:48.567 --> 00:00:50.667
+00:00:54.733 --> 00:00:56.833
 But if it's not secure,
 
-00:00:50.667 --> 00:00:52.767
+00:00:56.833 --> 00:00:58.933
 everything is downstream of security
 
-00:00:52.767 --> 00:00:55.167
+00:00:58.933 --> 00:01:01.333
 and everybody's committed to kind of working on this
 
-00:00:55.167 --> 00:00:57.067
+00:01:01.333 --> 00:01:03.233
 and building this together
 
-00:00:57.067 --> 00:00:58.633
+00:01:03.233 --> 00:01:05.000
 because, yeah, we better.
