@@ -1,4 +1,4 @@
-EFDS aftermovie v6. Local voice-led revision.
+EFDS aftermovie v7. Hot-take ending timing pass.
 60-second picture. 1920x1080, 30 fps. B desktop-window design retained.
 
 Original dialogue drives the room montage, interview reveals and proposals. Independent audio/picture timelines provide J-cuts and L-cuts. No synthesized speech.
@@ -27,32 +27,32 @@ Original recording 18.88–23.08s
 https://drive.google.com/file/d/1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk/view
 I think the hottest take I can take is that hot keys are a huge mistake.
 
-Film 15.07–18.03s · Griff Green · Vaults · interview
+Film 15.80–18.77s · Griff Green · Vaults · interview
 Original recording 47.08–50.05s
 https://drive.google.com/file/d/1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk/view
 You should put money in a vault or something.
 
-Film 18.37–23.30s · Ben · Verity · Formal verification · interview
+Film 19.10–24.03s · Ben · Verity · Formal verification · interview
 Original recording 17.82–22.75s
 https://drive.google.com/file/d/1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi/view
 I would say that there's many lines of defense, but the first line of defense should be at the code level.
 
-Film 23.67–26.63s · Ben · Verity · Formal verification · interview
-Original recording 25.34–28.31s
+Film 24.40–27.43s · Ben · Verity · Formal verification · interview
+Original recording 25.34–28.37s
 https://drive.google.com/file/d/1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi/view
 And formal verification is, to me, the best weapon we have to do that.
 
-Film 27.10–30.63s · Summit participant · AI auditing · interview
-Original recording 35.34–38.87s
+Film 28.43–32.57s · Summit participant · AI auditing · interview
+Original recording 35.34–39.47s
 https://drive.google.com/file/d/1ieqJqN9pfGFzQFAW2TE5X3WFJ1sHlgQ5/view
 It feels like a lot of AI auditing is almost like a DevOps problem, almost.
 
-Film 32.30–38.27s · Summit participant · Account policies · interview
+Film 33.63–39.60s · Summit participant · Account policies · interview
 Original recording 23.36–29.33s
 https://drive.google.com/file/d/1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ/view
 So I think we need frame transactions, but also still more to get account-level spending policies actually implemented on EOAs.
 
-Film 39.90–46.37s · Griff Green · On vault adoption · interview
+Film 40.90–47.37s · Griff Green · On vault adoption · interview
 Original recording 101.30–107.77s
 https://drive.google.com/file/d/1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk/view
 The tech's not the problem. It's user awareness. It's market demand. It's about getting people to actually care.
@@ -93,3 +93,5 @@ Unidentified discussion footage is illustrative and is never assigned to a speci
 Model and tools: GPT-6.1-Sol through the Codex harness in T3 Code, Remotion 4.0.548 and FFmpeg.
 Poteto principles: Model the Domain keeps dialogue, picture and attribution in explicit data. Prove It Works checks the actual encoded film and playback.
 Listening limitation: this session cannot hear output. Decode, audio levels and automatic transcription check the audio; they are not an auditory review.
+
+Sharing cover: Remotion-rendered real room footage and summit title, embedded as MP4 attached artwork; a separate JPG is included. Sharing applications may choose their own thumbnail.

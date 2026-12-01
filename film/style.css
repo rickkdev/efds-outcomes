@@ -33,3 +33,4 @@
 .voice-label{position:absolute;left:52px;top:609px;z-index:39;max-width:1160px;font:12px/1.2 'IBM Plex Mono';color:#fff;background:#222125e8;border:1px solid #ffffff44;border-radius:4px;padding:7px 11px}
 
 .voice-label{top:583px}
+.cover-label{position:absolute;left:52px;top:653px;font:14px 'IBM Plex Mono';letter-spacing:.06em;color:#625e6b}

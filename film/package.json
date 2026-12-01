@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "prerender": "python3 prepare.py",
-    "render": "remotion render src.jsx SummitFilm out/aftermovie.mp4 --public-dir=public --codec=h264 --crf=17 --concurrency=6"
+    "render": "remotion render src.jsx SummitFilm out/aftermovie.mp4 --public-dir=public --codec=h264 --crf=17 --concurrency=6",
+    "postrender": "remotion still src.jsx SummitCover out/aftermovie-cover.jpg --public-dir=public --image-format=jpeg --frame=30 && python3 package.py out/aftermovie.mp4 out/aftermovie-cover.jpg out/aftermovie.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.548",
