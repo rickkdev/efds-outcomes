@@ -48,12 +48,12 @@ function OpeningB() {
      </Window>;
    })}
    {closing&&<><Window name="discussions.mov" x={38} y={95} w={760} h={475} open={171} angle={-1} z={9}><Sequence from={171}><Footage clip="C0044" trim={2}/></Sequence></Window><Window name="eight-tables.txt" x={810} y={83} w={428} h={525} open={171} z={10}><Index at={171} x={20} y={16} w={385}/></Window></>}
-   {f>=211&&f<311&&<Window name="michael-interview.mov" x={39} y={97} w={355} h={492} open={211} z={15}><Portrait dialogue={edit.dialogue.find(d=>d.id==='michael')} frame={f}/></Window>}
+   {f>=211&&f<303&&<Window name="michael-interview.mov" x={39} y={97} w={355} h={492} open={211} z={15}><Portrait dialogue={edit.dialogue.find(d=>d.id==='michael')} frame={f}/></Window>}
 
  </Desktop>;
 }
 function Portrait({dialogue,frame}) {
- const sourceFrame=Math.max(0,Math.min(dialogue.pictureEndFrame ?? dialogue.frames-1,frame-(dialogue.from)));
+ const sourceFrame=Math.max(0,Math.min(dialogue.frames-1,frame-(dialogue.from)));
  return <Freeze frame={sourceFrame}><OffthreadVideo muted src={source(dialogue.id)} style={{width:'100%',height:'100%',objectFit:'cover'}}/></Freeze>;
 }
 function InterviewScene({scene}) {

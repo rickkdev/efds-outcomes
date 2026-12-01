@@ -918,7 +918,7 @@
     },
     {
       "id": "vault",
-      "from": 474,
+      "from": 452,
       "source": "assets/media/full/interviews/Vertical-reel-9.mp4",
       "sourceStart": 47.08,
       "frames": 89,
@@ -936,7 +936,7 @@
     },
     {
       "id": "ben-code",
-      "from": 573,
+      "from": 551,
       "frames": 148,
       "source": "assets/media/full/interviews/Vertical-reel-5A.mp4",
       "sourceStart": 17.82,
@@ -959,8 +959,8 @@
     },
     {
       "id": "ben-proof",
-      "from": 732,
-      "frames": 91,
+      "from": 710,
+      "frames": 89,
       "source": "assets/media/full/interviews/Vertical-reel-5A.mp4",
       "sourceStart": 25.34,
       "speaker": "Ben \u00b7 Verity",
@@ -969,7 +969,7 @@
       "captions": [
         {
           "from": 0,
-          "to": 91,
+          "to": 89,
           "text": "And formal verification is, to me,\nthe best weapon we have to do that."
         }
       ],
@@ -977,10 +977,10 @@
     },
     {
       "id": "ai-voice",
-      "from": 853,
+      "from": 813,
       "source": "assets/media/full/interviews/Vertical-reel-2.mp4",
       "sourceStart": 35.34,
-      "frames": 124,
+      "frames": 106,
       "speaker": "Summit participant",
       "role": "AI auditing \u00b7 interview",
       "quote": "It feels like a lot of AI auditing is almost like a DevOps problem, almost.",
@@ -992,7 +992,7 @@
         },
         {
           "from": 57,
-          "to": 124,
+          "to": 106,
           "text": "like a DevOps problem, almost."
         }
       ],
@@ -1000,7 +1000,7 @@
     },
     {
       "id": "policies",
-      "from": 1009,
+      "from": 969,
       "source": "assets/media/full/interviews/Vertical-reel-3B.mp4",
       "sourceStart": 23.36,
       "frames": 179,
@@ -1024,12 +1024,11 @@
           "text": "spending policies actually implemented on EOAs."
         }
       ],
-      "sourceId": "1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ",
-      "pictureEndFrame": 177
+      "sourceId": "1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ"
     },
     {
       "id": "adoption",
-      "from": 1227,
+      "from": 1197,
       "source": "assets/media/full/interviews/Vertical-reel-9.mp4",
       "sourceStart": 101.3,
       "frames": 194,
@@ -1112,11 +1111,11 @@
         "vault"
       ],
       "from": 360,
-      "to": 594,
+      "to": 568,
       "heading": "Hot keys.\nUse a vault.",
       "broll": "C7590",
       "sourceStart": 3,
-      "cutFrame": 469,
+      "cutFrame": 424,
       "textAt": 3,
       "brollAt": 10,
       "detailAt": 10,
@@ -1129,8 +1128,8 @@
         "ben-code",
         "ben-proof"
       ],
-      "from": 594,
-      "to": 860,
+      "from": 568,
+      "to": 833,
       "heading": "The first line\nof defense.",
       "broll": "formal-verification",
       "sourceStart": 0,
@@ -1139,16 +1138,16 @@
         "source": "assets/media/full/presentations/C7653.mp4",
         "sourceStart": 366
       },
-      "cutFrame": 846,
-      "textAt": 8,
-      "brollAt": 14,
-      "detailAt": 14,
-      "caveatAt": 27
+      "cutFrame": 661,
+      "textAt": 7,
+      "brollAt": 13,
+      "detailAt": 13,
+      "caveatAt": 26
     },
     {
       "kind": "proposal",
       "id": "ai",
-      "from": 860,
+      "from": 833,
       "to": 1019,
       "topic": "AI \u00d7 Security",
       "title": "Test AI on\nunseen code.",
@@ -1166,10 +1165,10 @@
       "textAt": 6,
       "brollAt": 13,
       "detailAt": 13,
-      "caveatAt": 26,
+      "caveatAt": 27,
       "voiceId": "ai-voice",
-      "voiceReveal": 899,
-      "voiceHide": 1005
+      "voiceReveal": 860,
+      "voiceHide": 919
     },
     {
       "kind": "interview",
@@ -1209,10 +1208,7 @@
       "textAt": 6,
       "brollAt": 13,
       "detailAt": 13,
-      "caveatAt": 27,
-      "voiceId": "policies",
-      "voiceReveal": 1111,
-      "voiceHide": 1217
+      "caveatAt": 27
     },
     {
       "kind": "interview",
@@ -1225,7 +1221,7 @@
       "heading": "Make people\ncare.",
       "broll": "C7584",
       "sourceStart": 3,
-      "cutFrame": 1349,
+      "cutFrame": 1336,
       "textAt": 8,
       "brollAt": 14,
       "detailAt": 14,
@@ -1251,10 +1247,7 @@
       "textAt": 10,
       "brollAt": 14,
       "detailAt": 14,
-      "caveatAt": 27,
-      "voiceId": "adoption",
-      "voiceReveal": 1349,
-      "voiceHide": 1453
+      "caveatAt": 27
     },
     {
       "kind": "interview",
@@ -1267,7 +1260,7 @@
       "heading": "Building this\ntogether.",
       "broll": "C0045",
       "sourceStart": 1,
-      "cutFrame": 1689,
+      "cutFrame": 1627,
       "textAt": 7,
       "brollAt": 13,
       "detailAt": 13,
@@ -1306,18 +1299,19 @@
     185,
     211,
     360,
-    469,
-    594,
-    846,
+    424,
+    568,
+    661,
+    833,
     860,
-    899,
     1019,
     1098,
     1111,
     1282,
+    1336,
     1349,
     1548,
-    1689,
+    1627,
     1714
   ],
   "excludedSources": [
@@ -1325,5 +1319,5 @@
     "Vertical-reel-7B"
   ],
   "proposalStatus": "All three proposals are ideas discussed at the summit, not completed or validated results.",
-  "version": 7
+  "version": 6
 }
