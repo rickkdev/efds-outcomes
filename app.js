@@ -1,7 +1,10 @@
-import { TABLES, MEDIA, PRESENTATIONS, SOURCE_DOC } from './data.js';
+import { TABLES, MEDIA, PRESENTATIONS, SOURCE_DOC, TABLE_OVERVIEWS, ROOM_SOURCE } from './data.js';
+import { PARTICIPANTS } from './participants.js';
+import { COMPANIES, COMPANY_BY_ID } from './companies.js';
 const main = document.querySelector('main');
 const dialog = document.querySelector('#media-dialog');
 const RECORDINGS = [];
+const FEATURED_PREVIEW_COUNT = 12;
 const RECORDING_GROUPS = { presentations: 'Presentations', interviews: 'Hot takes', broll: 'B-roll', keynotes: 'Keynotes' };
 const escapeText = value => String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
 const dots = '<span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>';
@@ -9,18 +12,29 @@ const folder = (color = 'blue', symbol = '') => `<span class="folder-icon ${colo
 const external = (item) => `<a href="${item.href}" ${item.href.startsWith('http') ? 'target="_blank" rel="noreferrer"' : ''}>${item.label}<span aria-hidden="true"> ↗</span></a>`;
 function videoWindow(key, className = '', caption = '') {
   const media = MEDIA[key];
-  return `<div class="video-file ${className}"><div class="window"><div class="titlebar">${dots}<span>${media.filename}</span><span class="window-expand" aria-hidden="true">⌗</span></div><button class="video-poster" data-media="${key}" aria-label="${media.kind === 'source' ? 'Open' : 'Play'} ${media.title}">${media.preview ? `<video class="window-preview" data-preview="${media.preview}" poster="${media.poster}" preload="none" loop muted playsinline aria-hidden="true"></video>` : `<img src="${media.poster}" alt="A moment from the Ethereum Forward Defense Summit" loading="${key === 'aftermovie' ? 'eager' : 'lazy'}">`}<span class="play-icon ${media.kind === 'source' ? 'source-icon' : ''}" aria-hidden="true">${media.kind === 'source' ? '▤' : '▶'}</span></button></div>${caption ? `<p class="file-caption">${caption}</p>` : ''}</div>`;
+  return `<div class="video-file ${className}"><div class="window"><div class="titlebar">${dots}<span>${media.filename}</span><span class="window-expand" aria-hidden="true">⌗</span></div><button class="video-poster" data-media="${key}" aria-label="${media.kind === 'source' ? 'Open' : 'Play'} ${media.title}">${media.preview ? `<video class="window-preview" data-preview="${media.src || media.preview}" poster="${media.poster}" preload="none" loop playsinline aria-hidden="true"></video>` : `<img src="${media.poster}" alt="A moment from the Ethereum Forward Defense Summit" loading="${key === 'aftermovie' ? 'eager' : 'lazy'}">`}<span class="play-icon ${media.kind === 'source' ? 'source-icon' : ''}" aria-hidden="true">${media.kind === 'source' ? '▤' : '▶'}</span></button></div>${caption ? `<p class="file-caption">${caption}</p>` : ''}</div>`;
 }
 function presentationCard(t) {
   const presentation = PRESENTATIONS[t.slug];
   const media = MEDIA[presentation.media];
-  return `<article class="presentation-card">${videoWindow(presentation.media, 'presentation-video')}<div class="presentation-card-copy"><span class="take-label">${t.name}</span><h3><span class="takeaway-label">Table takeaway</span>${presentation.takeaway}</h3><span class="excerpt-label">${media.excerpt ? `Presentation highlight · 25 seconds · ${media.excerpt}` : media.src ? 'Full recording' : 'Original recording · Google Drive'}</span>${presentation.assignment ? `<p class="assignment-note">${presentation.assignment}</p>` : ''}<a class="text-link" href="#/tables/${t.slug}">Open the table folder <span aria-hidden="true">↗</span></a></div></article>`;
+  const overview = TABLE_OVERVIEWS.find(item => item.slug === t.slug);
+  return `<article class="presentation-card">${videoWindow(presentation.media, 'presentation-video')}<div class="presentation-card-copy"><span class="take-label">${t.name}</span><h3>${overview.summary}</h3><ul class="presentation-points">${overview.points.slice(0, 2).map(point => `<li>${point}</li>`).join('')}</ul><p class="presentation-next"><span>Proposed next step</span>${overview.next}</p>${overview.lead ? `<p class="presentation-lead">Led by ${overview.lead}</p>` : ''}${presentation.assignment ? `<p class="assignment-note">${presentation.assignment}</p>` : ''}<span class="excerpt-label">${media.excerpt ? `25-second highlight · ${media.excerpt}` : media.src ? 'Full recording' : 'Original recording · Google Drive'}</span><a class="text-link" href="#/tables/${t.slug}">Open the table folder <span aria-hidden="true">↗</span></a></div></article>`;
 }
 function tablePresentation(t) {
   const presentation = PRESENTATIONS[t.slug];
   if (!presentation) return '';
   const media = MEDIA[presentation.media];
   return `<section class="table-presentation" aria-label="Presentation highlight">${videoWindow(presentation.media, 'presentation-video')}<div class="presentation-summary"><span class="eyebrow">TABLE TAKEAWAY</span><h2>${presentation.takeaway}</h2><p>${presentation.summary}</p><span class="excerpt-label">${media.excerpt ? `Presentation highlight · 25 seconds · ${media.excerpt}` : media.src ? 'Full recording' : 'Original recording · Google Drive'}</span>${presentation.assignment ? `<p class="assignment-note">${presentation.assignment}. The recording’s table name could not be confirmed.</p>` : ''}${media.fullMediaKey ? `<button class="text-link full-recording-button" data-media="${media.fullMediaKey}">Watch the full recording</button>` : `<a class="text-link" href="${media.sourceUrl}" target="_blank" rel="noreferrer">Watch the full recording <span aria-hidden="true">↗</span></a>`}</div></section>`;
+}
+function roomPerson(person, index) {
+  const company = COMPANY_BY_ID[person.companyId];
+  return `<article class="room-person" data-person-name="${escapeText(person.name)}"${index >= FEATURED_PREVIEW_COUNT ? ' hidden' : ''}><div class="room-person-identity">${company ? `<span class="person-company-mark company-mark ${company.background === 'dark' ? 'company-mark-dark' : ''}"><img src="${escapeText(company.logo)}" alt="" loading="lazy" width="40" height="32"></span>` : ''}<div><h4>${escapeText(person.name)}</h4><span class="room-organization">${escapeText(person.organization)}</span></div></div>${person.table ? `<span class="contact-role lead-label">Table lead</span><p class="room-table">${escapeText(person.table)}</p>` : person.role ? `<span class="contact-role">${escapeText(person.role)}</span>` : ''}</article>`;
+}
+function roomSection() {
+  return `<section id="room" class="room-section section-wrap" aria-labelledby="room-title"><div class="section-intro"><span class="eyebrow">THE ROOM</span><h2 id="room-title">In the room.<br><span>Behind the ideas.</span></h2><p>Protocol engineers. Security specialists.<br>The people building Ethereum’s next line of defense.</p></div>
+    <div class="contacts-window window"><div class="titlebar">${dots}<span>the-room.contacts</span><span class="window-expand" aria-hidden="true">⌗</span></div><div class="contacts-toolbar"><h3>Featured participants</h3><span>${PARTICIPANTS.length} people · shared purpose</span></div><div class="contacts-content"><div id="featured-participants" class="participant-grid">${PARTICIPANTS.map(roomPerson).join('')}</div></div><div class="contacts-status"><span data-participant-count aria-live="polite">${FEATURED_PREVIEW_COUNT} of ${PARTICIPANTS.length} people</span><button class="participant-toggle silver" type="button" data-participant-toggle aria-expanded="false" aria-controls="featured-participants">Show all ${PARTICIPANTS.length} people</button></div></div>
+    <p class="archive-note room-source">Featured names and roles from the approved guest list and the <a href="${escapeText(ROOM_SOURCE)}" target="_blank" rel="noreferrer">summit recap ↗</a>.</p>
+    <section class="room-companies" aria-labelledby="room-companies-title"><div class="companies-heading"><div><span class="eyebrow">THE ORGANIZATIONS</span><h3 id="room-companies-title">Companies represented</h3></div><p>50 companies in the address book.</p></div><div class="company-grid">${COMPANIES.map(company => `<a class="company-tile" href="${escapeText(company.website)}" target="_blank" rel="noreferrer"><span class="company-mark ${company.background === 'dark' ? 'company-mark-dark' : ''}"><img src="${escapeText(company.logo)}" alt="" loading="lazy" width="112" height="48"></span><span>${escapeText(company.name)}</span><span class="company-link-arrow" aria-hidden="true">↗</span></a>`).join('')}</div></section></section>`;
 }
 function home() {
   return `<section class="hero" aria-labelledby="hero-title">
@@ -40,6 +54,7 @@ function home() {
   <section id="film" class="film-section"><div class="film-heading"><span class="eyebrow">THE AFTERMOVIE</span><p>You had to be there.<br>But this is a pretty good start.</p></div>${videoWindow('aftermovie', 'main-film', 'the-work-continues.mov · sound on, world off')}<div class="film-under"><span>People who care. Problems worth solving.</span><span>EFDS / THE RECAP</span></div></section>
   <section id="tables" class="tables-section section-wrap"><div class="section-intro"><span class="eyebrow">THE OUTCOMES</span><h2>Big questions.<br><span>Open folders.</span></h2><p>Eight tables took on Ethereum's next security challenges.<br>Open a folder. Find the ideas, the questions, and the next step.</p></div><div class="finder window"><div class="titlebar">${dots}<span>summit-outcomes</span><span class="window-expand" aria-hidden="true">⌗</span></div><div class="finder-toolbar"><span>All outcomes</span><span>8 folders · ideas in progress</span><span aria-hidden="true">▦ &nbsp; ☰</span></div><div class="folder-grid">${TABLES.map(t => `<a class="table-folder" href="#/tables/${t.slug}">${folder(t.color, t.symbol)}<span class="folder-name">${t.name}</span><span class="folder-subtitle">${t.short}</span>${t.slug === 'infrastructure' ? '<span class="folder-note">Notes to come</span>' : ''}</a>`).join('')}</div><div class="finder-status"><span>Good ideas are better when they're shared.</span><span>8 items</span></div></div><p class="archive-note">A working record, not a finished roadmap. Proposals and follow-up recommendations are marked on each page.</p></section>
   <section id="presentations" class="presentations-section section-wrap"><div class="section-intro"><span class="eyebrow">FROM THE TABLES</span><h2>Ideas from the room.<br><span>Press play.</span></h2><p>Seven presentations. A small window into each discussion.<br><span class="preview-hint">Hover to preview. Click to hear the whole idea.</span></p></div><div class="presentation-desktop">${TABLES.filter(t => PRESENTATIONS[t.slug]).map(presentationCard).join('')}</div><p class="archive-note">${Object.values(PRESENTATIONS).filter(p => MEDIA[p.media].kind !== 'source').length} highlights play here. Each table folder includes the full recording and outcomes. Infrastructure’s recording is still to be identified.</p></section>
+  ${roomSection()}
   <section id="takes" class="takes-section section-wrap"><div class="section-intro"><span class="eyebrow">HOT TAKES & OPEN QUESTIONS</span><h2>Small windows.<br><span>Strong opinions.</span></h2><p>A few voices from the room, and a few ideas that stayed with us.</p></div><div class="take-row">${videoWindow('take1', 'take-video', 'voices-from-the-summit.mov')}<div class="take-copy"><span class="take-label">OFF-CHAIN SECURITY / MICHAEL × AUSTIN GRIFFITH</span><blockquote>“It’s going<br>to get worse.”</blockquote><p>The conversation turns to off-chain infrastructure, and the security work that needs more attention.</p><a class="text-link" href="#/tables/infrastructure">Open the table folder <span aria-hidden="true">↗</span></a></div></div><div class="take-row reverse">${videoWindow('take2', 'take-video portrait-take', 'another-perspective.mov')}<div class="take-copy"><span class="take-label">WALLET & TRANSACTION SECURITY / AUSTIN GRIFFITH</span><blockquote>“The number one use<br>for 7702 is<br>sweeper contracts.”</blockquote><p>A pointed take on account delegation, in a conversation about spending policies. This is the speaker’s view.</p><a class="text-link" href="#/tables/wallet-security">Explore wallet security <span aria-hidden="true">↗</span></a></div></div><div class="take-row">${videoWindow('take3', 'take-video', 'one-more-thing.mov')}<div class="take-copy"><span class="take-label">OPERATIONAL SECURITY / SUMMIT INTERVIEW</span><blockquote>“Let’s sort out<br>our OpSec.”</blockquote><p>Behind the contracts are people, processes, and everyday decisions. Operational security belongs in the conversation.</p><a class="text-link" href="#/tables/opsec">Read the table outcomes <span aria-hidden="true">↗</span></a></div></div><p class="archive-note">Quotes are excerpts from the adjacent summit interviews. The table pages collect the separate roundtable outcomes.</p></section>
   <section class="next-section section-wrap"><div class="note-window window"><div class="titlebar">${dots}<span>what-happens-next.txt</span><span aria-hidden="true">⌗</span></div><div class="next-content"><span class="eyebrow">THE WORK CONTINUES</span><h2>Close the laptop.<br><span>Open a conversation.</span></h2><p>The next chapter is a small set of measurable pilots.<br>Start with something useful. Find people to test it with.</p><div class="next-links"><a href="#/tables/bug-bounties"><span class="next-file" aria-hidden="true">▤</span><span><b>A better triage workflow</b><small>Proposed first product pilot</small></span></a><a href="#/tables/formal-verification"><span class="next-file" aria-hidden="true">▤</span><span><b>Specifications worth reusing</b><small>Proposed public-good priority</small></span></a></div><p class="next-caveat">These are recommended directions from the synthesis, not commitments from the tables.</p><a class="button primary" href="${SOURCE_DOC}" target="_blank" rel="noreferrer">read the full synthesis</a></div></div><span class="closing-doodle" aria-hidden="true">⟠ + ☺</span></section>`;
 }
@@ -59,7 +74,7 @@ function startPreview(file) {
   if (!video || dialog.open || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   pausePreviews();
   file.classList.add('is-previewing');
-  video.muted = true;
+  video.muted = false;
   if (!video.getAttribute('src')) video.src = video.dataset.preview;
   video.play().then(() => {
     if (!file.classList.contains('is-previewing')) video.pause();
@@ -106,6 +121,17 @@ function openMedia(key) {
 }
 document.querySelector('.skip-link').addEventListener('click', event => { event.preventDefault(); main.focus(); main.scrollIntoView(); });
 main.addEventListener('click', event => {
+  const toggle = event.target.closest('[data-participant-toggle]');
+  if (toggle) {
+    const expanded = toggle.getAttribute('aria-expanded') !== 'true';
+    toggle.setAttribute('aria-expanded', String(expanded));
+    main.querySelectorAll('#featured-participants .room-person').forEach((person, index) => {
+      person.hidden = !expanded && index >= FEATURED_PREVIEW_COUNT;
+    });
+    toggle.textContent = expanded ? 'Show fewer people' : `Show all ${PARTICIPANTS.length} people`;
+    main.querySelector('[data-participant-count]').textContent = `${expanded ? PARTICIPANTS.length : FEATURED_PREVIEW_COUNT} of ${PARTICIPANTS.length} people`;
+    if (!expanded) toggle.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  }
   const button = event.target.closest('[data-media]');
   if (button) openMedia(button.dataset.media);
   const anchor = event.target.closest('.article-sidebar a');
