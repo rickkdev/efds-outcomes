@@ -4,7 +4,6 @@ import { COMPANIES, COMPANY_BY_ID } from './companies.js';
 const main = document.querySelector('main');
 const dialog = document.querySelector('#media-dialog');
 const RECORDINGS = [];
-const FEATURED_PREVIEW_COUNT = 12;
 const RECORDING_GROUPS = { presentations: 'Presentations', interviews: 'Hot takes', broll: 'B-roll', keynotes: 'Keynotes' };
 const escapeText = value => String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
 const dots = '<span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>';
@@ -26,13 +25,13 @@ function tablePresentation(t) {
   const media = MEDIA[presentation.media];
   return `<section class="table-presentation" aria-label="Presentation highlight">${videoWindow(presentation.media, 'presentation-video')}<div class="presentation-summary"><span class="eyebrow">TABLE TAKEAWAY</span><h2>${presentation.takeaway}</h2><p>${presentation.summary}</p><span class="excerpt-label">${media.excerpt ? `Presentation highlight · 25 seconds · ${media.excerpt}` : media.src ? 'Full recording' : 'Original recording · Google Drive'}</span>${presentation.assignment ? `<p class="assignment-note">${presentation.assignment}. The recording’s table name could not be confirmed.</p>` : ''}${media.fullMediaKey ? `<button class="text-link full-recording-button" data-media="${media.fullMediaKey}">Watch the full recording</button>` : `<a class="text-link" href="${media.sourceUrl}" target="_blank" rel="noreferrer">Watch the full recording <span aria-hidden="true">↗</span></a>`}</div></section>`;
 }
-function roomPerson(person, index) {
+function roomPerson(person) {
   const company = COMPANY_BY_ID[person.companyId];
-  return `<article class="room-person" data-person-name="${escapeText(person.name)}"${index >= FEATURED_PREVIEW_COUNT ? ' hidden' : ''}><div class="room-person-identity">${company ? `<span class="person-company-mark company-mark ${company.background === 'dark' ? 'company-mark-dark' : ''}"><img src="${escapeText(company.logo)}" alt="" loading="lazy" width="40" height="32"></span>` : ''}<div><h4>${escapeText(person.name)}</h4><span class="room-organization">${escapeText(person.organization)}</span></div></div>${person.table ? `<span class="contact-role lead-label">Table lead</span><p class="room-table">${escapeText(person.table)}</p>` : person.role ? `<span class="contact-role">${escapeText(person.role)}</span>` : ''}</article>`;
+  return `<article class="room-person" data-person-name="${escapeText(person.name)}"><div class="room-person-identity">${company ? `<span class="person-company-mark company-mark ${company.background === 'dark' ? 'company-mark-dark' : ''}"><img src="${escapeText(company.logo)}" alt="" loading="lazy" width="40" height="32"></span>` : ''}<div><h4>${escapeText(person.name)}</h4><span class="room-organization">${escapeText(person.organization)}</span></div></div>${person.table ? `<span class="contact-role lead-label">Table lead</span><p class="room-table">${escapeText(person.table)}</p>` : person.role ? `<span class="contact-role">${escapeText(person.role)}</span>` : ''}</article>`;
 }
 function roomSection() {
   return `<section id="room" class="room-section section-wrap" aria-labelledby="room-title"><div class="section-intro"><span class="eyebrow">THE ROOM</span><h2 id="room-title">In the room.<br><span>Behind the ideas.</span></h2><p>Protocol engineers. Security specialists.<br>The people building Ethereum’s next line of defense.</p></div>
-    <div class="contacts-window window"><div class="titlebar">${dots}<span>the-room.contacts</span><span class="window-expand" aria-hidden="true">⌗</span></div><div class="contacts-toolbar"><h3>Featured participants</h3><span>${PARTICIPANTS.length} people · shared purpose</span></div><div class="contacts-content"><div id="featured-participants" class="participant-grid">${PARTICIPANTS.map(roomPerson).join('')}</div></div><div class="contacts-status"><span data-participant-count aria-live="polite">${FEATURED_PREVIEW_COUNT} of ${PARTICIPANTS.length} people</span><button class="participant-toggle silver" type="button" data-participant-toggle aria-expanded="false" aria-controls="featured-participants">Show all ${PARTICIPANTS.length} people</button></div></div>
+    <div class="contacts-window window"><div class="titlebar">${dots}<span>the-room.contacts</span><span class="window-expand" aria-hidden="true">⌗</span></div><div class="contacts-toolbar"><h3>Featured participants</h3><span>A few names from the room</span></div><div class="contacts-content"><div id="featured-participants" class="participant-grid" role="region" tabindex="0" aria-label="Featured participants. Scroll to see more people.">${PARTICIPANTS.map(roomPerson).join('')}</div></div><div class="contacts-status"><span class="more-participants">+100 more</span></div></div>
     <p class="archive-note room-source">Featured names and roles from the approved guest list and the <a href="${escapeText(ROOM_SOURCE)}" target="_blank" rel="noreferrer">summit recap ↗</a>.</p>
     <section class="room-companies" aria-labelledby="room-companies-title"><div class="companies-heading"><div><span class="eyebrow">THE ORGANIZATIONS</span><h3 id="room-companies-title">Companies represented</h3></div><p>50 companies in the address book.</p></div><div class="company-grid">${COMPANIES.map(company => `<a class="company-tile" href="${escapeText(company.website)}" target="_blank" rel="noreferrer"><span class="company-mark ${company.background === 'dark' ? 'company-mark-dark' : ''}"><img src="${escapeText(company.logo)}" alt="" loading="lazy" width="112" height="48"></span><span>${escapeText(company.name)}</span><span class="company-link-arrow" aria-hidden="true">↗</span></a>`).join('')}</div></section></section>`;
 }
@@ -121,17 +120,6 @@ function openMedia(key) {
 }
 document.querySelector('.skip-link').addEventListener('click', event => { event.preventDefault(); main.focus(); main.scrollIntoView(); });
 main.addEventListener('click', event => {
-  const toggle = event.target.closest('[data-participant-toggle]');
-  if (toggle) {
-    const expanded = toggle.getAttribute('aria-expanded') !== 'true';
-    toggle.setAttribute('aria-expanded', String(expanded));
-    main.querySelectorAll('#featured-participants .room-person').forEach((person, index) => {
-      person.hidden = !expanded && index >= FEATURED_PREVIEW_COUNT;
-    });
-    toggle.textContent = expanded ? 'Show fewer people' : `Show all ${PARTICIPANTS.length} people`;
-    main.querySelector('[data-participant-count]').textContent = `${expanded ? PARTICIPANTS.length : FEATURED_PREVIEW_COUNT} of ${PARTICIPANTS.length} people`;
-    if (!expanded) toggle.scrollIntoView({ block: 'nearest', behavior: 'instant' });
-  }
   const button = event.target.closest('[data-media]');
   if (button) openMedia(button.dataset.media);
   const anchor = event.target.closest('.article-sidebar a');

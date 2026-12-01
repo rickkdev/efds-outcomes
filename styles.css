@@ -1695,9 +1695,8 @@ dialog h2{
 .contacts-toolbar h3{margin:0;font:500 12px/1.5 var(--mono);color:#705b81}
 .contacts-toolbar>span{font:10px/1.5 var(--mono)}
 .contacts-content{padding:18px 22px 14px}
-.participant-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.participant-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-height:504px;overflow-y:auto;scrollbar-color:#b9a9c7 #f2edf6;padding-right:6px;overscroll-behavior-y:auto}
 .room-person{min-width:0;min-height:160px;padding:18px 16px;border:1px solid #e2d9ec;border-radius:10px;background:linear-gradient(145deg,#f3eef8,#f9f7fb)}
-.room-person[hidden]{display:none}
 .room-person-identity{display:flex;align-items:flex-start;gap:9px;min-width:0}
 .room-person-identity>div{min-width:0}
 .room-person h4{font-size:14px;line-height:1.35;font-weight:550;letter-spacing:-.2px;margin:0 0 3px;overflow-wrap:anywhere}
@@ -1710,10 +1709,9 @@ dialog h2{
 .contact-role{display:block;margin-top:16px;font:10px/1.5 var(--mono);color:#796786;overflow-wrap:anywhere}
 .lead-label{font-size:9px;text-transform:uppercase;letter-spacing:.08em;color:#79608d}
 .room-person .room-table{font-size:12px;line-height:1.5;margin:4px 0 0;color:#51405f;overflow-wrap:anywhere}
-.participant-toggle:focus-visible,.company-tile:focus-visible{outline:2px solid #79608d;outline-offset:3px}
-.contacts-status{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 22px;border-top:1px solid #e1dbe8;background:#f4f1f7;color:#796786;font:10px/1.5 var(--mono)}
-.participant-toggle{margin-left:auto;padding:8px 13px;border:1px solid #cfc1da;border-radius:7px;color:#604971;font:500 12px/1.4 var(--font)}
-.participant-toggle:hover{background:#eae1f2}
+.participant-grid:focus-visible,.company-tile:focus-visible{outline:2px solid #79608d;outline-offset:3px}
+.contacts-status{display:flex;min-height:59px;align-items:center;justify-content:space-between;gap:12px;padding:12px 22px;border-top:1px solid #e1dbe8;background:#f4f1f7;color:#796786;font:10px/1.5 var(--mono)}
+.more-participants{margin-left:auto;font:500 13px/1.5 var(--font);color:#705b81}
 .room-section .archive-note a{text-decoration:underline;text-underline-offset:3px}
 .room-source{max-width:880px;margin:24px auto 0;line-height:1.7}
 .room-source>span{display:block;margin-top:7px}
@@ -1757,6 +1755,5 @@ dialog h2{
   .room-person{padding:14px 11px;min-height:175px}
   .room-person-identity{flex-direction:column;gap:8px}
   .room-person h4{font-size:13px}
-  .participant-toggle{padding:8px 10px;font-size:11px}
   .company-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
   .room-companies{margin-top:38px}}
