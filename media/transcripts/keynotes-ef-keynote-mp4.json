@@ -1,0 +1,1254 @@
+{
+  "source": {
+    "group": "keynotes",
+    "id": "1rB7pQ1i_pZ5QpKqvGY8jNmJ8s4Oby9QA",
+    "name": "EF Keynote.mp4",
+    "bytes": 3089225759,
+    "url": "https://drive.google.com/file/d/1rB7pQ1i_pZ5QpKqvGY8jNmJ8s4Oby9QA/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 1448.298231,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 60,
+      "segments": 4
+    },
+    {
+      "startSeconds": 60,
+      "endSeconds": 120,
+      "segments": 10
+    },
+    {
+      "startSeconds": 120,
+      "endSeconds": 180,
+      "segments": 10
+    },
+    {
+      "startSeconds": 180,
+      "endSeconds": 240,
+      "segments": 8
+    },
+    {
+      "startSeconds": 240,
+      "endSeconds": 300,
+      "segments": 10
+    },
+    {
+      "startSeconds": 300,
+      "endSeconds": 360,
+      "segments": 7
+    },
+    {
+      "startSeconds": 360,
+      "endSeconds": 420,
+      "segments": 10
+    },
+    {
+      "startSeconds": 420,
+      "endSeconds": 480,
+      "segments": 13
+    },
+    {
+      "startSeconds": 480,
+      "endSeconds": 540,
+      "segments": 19
+    },
+    {
+      "startSeconds": 540,
+      "endSeconds": 600,
+      "segments": 9
+    },
+    {
+      "startSeconds": 600,
+      "endSeconds": 660,
+      "segments": 11
+    },
+    {
+      "startSeconds": 660,
+      "endSeconds": 720,
+      "segments": 8
+    },
+    {
+      "startSeconds": 720,
+      "endSeconds": 780,
+      "segments": 7
+    },
+    {
+      "startSeconds": 780,
+      "endSeconds": 840,
+      "segments": 8
+    },
+    {
+      "startSeconds": 840,
+      "endSeconds": 900,
+      "segments": 7
+    },
+    {
+      "startSeconds": 900,
+      "endSeconds": 960,
+      "segments": 8
+    },
+    {
+      "startSeconds": 960,
+      "endSeconds": 1020,
+      "segments": 6
+    },
+    {
+      "startSeconds": 1020,
+      "endSeconds": 1080,
+      "segments": 11
+    },
+    {
+      "startSeconds": 1080,
+      "endSeconds": 1140,
+      "segments": 7
+    },
+    {
+      "startSeconds": 1140,
+      "endSeconds": 1200,
+      "segments": 10
+    },
+    {
+      "startSeconds": 1200,
+      "endSeconds": 1260,
+      "segments": 7
+    },
+    {
+      "startSeconds": 1260,
+      "endSeconds": 1320,
+      "segments": 10
+    },
+    {
+      "startSeconds": 1320,
+      "endSeconds": 1380,
+      "segments": 7
+    },
+    {
+      "startSeconds": 1380,
+      "endSeconds": 1440,
+      "segments": 12
+    },
+    {
+      "startSeconds": 1440,
+      "endSeconds": 1448.298231,
+      "segments": 3
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 17000,
+      "text": "Hello everyone, my name is Alex Horstetter and today I'm going to talk about frame transactions AB8141 and its extensions and the architecture for account abstraction in the upcoming Kigota hardware."
+    },
+    {
+      "startMs": 17000,
+      "endMs": 33000,
+      "text": "So, first of all, a short summary of what we are doing here. We have been trying to solve account abstraction for many years now, but the recent tech acceleration has made it more urgent than it has ever been."
+    },
+    {
+      "startMs": 33000,
+      "endMs": 43000,
+      "text": "The changes are, of course, quantum computers are already poisonous of the algorithm we have been using for decades and especially on everything we are using in crypto."
+    },
+    {
+      "startMs": 43000,
+      "endMs": 60000,
+      "text": "And AI also changed everything for us, changing the math and cryptography, our understanding of it, but it also changes the approach for security and offense and defense."
+    },
+    {
+      "startMs": 60000,
+      "endMs": 67720,
+      "text": "And we had real-world events where organizations tried to effectively censor entire DeFi protocols,"
+    },
+    {
+      "startMs": 67720,
+      "endMs": 75440,
+      "text": "and they were very effective at it, and it made the censorship resistance very important to solve."
+    },
+    {
+      "startMs": 75440,
+      "endMs": 82360,
+      "text": "And we live in a world of rising everyday surveillance, like all kinds of parties,"
+    },
+    {
+      "startMs": 82360,
+      "endMs": 89760,
+      "text": "and this is making OG privacy one of the most vital things in Ethereum."
+    },
+    {
+      "startMs": 89760,
+      "endMs": 95280,
+      "text": "And Ethereum prepared a response for it with the upcoming Keyboard update."
+    },
+    {
+      "startMs": 95280,
+      "endMs": 101080,
+      "text": "So, a short summary of what we'll learn there is, one is the new transaction type,"
+    },
+    {
+      "startMs": 101080,
+      "endMs": 110280,
+      "text": "the second update moves nuances to a special system contract to control them, and it's helpful for privacy goals."
+    },
+    {
+      "startMs": 110280,
+      "endMs": 117280,
+      "text": "We create a special kind of storage, which is some kind of a ring buffer, which is helpful for the mempool,"
+    },
+    {
+      "startMs": 117280,
+      "endMs": 119520,
+      "text": "I'll go into details later."
+    },
+    {
+      "startMs": 119520,
+      "endMs": 120000,
+      "text": "production"
+    },
+    {
+      "startMs": 120000,
+      "endMs": 126000,
+      "text": "to observe and assert the changes that happen during the validation and execution of the transaction."
+    },
+    {
+      "startMs": 126000,
+      "endMs": 135000,
+      "text": "And we are obviously introducing inclusion which is supporting crane transaction, but also works for dataset transactions."
+    },
+    {
+      "startMs": 135000,
+      "endMs": 142000,
+      "text": "So why do we need all these protocol changes? If we have not solved account abstraction already?"
+    },
+    {
+      "startMs": 142000,
+      "endMs": 146000,
+      "text": "Yes, and we actually did it already two times."
+    },
+    {
+      "startMs": 146000,
+      "endMs": 152000,
+      "text": "We are talking about EAP 7.0.2 and EAP 7.0.7."
+    },
+    {
+      "startMs": 152000,
+      "endMs": 159000,
+      "text": "These solutions, for example, one allows EOA to inject code into its address,"
+    },
+    {
+      "startMs": 159000,
+      "endMs": 166000,
+      "text": "and the other creates network partners that will send your transactions on chain for smart contract accounts."
+    },
+    {
+      "startMs": 166000,
+      "endMs": 172000,
+      "text": "They do have obvious issues, one of them is they still require EOA somewhere in the process,"
+    },
+    {
+      "startMs": 172000,
+      "endMs": 178000,
+      "text": "and they don't solve cross-quantum security in any meaningful way."
+    },
+    {
+      "startMs": 178000,
+      "endMs": 180000,
+      "text": "Second issue for 7.0.7.0,"
+    },
+    {
+      "startMs": 180000,
+      "endMs": 187200,
+      "text": "authorization specifically is it may not have the adoption that one could vote for in practice"
+    },
+    {
+      "startMs": 187920,
+      "endMs": 195440,
+      "text": "and it makes it very convenient to make a batch transaction and unfortunately the most common"
+    },
+    {
+      "startMs": 195440,
+      "endMs": 202720,
+      "text": "use of a batch transaction so far has been like sweeps so they have been used in many"
+    },
+    {
+      "startMs": 202720,
+      "endMs": 210400,
+      "text": "hacks they don't necessarily never enable hacks but you can see the headlines like finance was hacked"
+    },
+    {
+      "startMs": 210400,
+      "endMs": 220080,
+      "text": "with the 7702 and these things may make it like harder for users to be able to use in authorization"
+    },
+    {
+      "startMs": 220800,
+      "endMs": 227040,
+      "text": "and for ERC partners with them the most obvious bottleneck is that you need to find a boundary"
+    },
+    {
+      "startMs": 227040,
+      "endMs": 234000,
+      "text": "to translate it into the landing of the professional chain and they it is fundamentally a small like"
+    },
+    {
+      "startMs": 234960,
+      "endMs": 240000,
+      "text": "one thousand bundle of companies exist but like the top three would control like 80 percent of users"
+    },
+    {
+      "startMs": 240000,
+      "endMs": 245240,
+      "text": "operations and lend them with you, meaning that it is very hard to even design any kind"
+    },
+    {
+      "startMs": 245240,
+      "endMs": 251880,
+      "text": "of censorship resistance system on top of an, like, out-product of the ERC."
+    },
+    {
+      "startMs": 251880,
+      "endMs": 258920,
+      "text": "Now, with the introduction of the native friend transaction type and basically native"
+    },
+    {
+      "startMs": 258920,
+      "endMs": 267300,
+      "text": "construction, we finally solved a long list of issues and problems that we had with EOAs."
+    },
+    {
+      "startMs": 267300,
+      "endMs": 274680,
+      "text": "We are giving a few and native offer from leaky curves to arbitrary cryptography, and this"
+    },
+    {
+      "startMs": 274680,
+      "endMs": 278260,
+      "text": "will allow us to build, like, these post-partum systems."
+    },
+    {
+      "startMs": 278260,
+      "endMs": 284840,
+      "text": "We introduced native e-learning to the users without having to, like, go through the hassle"
+    },
+    {
+      "startMs": 284840,
+      "endMs": 288420,
+      "text": "of using smart contract accounts."
+    },
+    {
+      "startMs": 288420,
+      "endMs": 294600,
+      "text": "And moving all these features to the protocol can make smart accounts themselves safer and"
+    },
+    {
+      "startMs": 294600,
+      "endMs": 300000,
+      "text": "through the users' batch processing, like all users."
+    },
+    {
+      "startMs": 300000,
+      "endMs": 310000,
+      "text": "because we obviously support EOS and we give this functionality to EOS even if you did not ever do something about your account."
+    },
+    {
+      "startMs": 310000,
+      "endMs": 320000,
+      "text": "And we are given users alternative ways to pay cash fees for the first time to dissolve the name of a vendor network."
+    },
+    {
+      "startMs": 320000,
+      "endMs": 329000,
+      "text": "And it is kind of obvious at this point that EOS, which is what most users still rely on, can no longer serve users."
+    },
+    {
+      "startMs": 329000,
+      "endMs": 339000,
+      "text": "And the sooner we start the migration, the less painful it may end up being, and it becomes inevitable."
+    },
+    {
+      "startMs": 339000,
+      "endMs": 348000,
+      "text": "So now I will do a quick but deep dive into the specification of AD 8.1.4.1 itself."
+    },
+    {
+      "startMs": 348000,
+      "endMs": 353000,
+      "text": "So the first question is why do you call it frame transaction where does it name or not?"
+    },
+    {
+      "startMs": 353000,
+      "endMs": 360000,
+      "text": "So I guess you probably know all legacy transaction types have the things that we call a top-level call frame."
+    },
+    {
+      "startMs": 360000,
+      "endMs": 366000,
+      "text": "where a legacy DOE makes an assembler call into its target contract."
+    },
+    {
+      "startMs": 366000,
+      "endMs": 371000,
+      "text": "The target contract makes internal calls and they can be nested and do whatever they want."
+    },
+    {
+      "startMs": 371000,
+      "endMs": 376000,
+      "text": "But the one call from DOE to the target is a top-level call frame."
+    },
+    {
+      "startMs": 376000,
+      "endMs": 380000,
+      "text": "With frame transactions, there is no other one top-level call frame."
+    },
+    {
+      "startMs": 380000,
+      "endMs": 386000,
+      "text": "The transaction is an array of call frames. This is why it's called frame transaction."
+    },
+    {
+      "startMs": 386000,
+      "endMs": 396000,
+      "text": "A term I want to introduce is the part of the transaction that defines what we call validation prefix"
+    },
+    {
+      "startMs": 396000,
+      "endMs": 401000,
+      "text": "and the part that changes the state is the execution value of a frame transaction."
+    },
+    {
+      "startMs": 401000,
+      "endMs": 407000,
+      "text": "So these frames are not just a badge, they have roles and meaning in the Ethereum protocol."
+    },
+    {
+      "startMs": 407000,
+      "endMs": 414000,
+      "text": "So what are the roles? The innovative role here is a verified mode."
+    },
+    {
+      "startMs": 414000,
+      "endMs": 420000,
+      "text": "A verified frame is what defines the validity of the transaction."
+    },
+    {
+      "startMs": 420000,
+      "endMs": 426000,
+      "text": "Previously, a transaction led to the revert, but it's still valid and it lands on a chain."
+    },
+    {
+      "startMs": 426000,
+      "endMs": 428000,
+      "text": "It depends on your norms and data."
+    },
+    {
+      "startMs": 428000,
+      "endMs": 432000,
+      "text": "A frame transaction starts with execution and it's given this validation code,"
+    },
+    {
+      "startMs": 432000,
+      "endMs": 438000,
+      "text": "and if it does not succeed, it is not eligible to be included in the block."
+    },
+    {
+      "startMs": 438000,
+      "endMs": 440000,
+      "text": "It's not for them."
+    },
+    {
+      "startMs": 440000,
+      "endMs": 446000,
+      "text": "It is a static code, and it has to end with the execution of the special approved opcode,"
+    },
+    {
+      "startMs": 446000,
+      "endMs": 454000,
+      "text": "meaning the contract actually wants to do the action that it is going to do."
+    },
+    {
+      "startMs": 454000,
+      "endMs": 457000,
+      "text": "Default is very simple and recognizable."
+    },
+    {
+      "startMs": 457000,
+      "endMs": 459000,
+      "text": "It's from people who know what it's intended."
+    },
+    {
+      "startMs": 459000,
+      "endMs": 465000,
+      "text": "It's just a call from the special entry point address to your smart account"
+    },
+    {
+      "startMs": 465000,
+      "endMs": 469000,
+      "text": "with the data you provide to interpret, like maybe an execute function."
+    },
+    {
+      "startMs": 469000,
+      "endMs": 473000,
+      "text": "And the sender is a little bit different from that."
+    },
+    {
+      "startMs": 473000,
+      "endMs": 480000,
+      "text": "With the sender, you make a call on the path of your smart account to a target contract."
+    },
+    {
+      "startMs": 480000,
+      "endMs": 483500,
+      "text": "without invoking your smart account."
+    },
+    {
+      "startMs": 483500,
+      "endMs": 488500,
+      "text": "So, your contract authorizes the protocol to make this call,"
+    },
+    {
+      "startMs": 488500,
+      "endMs": 492500,
+      "text": "which helps other entities understand what you are trying to do,"
+    },
+    {
+      "startMs": 492500,
+      "endMs": 495000,
+      "text": "because if it had to go through your execute function,"
+    },
+    {
+      "startMs": 495000,
+      "endMs": 498000,
+      "text": "it would change the behavior that other biocontracts"
+    },
+    {
+      "startMs": 498000,
+      "endMs": 501500,
+      "text": "would have a hard time than what the transaction really does."
+    },
+    {
+      "startMs": 501500,
+      "endMs": 505000,
+      "text": "When I looked at a true opcode,"
+    },
+    {
+      "startMs": 505000,
+      "endMs": 509000,
+      "text": "the reason it exists is that you don't want an existing contract"
+    },
+    {
+      "startMs": 509000,
+      "endMs": 512000,
+      "text": "to suddenly approve transactions accidentally,"
+    },
+    {
+      "startMs": 512000,
+      "endMs": 514000,
+      "text": "because you called it and it did not revert."
+    },
+    {
+      "startMs": 514000,
+      "endMs": 517500,
+      "text": "So, it has to say what exactly it is approving."
+    },
+    {
+      "startMs": 517500,
+      "endMs": 521500,
+      "text": "It can approve the payment of the transaction gas fees,"
+    },
+    {
+      "startMs": 521500,
+      "endMs": 523500,
+      "text": "or it can approve it in execution."
+    },
+    {
+      "startMs": 523500,
+      "endMs": 528500,
+      "text": "So, in this way, you can have the contracts that we call Paymas,"
+    },
+    {
+      "startMs": 528500,
+      "endMs": 529500,
+      "text": "because there's a board,"
+    },
+    {
+      "startMs": 529500,
+      "endMs": 532500,
+      "text": "which is only in the transaction to pay its gas fees."
+    },
+    {
+      "startMs": 532500,
+      "endMs": 535500,
+      "text": "And, of course, you can approve both in one call"
+    },
+    {
+      "startMs": 535500,
+      "endMs": 538000,
+      "text": "and then make these similar account transactions."
+    },
+    {
+      "startMs": 538000,
+      "endMs": 540000,
+      "text": "We're up to date."
+    },
+    {
+      "startMs": 540000,
+      "endMs": 548000,
+      "text": "This is a diagram of the actual RLB payload of the frame transaction."
+    },
+    {
+      "startMs": 548000,
+      "endMs": 556000,
+      "text": "So, notice how frames is a nested array that is similar to a batch of executed calls."
+    },
+    {
+      "startMs": 556000,
+      "endMs": 564000,
+      "text": "And it has all the parameters that target and value in data you will get from a call and specific ones."
+    },
+    {
+      "startMs": 564000,
+      "endMs": 574000,
+      "text": "Because the limits are currently defined in AP-1837 terms which is landing in Amsterdam in one way or another."
+    },
+    {
+      "startMs": 574000,
+      "endMs": 578000,
+      "text": "And also I want to notice the signatures array."
+    },
+    {
+      "startMs": 578000,
+      "endMs": 582000,
+      "text": "So, the RLB as a transaction would capsize this PRS thing and good luck."
+    },
+    {
+      "startMs": 582000,
+      "endMs": 592000,
+      "text": "This one gives you an array of objects that the protocol will verify for you and tell the transaction how the validation works."
+    },
+    {
+      "startMs": 592000,
+      "endMs": 596000,
+      "text": "So, this is how the object generally looks like."
+    },
+    {
+      "startMs": 596000,
+      "endMs": 600000,
+      "text": "Like realistically, even with the account of it,"
+    },
+    {
+      "startMs": 600000,
+      "endMs": 606000,
+      "text": "we'll still have to ship some cryptography as a native protocol, quickly."
+    },
+    {
+      "startMs": 606000,
+      "endMs": 612000,
+      "text": "It is not very practical to do arbitrary cryptography in the VM Cloud,"
+    },
+    {
+      "startMs": 612000,
+      "endMs": 620000,
+      "text": "especially at scale, like when you spend a huge amount of gas for every validation."
+    },
+    {
+      "startMs": 620000,
+      "endMs": 627000,
+      "text": "So, we currently propose to support the existing T1 and P256 schemes,"
+    },
+    {
+      "startMs": 627000,
+      "endMs": 633000,
+      "text": "and this defines how the signature data is interpreted."
+    },
+    {
+      "startMs": 633000,
+      "endMs": 637000,
+      "text": "But you can just say arbitrary, I mean, like you use your own cryptography"
+    },
+    {
+      "startMs": 637000,
+      "endMs": 641000,
+      "text": "if you roll it out in the VM code."
+    },
+    {
+      "startMs": 641000,
+      "endMs": 647000,
+      "text": "And then you can use a notepad to check what is the status of your signatures"
+    },
+    {
+      "startMs": 647000,
+      "endMs": 650000,
+      "text": "that you brought in that connection."
+    },
+    {
+      "startMs": 650000,
+      "endMs": 656000,
+      "text": "One thing I want to highlight is how we enshrined some design patterns,"
+    },
+    {
+      "startMs": 656000,
+      "endMs": 660000,
+      "text": "design patterns from account abstraction in the EAB 814."
+    },
+    {
+      "startMs": 660000,
+      "endMs": 668560,
+      "text": "one design itself. So a very common use case is a Paymaster, which is a hardware that pays"
+    },
+    {
+      "startMs": 668560,
+      "endMs": 675600,
+      "text": "from the gas fees for your transaction if some third-party approve that, which is often used"
+    },
+    {
+      "startMs": 675600,
+      "endMs": 684240,
+      "text": "in a really important role for other projects. And by making it canonical, we make it easier for"
+    },
+    {
+      "startMs": 684960,
+      "endMs": 691280,
+      "text": "clients in mempool nodes to implement the launch to specifically support these kinds of playbusters,"
+    },
+    {
+      "startMs": 691280,
+      "endMs": 699280,
+      "text": "which is helpful in propagating transactions through the mempool, that means mempool of zero."
+    },
+    {
+      "startMs": 701280,
+      "endMs": 709120,
+      "text": "Another very important thing we are doing here is to give every EOE that has never deployed any"
+    },
+    {
+      "startMs": 709120,
+      "endMs": 716560,
+      "text": "service authorization, never done anything, and make default account code, because you sign"
+    },
+    {
+      "startMs": 716560,
+      "endMs": 720000,
+      "text": "a friend transaction in the correct way. During"
+    },
+    {
+      "startMs": 720000,
+      "endMs": 728000,
+      "text": "it's validation and evolution, your EOE will have this code. That is a code that verifies"
+    },
+    {
+      "startMs": 728000,
+      "endMs": 736000,
+      "text": "the ECB state signature of your EOE for one of the actions that you assigned, which is"
+    },
+    {
+      "startMs": 736000,
+      "endMs": 742000,
+      "text": "the first step of onboarding everybody on the affiliate of a smart account."
+    },
+    {
+      "startMs": 742000,
+      "endMs": 753000,
+      "text": "Landsy transaction type have matching corresponding opcode to get phone data, gas, origin and stuff like that in some way."
+    },
+    {
+      "startMs": 753000,
+      "endMs": 762000,
+      "text": "But with programmatic validation of transactions, you need to expose every parameter of your transaction to the EOE code."
+    },
+    {
+      "startMs": 762000,
+      "endMs": 771000,
+      "text": "And because of the nested structure of the trend transaction payload, we have these two families of opcodes that we have to produce"
+    },
+    {
+      "startMs": 771000,
+      "endMs": 780000,
+      "text": "that allow you to inspect the data of your transaction. And you select which parameter you want to use the parameter ID"
+    },
+    {
+      "startMs": 780000,
+      "endMs": 787000,
+      "text": "the frame index that you are looking at, and it's helpful to tell you the details of the transaction."
+    },
+    {
+      "startMs": 787000,
+      "endMs": 793000,
+      "text": "And for like fields that are dynamic in size, we have this copy and wallet that became similar to the copy."
+    },
+    {
+      "startMs": 793000,
+      "endMs": 801000,
+      "text": "We learn that a lot, but we can read from the different dynamic sizes, but of the buffers and signatures of frame."
+    },
+    {
+      "startMs": 803000,
+      "endMs": 810000,
+      "text": "A killer picture of frame transactions as far as I am concerned is its accessibility."
+    },
+    {
+      "startMs": 810000,
+      "endMs": 821000,
+      "text": "It is obviously designed to be an extensive mechanism for future objects to build upon, improve the features in terms of the ones."
+    },
+    {
+      "startMs": 821000,
+      "endMs": 831000,
+      "text": "And there are already three EAPs that are considered for fusion together with frame transactions for FOTA."
+    },
+    {
+      "startMs": 832000,
+      "endMs": 836000,
+      "text": "And the fourth one is 8288."
+    },
+    {
+      "startMs": 836000,
+      "endMs": 840000,
+      "text": "It's not being interviewed as for fusion, it's also considered."
+    },
+    {
+      "startMs": 840000,
+      "endMs": 848000,
+      "text": "but it is a very promising approach and ideas about signature aggregation and proof aggregation"
+    },
+    {
+      "startMs": 848000,
+      "endMs": 859000,
+      "text": "did influence the design of H1.4.1 in many ways, which is important to note when understanding why some things are done later."
+    },
+    {
+      "startMs": 859000,
+      "endMs": 871000,
+      "text": "The first one is the APH2.5.0 introduces keyed notes. What keyed notes means is that legacy transactions have one integer sequential notes"
+    },
+    {
+      "startMs": 871000,
+      "endMs": 879000,
+      "text": "and the problem with the sequential notes is that in any scenario you have two people using the same smart account"
+    },
+    {
+      "startMs": 879000,
+      "endMs": 886000,
+      "text": "they cannot do it on the same day. They need to create a combination mechanism so they don't invalidate each other's transactions"
+    },
+    {
+      "startMs": 886000,
+      "endMs": 896000,
+      "text": "and then both people are broadcasting continuously and this is giving some things like maybe you want to borrow the engines to use the same smart account"
+    },
+    {
+      "startMs": 896000,
+      "endMs": 900000,
+      "text": "and you just have teams operating on your company's account."
+    },
+    {
+      "startMs": 900000,
+      "endMs": 907060,
+      "text": "and if you want to use the accession keys and use them in different environments."
+    },
+    {
+      "startMs": 907060,
+      "endMs": 912340,
+      "text": "And with the key noses we create like multi-dimensional ones."
+    },
+    {
+      "startMs": 912340,
+      "endMs": 918860,
+      "text": "So you can pick a lane for your noses and within this lane your noses is clenched up."
+    },
+    {
+      "startMs": 918860,
+      "endMs": 926800,
+      "text": "And one use case it also enables additionally to multiple users, surprisingly, is privacy protocols."
+    },
+    {
+      "startMs": 926800,
+      "endMs": 939940,
+      "text": "Where privacy protocols uses noses to basically create nullifiers and by turning the nullifiers obviously make a withdrawal from privacy rule."
+    },
+    {
+      "startMs": 939940,
+      "endMs": 943800,
+      "text": "In the privacy rule is designed specifically for the bottom."
+    },
+    {
+      "startMs": 943800,
+      "endMs": 956600,
+      "text": "And APA 272 is being considered and introduces special kind of storage where everybody gets like 8,192 records that are in the room buffer"
+    },
+    {
+      "startMs": 956600,
+      "endMs": 960000,
+      "text": "that was you at the 1931 and you will say"
+    },
+    {
+      "startMs": 960000,
+      "endMs": 968960,
+      "text": "oldest one and it's very helpful for privacy protocols if you want to broadcast these transactions"
+    },
+    {
+      "startMs": 968960,
+      "endMs": 976640,
+      "text": "in a public network because of the limitations of each storage you want to be accessible."
+    },
+    {
+      "startMs": 978560,
+      "endMs": 997520,
+      "text": "And the AK-7906, this may be like the most relevant tool that the Defense and Security Summit, what it allows you to do is it gives you opcode that allows you to observe an iterator of every state change that happened during your transaction."
+    },
+    {
+      "startMs": 998160,
+      "endMs": 1004720,
+      "text": "So you can see every state change, every balance change, every event that was emitted, like you cannot hide any change from it."
+    },
+    {
+      "startMs": 1005280,
+      "endMs": 1009920,
+      "text": "And there is a special assertion frame in the end of your transaction."
+    },
+    {
+      "startMs": 1009920,
+      "endMs": 1020000,
+      "text": "So once you run the execution and you make all your calls and then turn it off, the last frame is to observe everything that happened in your transaction."
+    },
+    {
+      "startMs": 1020000,
+      "endMs": 1028000,
+      "text": "And if your last frame, the third frame deems that the transaction is not valid, all the"
+    },
+    {
+      "startMs": 1028000,
+      "endMs": 1030000,
+      "text": "state changes that the transaction data runs over."
+    },
+    {
+      "startMs": 1030000,
+      "endMs": 1038000,
+      "text": "So this allows you to create policies that don't rely on checking the state that you"
+    },
+    {
+      "startMs": 1038000,
+      "endMs": 1039000,
+      "text": "know you had to check."
+    },
+    {
+      "startMs": 1039000,
+      "endMs": 1046000,
+      "text": "You can basically run the simulation, write down the slot that you saw being changed,"
+    },
+    {
+      "startMs": 1046000,
+      "endMs": 1049000,
+      "text": "sign that outcome, and shoot."
+    },
+    {
+      "startMs": 1049000,
+      "endMs": 1056000,
+      "text": "And if something else changed unexpectedly for you, the transaction gets excluded."
+    },
+    {
+      "startMs": 1056000,
+      "endMs": 1063000,
+      "text": "I would like to invite everybody to the workshop that I will be doing on AB79.06 on Friday, November"
+    },
+    {
+      "startMs": 1063000,
+      "endMs": 1067000,
+      "text": "6th at 2:00 p.m. in the main room."
+    },
+    {
+      "startMs": 1067000,
+      "endMs": 1077000,
+      "text": "Next, AB288 talks about how the verified frames, they are static ABM execution, which is realistic,"
+    },
+    {
+      "startMs": 1077000,
+      "endMs": 1080000,
+      "text": "She just drops it, we drop the view, and..."
+    },
+    {
+      "startMs": 1080000,
+      "endMs": 1088000,
+      "text": "start and approve. And this will allow us to do like very heavy computation in the AVM code,"
+    },
+    {
+      "startMs": 1088000,
+      "endMs": 1096000,
+      "text": "and we won't even have to force the block builder to re-verify the post-frontal signature"
+    },
+    {
+      "startMs": 1096000,
+      "endMs": 1102000,
+      "text": "validation, where we can have mempool nodes periodically create a recursive proof of"
+    },
+    {
+      "startMs": 1102000,
+      "endMs": 1110000,
+      "text": "every production that it has seen being like valid at that point. Like it is a very early"
+    },
+    {
+      "startMs": 1110000,
+      "endMs": 1122000,
+      "text": "stage. It has been proposed by Tali Kutern and Tomas Koratia. This idea of extracting validation into a separate"
+    },
+    {
+      "startMs": 1122000,
+      "endMs": 1134000,
+      "text": "aggregated proof has been informative for how trend transactions are distributed. Now the hard, actually the only"
+    },
+    {
+      "startMs": 1134000,
+      "endMs": 1140000,
+      "text": "and the hardest part of designing account construction is finding a way to"
+    },
+    {
+      "startMs": 1140000,
+      "endMs": 1147000,
+      "text": "this transaction to the mempool and even for a local loan to maintain the mempool of account-obstracted transactions."
+    },
+    {
+      "startMs": 1147000,
+      "endMs": 1152000,
+      "text": "Because latest transactions are so simple, just easy to cover, check out that you are good,"
+    },
+    {
+      "startMs": 1152000,
+      "endMs": 1157000,
+      "text": "there is no complexity in there and you cannot invalidate the transaction by doing something else."
+    },
+    {
+      "startMs": 1157000,
+      "endMs": 1164000,
+      "text": "So it's account-obstracted validating execution of the code to find the validity of your transaction."
+    },
+    {
+      "startMs": 1164000,
+      "endMs": 1172000,
+      "text": "And you need to know the code executed and have the state that this code read to even decide if the transaction was valid."
+    },
+    {
+      "startMs": 1172000,
+      "endMs": 1180000,
+      "text": "And it is hard for me to solve, because ideally you want to have this validation completely sandboxed and parallelizable,"
+    },
+    {
+      "startMs": 1180000,
+      "endMs": 1187000,
+      "text": "so that you are building a block, you can just run all the validations in parallel, throw away the ones that were invalid,"
+    },
+    {
+      "startMs": 1187000,
+      "endMs": 1191000,
+      "text": "just assemble the block on the valid ones and move on."
+    },
+    {
+      "startMs": 1191000,
+      "endMs": 1195000,
+      "text": "And on the other hand, the worst thing that can happen to you when you are building a block"
+    },
+    {
+      "startMs": 1195000,
+      "endMs": 1200000,
+      "text": "is that you take one transaction from the mempool, you add it and it changes some state"
+    },
+    {
+      "startMs": 1200000,
+      "endMs": 1206500,
+      "text": "Everything you have ever seen in a mempool becomes embodied and you can no longer move the block because you run out."
+    },
+    {
+      "startMs": 1206500,
+      "endMs": 1216500,
+      "text": "So this is what we call a mass mempool invalidation thread and it can be a major dose factor in an account of structure design for mempools."
+    },
+    {
+      "startMs": 1216500,
+      "endMs": 1229500,
+      "text": "And the solution we have for it is basically mempool validation rules and the strategy means that"
+    },
+    {
+      "startMs": 1229500,
+      "endMs": 1234500,
+      "text": "the validation code does not have like full access to the mem."
+    },
+    {
+      "startMs": 1234500,
+      "endMs": 1248500,
+      "text": "You can delete some opcodes that allow you to inspect the external reality like block caches, timestamps and other things that can indicate that it is like something changed or that it is origin."
+    },
+    {
+      "startMs": 1248500,
+      "endMs": 1259000,
+      "text": "You can also like only allow state access to the one you can predict for example in 8.1.1 the validation is only allowed to read"
+    },
+    {
+      "startMs": 1259000,
+      "endMs": 1260000,
+      "text": "It's an internal status."
+    },
+    {
+      "startMs": 1260000,
+      "endMs": 1265000,
+      "text": "state of your smart account. So if you have admins, you can read your admins, sure, but"
+    },
+    {
+      "startMs": 1265000,
+      "endMs": 1269500,
+      "text": "you cannot go and check with somebody who has a lot of USDC and then you can find somebody"
+    },
+    {
+      "startMs": 1269500,
+      "endMs": 1275500,
+      "text": "in your transaction, because that would allow validations. And if you are using a paymaster,"
+    },
+    {
+      "startMs": 1275500,
+      "endMs": 1281500,
+      "text": "you are not allowed to use economical. So no instrumental support for that particular"
+    },
+    {
+      "startMs": 1281500,
+      "endMs": 1288500,
+      "text": "code, and they try to copy your policies for economical paymaster, use that. And you do"
+    },
+    {
+      "startMs": 1288500,
+      "endMs": 1295500,
+      "text": "this together, makes the transaction very much eligible for inclusion lists from AP"
+    },
+    {
+      "startMs": 1295500,
+      "endMs": 1303500,
+      "text": "78 or 1. But I want to highlight the limitations, they are not on a protocol level, they are"
+    },
+    {
+      "startMs": 1303500,
+      "endMs": 1309500,
+      "text": "on mempool level. The protocol sees the transaction and does whatever it wants and is valid, it"
+    },
+    {
+      "startMs": 1309500,
+      "endMs": 1314500,
+      "text": "is still valid transaction, but the mempool node will not propagate the transaction, they"
+    },
+    {
+      "startMs": 1314500,
+      "endMs": 1320000,
+      "text": "don't know how to work. And this distinction is important because"
+    },
+    {
+      "startMs": 1320000,
+      "endMs": 1325880,
+      "text": "changing mempool rules is way easier than changing the concepts. We just need mempool"
+    },
+    {
+      "startMs": 1325880,
+      "endMs": 1331760,
+      "text": "nodes to agree, or most mempool nodes to agree on what the rules are. There are already two"
+    },
+    {
+      "startMs": 1331760,
+      "endMs": 1341560,
+      "text": "proposals that exist to how to extend the mempool rules. One of them is so-called Matcha by SoyScore,"
+    },
+    {
+      "startMs": 1341560,
+      "endMs": 1354580,
+      "text": "another one is DRC-48421, which introduces more permissive rules for mempool, but the team I defend"
+    },
+    {
+      "startMs": 1354580,
+      "endMs": 1367060,
+      "text": "is AccessMailWrites. We will have a workshop on it later. Finally, I want to explain how I see any"
+    },
+    {
+      "startMs": 1367060,
+      "endMs": 1374060,
+      "text": "so section elaborate transaction schemes with you. That's a lot of complexity. I believe"
+    },
+    {
+      "startMs": 1374060,
+      "endMs": 1380000,
+      "text": "this complexity is more than justified, because there is no better"
+    },
+    {
+      "startMs": 1380000,
+      "endMs": 1387000,
+      "text": "For one, it may be that we don't need any more transaction types with account construction."
+    },
+    {
+      "startMs": 1387000,
+      "endMs": 1388000,
+      "text": "We've solved it."
+    },
+    {
+      "startMs": 1388000,
+      "endMs": 1390000,
+      "text": "We can do the implementation."
+    },
+    {
+      "startMs": 1390000,
+      "endMs": 1395000,
+      "text": "There is nothing that may be required for post-quantum."
+    },
+    {
+      "startMs": 1395000,
+      "endMs": 1402000,
+      "text": "Which is not the case if we have to introduce a new account type for every post-quantum algorithm"
+    },
+    {
+      "startMs": 1402000,
+      "endMs": 1405000,
+      "text": "that exists once it creates a new transaction type."
+    },
+    {
+      "startMs": 1405000,
+      "endMs": 1414000,
+      "text": "And then you have different kinds of EOAs that are determined by the way you create the private key in the first place."
+    },
+    {
+      "startMs": 1414000,
+      "endMs": 1419000,
+      "text": "And in the long run, it is possible that we can deprecate the EOA things entirely"
+    },
+    {
+      "startMs": 1419000,
+      "endMs": 1427000,
+      "text": "and all the product and infrastructure that manages EOAs including the ERC-167 ecosystem"
+    },
+    {
+      "startMs": 1427000,
+      "endMs": 1432000,
+      "text": "because we can fully transition to using only frame transactions."
+    },
+    {
+      "startMs": 1432000,
+      "endMs": 1436000,
+      "text": "And with the EOA-288, there are no rules and aggregations."
+    },
+    {
+      "startMs": 1436000,
+      "endMs": 1440000,
+      "text": "We can scale what we can do in that."
+    },
+    {
+      "startMs": 1440000,
+      "endMs": 1442000,
+      "text": "It's a great or logical addition."
+    },
+    {
+      "startMs": 1442000,
+      "endMs": 1444000,
+      "text": "Yeah, this is it."
+    },
+    {
+      "startMs": 1444000,
+      "endMs": 1446000,
+      "text": "Thank you."
+    }
+  ]
+}

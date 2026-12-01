@@ -1,0 +1,14 @@
+{
+  "name": "efds-outcomes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "media:plan": "python3 scripts/import-media.py --dry-run",
+    "media:import": "python3 scripts/import-media.py",
+    "film:render": "python3 scripts/edit-aftermovie.py",
+    "test:media": "python3 -m unittest discover -s scripts -p test_import_media.py -v",
+    "film:transcribe": "python3 scripts/transcribe-spoken-sources.py"
+  }
+}

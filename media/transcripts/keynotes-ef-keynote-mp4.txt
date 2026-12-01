@@ -1,0 +1,222 @@
+[00:00:00.000 --> 00:00:17.000] Hello everyone, my name is Alex Horstetter and today I'm going to talk about frame transactions AB8141 and its extensions and the architecture for account abstraction in the upcoming Kigota hardware.
+[00:00:17.000 --> 00:00:33.000] So, first of all, a short summary of what we are doing here. We have been trying to solve account abstraction for many years now, but the recent tech acceleration has made it more urgent than it has ever been.
+[00:00:33.000 --> 00:00:43.000] The changes are, of course, quantum computers are already poisonous of the algorithm we have been using for decades and especially on everything we are using in crypto.
+[00:00:43.000 --> 00:01:00.000] And AI also changed everything for us, changing the math and cryptography, our understanding of it, but it also changes the approach for security and offense and defense.
+[00:01:00.000 --> 00:01:07.720] And we had real-world events where organizations tried to effectively censor entire DeFi protocols,
+[00:01:07.720 --> 00:01:15.440] and they were very effective at it, and it made the censorship resistance very important to solve.
+[00:01:15.440 --> 00:01:22.360] And we live in a world of rising everyday surveillance, like all kinds of parties,
+[00:01:22.360 --> 00:01:29.760] and this is making OG privacy one of the most vital things in Ethereum.
+[00:01:29.760 --> 00:01:35.280] And Ethereum prepared a response for it with the upcoming Keyboard update.
+[00:01:35.280 --> 00:01:41.080] So, a short summary of what we'll learn there is, one is the new transaction type,
+[00:01:41.080 --> 00:01:50.280] the second update moves nuances to a special system contract to control them, and it's helpful for privacy goals.
+[00:01:50.280 --> 00:01:57.280] We create a special kind of storage, which is some kind of a ring buffer, which is helpful for the mempool,
+[00:01:57.280 --> 00:01:59.520] I'll go into details later.
+[00:01:59.520 --> 00:02:00.000] production
+[00:02:00.000 --> 00:02:06.000] to observe and assert the changes that happen during the validation and execution of the transaction.
+[00:02:06.000 --> 00:02:15.000] And we are obviously introducing inclusion which is supporting crane transaction, but also works for dataset transactions.
+[00:02:15.000 --> 00:02:22.000] So why do we need all these protocol changes? If we have not solved account abstraction already?
+[00:02:22.000 --> 00:02:26.000] Yes, and we actually did it already two times.
+[00:02:26.000 --> 00:02:32.000] We are talking about EAP 7.0.2 and EAP 7.0.7.
+[00:02:32.000 --> 00:02:39.000] These solutions, for example, one allows EOA to inject code into its address,
+[00:02:39.000 --> 00:02:46.000] and the other creates network partners that will send your transactions on chain for smart contract accounts.
+[00:02:46.000 --> 00:02:52.000] They do have obvious issues, one of them is they still require EOA somewhere in the process,
+[00:02:52.000 --> 00:02:58.000] and they don't solve cross-quantum security in any meaningful way.
+[00:02:58.000 --> 00:03:00.000] Second issue for 7.0.7.0,
+[00:03:00.000 --> 00:03:07.200] authorization specifically is it may not have the adoption that one could vote for in practice
+[00:03:07.920 --> 00:03:15.440] and it makes it very convenient to make a batch transaction and unfortunately the most common
+[00:03:15.440 --> 00:03:22.720] use of a batch transaction so far has been like sweeps so they have been used in many
+[00:03:22.720 --> 00:03:30.400] hacks they don't necessarily never enable hacks but you can see the headlines like finance was hacked
+[00:03:30.400 --> 00:03:40.080] with the 7702 and these things may make it like harder for users to be able to use in authorization
+[00:03:40.800 --> 00:03:47.040] and for ERC partners with them the most obvious bottleneck is that you need to find a boundary
+[00:03:47.040 --> 00:03:54.000] to translate it into the landing of the professional chain and they it is fundamentally a small like
+[00:03:54.960 --> 00:04:00.000] one thousand bundle of companies exist but like the top three would control like 80 percent of users
+[00:04:00.000 --> 00:04:05.240] operations and lend them with you, meaning that it is very hard to even design any kind
+[00:04:05.240 --> 00:04:11.880] of censorship resistance system on top of an, like, out-product of the ERC.
+[00:04:11.880 --> 00:04:18.920] Now, with the introduction of the native friend transaction type and basically native
+[00:04:18.920 --> 00:04:27.300] construction, we finally solved a long list of issues and problems that we had with EOAs.
+[00:04:27.300 --> 00:04:34.680] We are giving a few and native offer from leaky curves to arbitrary cryptography, and this
+[00:04:34.680 --> 00:04:38.260] will allow us to build, like, these post-partum systems.
+[00:04:38.260 --> 00:04:44.840] We introduced native e-learning to the users without having to, like, go through the hassle
+[00:04:44.840 --> 00:04:48.420] of using smart contract accounts.
+[00:04:48.420 --> 00:04:54.600] And moving all these features to the protocol can make smart accounts themselves safer and
+[00:04:54.600 --> 00:05:00.000] through the users' batch processing, like all users.
+[00:05:00.000 --> 00:05:10.000] because we obviously support EOS and we give this functionality to EOS even if you did not ever do something about your account.
+[00:05:10.000 --> 00:05:20.000] And we are given users alternative ways to pay cash fees for the first time to dissolve the name of a vendor network.
+[00:05:20.000 --> 00:05:29.000] And it is kind of obvious at this point that EOS, which is what most users still rely on, can no longer serve users.
+[00:05:29.000 --> 00:05:39.000] And the sooner we start the migration, the less painful it may end up being, and it becomes inevitable.
+[00:05:39.000 --> 00:05:48.000] So now I will do a quick but deep dive into the specification of AD 8.1.4.1 itself.
+[00:05:48.000 --> 00:05:53.000] So the first question is why do you call it frame transaction where does it name or not?
+[00:05:53.000 --> 00:06:00.000] So I guess you probably know all legacy transaction types have the things that we call a top-level call frame.
+[00:06:00.000 --> 00:06:06.000] where a legacy DOE makes an assembler call into its target contract.
+[00:06:06.000 --> 00:06:11.000] The target contract makes internal calls and they can be nested and do whatever they want.
+[00:06:11.000 --> 00:06:16.000] But the one call from DOE to the target is a top-level call frame.
+[00:06:16.000 --> 00:06:20.000] With frame transactions, there is no other one top-level call frame.
+[00:06:20.000 --> 00:06:26.000] The transaction is an array of call frames. This is why it's called frame transaction.
+[00:06:26.000 --> 00:06:36.000] A term I want to introduce is the part of the transaction that defines what we call validation prefix
+[00:06:36.000 --> 00:06:41.000] and the part that changes the state is the execution value of a frame transaction.
+[00:06:41.000 --> 00:06:47.000] So these frames are not just a badge, they have roles and meaning in the Ethereum protocol.
+[00:06:47.000 --> 00:06:54.000] So what are the roles? The innovative role here is a verified mode.
+[00:06:54.000 --> 00:07:00.000] A verified frame is what defines the validity of the transaction.
+[00:07:00.000 --> 00:07:06.000] Previously, a transaction led to the revert, but it's still valid and it lands on a chain.
+[00:07:06.000 --> 00:07:08.000] It depends on your norms and data.
+[00:07:08.000 --> 00:07:12.000] A frame transaction starts with execution and it's given this validation code,
+[00:07:12.000 --> 00:07:18.000] and if it does not succeed, it is not eligible to be included in the block.
+[00:07:18.000 --> 00:07:20.000] It's not for them.
+[00:07:20.000 --> 00:07:26.000] It is a static code, and it has to end with the execution of the special approved opcode,
+[00:07:26.000 --> 00:07:34.000] meaning the contract actually wants to do the action that it is going to do.
+[00:07:34.000 --> 00:07:37.000] Default is very simple and recognizable.
+[00:07:37.000 --> 00:07:39.000] It's from people who know what it's intended.
+[00:07:39.000 --> 00:07:45.000] It's just a call from the special entry point address to your smart account
+[00:07:45.000 --> 00:07:49.000] with the data you provide to interpret, like maybe an execute function.
+[00:07:49.000 --> 00:07:53.000] And the sender is a little bit different from that.
+[00:07:53.000 --> 00:08:00.000] With the sender, you make a call on the path of your smart account to a target contract.
+[00:08:00.000 --> 00:08:03.500] without invoking your smart account.
+[00:08:03.500 --> 00:08:08.500] So, your contract authorizes the protocol to make this call,
+[00:08:08.500 --> 00:08:12.500] which helps other entities understand what you are trying to do,
+[00:08:12.500 --> 00:08:15.000] because if it had to go through your execute function,
+[00:08:15.000 --> 00:08:18.000] it would change the behavior that other biocontracts
+[00:08:18.000 --> 00:08:21.500] would have a hard time than what the transaction really does.
+[00:08:21.500 --> 00:08:25.000] When I looked at a true opcode,
+[00:08:25.000 --> 00:08:29.000] the reason it exists is that you don't want an existing contract
+[00:08:29.000 --> 00:08:32.000] to suddenly approve transactions accidentally,
+[00:08:32.000 --> 00:08:34.000] because you called it and it did not revert.
+[00:08:34.000 --> 00:08:37.500] So, it has to say what exactly it is approving.
+[00:08:37.500 --> 00:08:41.500] It can approve the payment of the transaction gas fees,
+[00:08:41.500 --> 00:08:43.500] or it can approve it in execution.
+[00:08:43.500 --> 00:08:48.500] So, in this way, you can have the contracts that we call Paymas,
+[00:08:48.500 --> 00:08:49.500] because there's a board,
+[00:08:49.500 --> 00:08:52.500] which is only in the transaction to pay its gas fees.
+[00:08:52.500 --> 00:08:55.500] And, of course, you can approve both in one call
+[00:08:55.500 --> 00:08:58.000] and then make these similar account transactions.
+[00:08:58.000 --> 00:09:00.000] We're up to date.
+[00:09:00.000 --> 00:09:08.000] This is a diagram of the actual RLB payload of the frame transaction.
+[00:09:08.000 --> 00:09:16.000] So, notice how frames is a nested array that is similar to a batch of executed calls.
+[00:09:16.000 --> 00:09:24.000] And it has all the parameters that target and value in data you will get from a call and specific ones.
+[00:09:24.000 --> 00:09:34.000] Because the limits are currently defined in AP-1837 terms which is landing in Amsterdam in one way or another.
+[00:09:34.000 --> 00:09:38.000] And also I want to notice the signatures array.
+[00:09:38.000 --> 00:09:42.000] So, the RLB as a transaction would capsize this PRS thing and good luck.
+[00:09:42.000 --> 00:09:52.000] This one gives you an array of objects that the protocol will verify for you and tell the transaction how the validation works.
+[00:09:52.000 --> 00:09:56.000] So, this is how the object generally looks like.
+[00:09:56.000 --> 00:10:00.000] Like realistically, even with the account of it,
+[00:10:00.000 --> 00:10:06.000] we'll still have to ship some cryptography as a native protocol, quickly.
+[00:10:06.000 --> 00:10:12.000] It is not very practical to do arbitrary cryptography in the VM Cloud,
+[00:10:12.000 --> 00:10:20.000] especially at scale, like when you spend a huge amount of gas for every validation.
+[00:10:20.000 --> 00:10:27.000] So, we currently propose to support the existing T1 and P256 schemes,
+[00:10:27.000 --> 00:10:33.000] and this defines how the signature data is interpreted.
+[00:10:33.000 --> 00:10:37.000] But you can just say arbitrary, I mean, like you use your own cryptography
+[00:10:37.000 --> 00:10:41.000] if you roll it out in the VM code.
+[00:10:41.000 --> 00:10:47.000] And then you can use a notepad to check what is the status of your signatures
+[00:10:47.000 --> 00:10:50.000] that you brought in that connection.
+[00:10:50.000 --> 00:10:56.000] One thing I want to highlight is how we enshrined some design patterns,
+[00:10:56.000 --> 00:11:00.000] design patterns from account abstraction in the EAB 814.
+[00:11:00.000 --> 00:11:08.560] one design itself. So a very common use case is a Paymaster, which is a hardware that pays
+[00:11:08.560 --> 00:11:15.600] from the gas fees for your transaction if some third-party approve that, which is often used
+[00:11:15.600 --> 00:11:24.240] in a really important role for other projects. And by making it canonical, we make it easier for
+[00:11:24.960 --> 00:11:31.280] clients in mempool nodes to implement the launch to specifically support these kinds of playbusters,
+[00:11:31.280 --> 00:11:39.280] which is helpful in propagating transactions through the mempool, that means mempool of zero.
+[00:11:41.280 --> 00:11:49.120] Another very important thing we are doing here is to give every EOE that has never deployed any
+[00:11:49.120 --> 00:11:56.560] service authorization, never done anything, and make default account code, because you sign
+[00:11:56.560 --> 00:12:00.000] a friend transaction in the correct way. During
+[00:12:00.000 --> 00:12:08.000] it's validation and evolution, your EOE will have this code. That is a code that verifies
+[00:12:08.000 --> 00:12:16.000] the ECB state signature of your EOE for one of the actions that you assigned, which is
+[00:12:16.000 --> 00:12:22.000] the first step of onboarding everybody on the affiliate of a smart account.
+[00:12:22.000 --> 00:12:33.000] Landsy transaction type have matching corresponding opcode to get phone data, gas, origin and stuff like that in some way.
+[00:12:33.000 --> 00:12:42.000] But with programmatic validation of transactions, you need to expose every parameter of your transaction to the EOE code.
+[00:12:42.000 --> 00:12:51.000] And because of the nested structure of the trend transaction payload, we have these two families of opcodes that we have to produce
+[00:12:51.000 --> 00:13:00.000] that allow you to inspect the data of your transaction. And you select which parameter you want to use the parameter ID
+[00:13:00.000 --> 00:13:07.000] the frame index that you are looking at, and it's helpful to tell you the details of the transaction.
+[00:13:07.000 --> 00:13:13.000] And for like fields that are dynamic in size, we have this copy and wallet that became similar to the copy.
+[00:13:13.000 --> 00:13:21.000] We learn that a lot, but we can read from the different dynamic sizes, but of the buffers and signatures of frame.
+[00:13:23.000 --> 00:13:30.000] A killer picture of frame transactions as far as I am concerned is its accessibility.
+[00:13:30.000 --> 00:13:41.000] It is obviously designed to be an extensive mechanism for future objects to build upon, improve the features in terms of the ones.
+[00:13:41.000 --> 00:13:51.000] And there are already three EAPs that are considered for fusion together with frame transactions for FOTA.
+[00:13:52.000 --> 00:13:56.000] And the fourth one is 8288.
+[00:13:56.000 --> 00:14:00.000] It's not being interviewed as for fusion, it's also considered.
+[00:14:00.000 --> 00:14:08.000] but it is a very promising approach and ideas about signature aggregation and proof aggregation
+[00:14:08.000 --> 00:14:19.000] did influence the design of H1.4.1 in many ways, which is important to note when understanding why some things are done later.
+[00:14:19.000 --> 00:14:31.000] The first one is the APH2.5.0 introduces keyed notes. What keyed notes means is that legacy transactions have one integer sequential notes
+[00:14:31.000 --> 00:14:39.000] and the problem with the sequential notes is that in any scenario you have two people using the same smart account
+[00:14:39.000 --> 00:14:46.000] they cannot do it on the same day. They need to create a combination mechanism so they don't invalidate each other's transactions
+[00:14:46.000 --> 00:14:56.000] and then both people are broadcasting continuously and this is giving some things like maybe you want to borrow the engines to use the same smart account
+[00:14:56.000 --> 00:15:00.000] and you just have teams operating on your company's account.
+[00:15:00.000 --> 00:15:07.060] and if you want to use the accession keys and use them in different environments.
+[00:15:07.060 --> 00:15:12.340] And with the key noses we create like multi-dimensional ones.
+[00:15:12.340 --> 00:15:18.860] So you can pick a lane for your noses and within this lane your noses is clenched up.
+[00:15:18.860 --> 00:15:26.800] And one use case it also enables additionally to multiple users, surprisingly, is privacy protocols.
+[00:15:26.800 --> 00:15:39.940] Where privacy protocols uses noses to basically create nullifiers and by turning the nullifiers obviously make a withdrawal from privacy rule.
+[00:15:39.940 --> 00:15:43.800] In the privacy rule is designed specifically for the bottom.
+[00:15:43.800 --> 00:15:56.600] And APA 272 is being considered and introduces special kind of storage where everybody gets like 8,192 records that are in the room buffer
+[00:15:56.600 --> 00:16:00.000] that was you at the 1931 and you will say
+[00:16:00.000 --> 00:16:08.960] oldest one and it's very helpful for privacy protocols if you want to broadcast these transactions
+[00:16:08.960 --> 00:16:16.640] in a public network because of the limitations of each storage you want to be accessible.
+[00:16:18.560 --> 00:16:37.520] And the AK-7906, this may be like the most relevant tool that the Defense and Security Summit, what it allows you to do is it gives you opcode that allows you to observe an iterator of every state change that happened during your transaction.
+[00:16:38.160 --> 00:16:44.720] So you can see every state change, every balance change, every event that was emitted, like you cannot hide any change from it.
+[00:16:45.280 --> 00:16:49.920] And there is a special assertion frame in the end of your transaction.
+[00:16:49.920 --> 00:17:00.000] So once you run the execution and you make all your calls and then turn it off, the last frame is to observe everything that happened in your transaction.
+[00:17:00.000 --> 00:17:08.000] And if your last frame, the third frame deems that the transaction is not valid, all the
+[00:17:08.000 --> 00:17:10.000] state changes that the transaction data runs over.
+[00:17:10.000 --> 00:17:18.000] So this allows you to create policies that don't rely on checking the state that you
+[00:17:18.000 --> 00:17:19.000] know you had to check.
+[00:17:19.000 --> 00:17:26.000] You can basically run the simulation, write down the slot that you saw being changed,
+[00:17:26.000 --> 00:17:29.000] sign that outcome, and shoot.
+[00:17:29.000 --> 00:17:36.000] And if something else changed unexpectedly for you, the transaction gets excluded.
+[00:17:36.000 --> 00:17:43.000] I would like to invite everybody to the workshop that I will be doing on AB79.06 on Friday, November
+[00:17:43.000 --> 00:17:47.000] 6th at 2:00 p.m. in the main room.
+[00:17:47.000 --> 00:17:57.000] Next, AB288 talks about how the verified frames, they are static ABM execution, which is realistic,
+[00:17:57.000 --> 00:18:00.000] She just drops it, we drop the view, and...
+[00:18:00.000 --> 00:18:08.000] start and approve. And this will allow us to do like very heavy computation in the AVM code,
+[00:18:08.000 --> 00:18:16.000] and we won't even have to force the block builder to re-verify the post-frontal signature
+[00:18:16.000 --> 00:18:22.000] validation, where we can have mempool nodes periodically create a recursive proof of
+[00:18:22.000 --> 00:18:30.000] every production that it has seen being like valid at that point. Like it is a very early
+[00:18:30.000 --> 00:18:42.000] stage. It has been proposed by Tali Kutern and Tomas Koratia. This idea of extracting validation into a separate
+[00:18:42.000 --> 00:18:54.000] aggregated proof has been informative for how trend transactions are distributed. Now the hard, actually the only
+[00:18:54.000 --> 00:19:00.000] and the hardest part of designing account construction is finding a way to
+[00:19:00.000 --> 00:19:07.000] this transaction to the mempool and even for a local loan to maintain the mempool of account-obstracted transactions.
+[00:19:07.000 --> 00:19:12.000] Because latest transactions are so simple, just easy to cover, check out that you are good,
+[00:19:12.000 --> 00:19:17.000] there is no complexity in there and you cannot invalidate the transaction by doing something else.
+[00:19:17.000 --> 00:19:24.000] So it's account-obstracted validating execution of the code to find the validity of your transaction.
+[00:19:24.000 --> 00:19:32.000] And you need to know the code executed and have the state that this code read to even decide if the transaction was valid.
+[00:19:32.000 --> 00:19:40.000] And it is hard for me to solve, because ideally you want to have this validation completely sandboxed and parallelizable,
+[00:19:40.000 --> 00:19:47.000] so that you are building a block, you can just run all the validations in parallel, throw away the ones that were invalid,
+[00:19:47.000 --> 00:19:51.000] just assemble the block on the valid ones and move on.
+[00:19:51.000 --> 00:19:55.000] And on the other hand, the worst thing that can happen to you when you are building a block
+[00:19:55.000 --> 00:20:00.000] is that you take one transaction from the mempool, you add it and it changes some state
+[00:20:00.000 --> 00:20:06.500] Everything you have ever seen in a mempool becomes embodied and you can no longer move the block because you run out.
+[00:20:06.500 --> 00:20:16.500] So this is what we call a mass mempool invalidation thread and it can be a major dose factor in an account of structure design for mempools.
+[00:20:16.500 --> 00:20:29.500] And the solution we have for it is basically mempool validation rules and the strategy means that
+[00:20:29.500 --> 00:20:34.500] the validation code does not have like full access to the mem.
+[00:20:34.500 --> 00:20:48.500] You can delete some opcodes that allow you to inspect the external reality like block caches, timestamps and other things that can indicate that it is like something changed or that it is origin.
+[00:20:48.500 --> 00:20:59.000] You can also like only allow state access to the one you can predict for example in 8.1.1 the validation is only allowed to read
+[00:20:59.000 --> 00:21:00.000] It's an internal status.
+[00:21:00.000 --> 00:21:05.000] state of your smart account. So if you have admins, you can read your admins, sure, but
+[00:21:05.000 --> 00:21:09.500] you cannot go and check with somebody who has a lot of USDC and then you can find somebody
+[00:21:09.500 --> 00:21:15.500] in your transaction, because that would allow validations. And if you are using a paymaster,
+[00:21:15.500 --> 00:21:21.500] you are not allowed to use economical. So no instrumental support for that particular
+[00:21:21.500 --> 00:21:28.500] code, and they try to copy your policies for economical paymaster, use that. And you do
+[00:21:28.500 --> 00:21:35.500] this together, makes the transaction very much eligible for inclusion lists from AP
+[00:21:35.500 --> 00:21:43.500] 78 or 1. But I want to highlight the limitations, they are not on a protocol level, they are
+[00:21:43.500 --> 00:21:49.500] on mempool level. The protocol sees the transaction and does whatever it wants and is valid, it
+[00:21:49.500 --> 00:21:54.500] is still valid transaction, but the mempool node will not propagate the transaction, they
+[00:21:54.500 --> 00:22:00.000] don't know how to work. And this distinction is important because
+[00:22:00.000 --> 00:22:05.880] changing mempool rules is way easier than changing the concepts. We just need mempool
+[00:22:05.880 --> 00:22:11.760] nodes to agree, or most mempool nodes to agree on what the rules are. There are already two
+[00:22:11.760 --> 00:22:21.560] proposals that exist to how to extend the mempool rules. One of them is so-called Matcha by SoyScore,
+[00:22:21.560 --> 00:22:34.580] another one is DRC-48421, which introduces more permissive rules for mempool, but the team I defend
+[00:22:34.580 --> 00:22:47.060] is AccessMailWrites. We will have a workshop on it later. Finally, I want to explain how I see any
+[00:22:47.060 --> 00:22:54.060] so section elaborate transaction schemes with you. That's a lot of complexity. I believe
+[00:22:54.060 --> 00:23:00.000] this complexity is more than justified, because there is no better
+[00:23:00.000 --> 00:23:07.000] For one, it may be that we don't need any more transaction types with account construction.
+[00:23:07.000 --> 00:23:08.000] We've solved it.
+[00:23:08.000 --> 00:23:10.000] We can do the implementation.
+[00:23:10.000 --> 00:23:15.000] There is nothing that may be required for post-quantum.
+[00:23:15.000 --> 00:23:22.000] Which is not the case if we have to introduce a new account type for every post-quantum algorithm
+[00:23:22.000 --> 00:23:25.000] that exists once it creates a new transaction type.
+[00:23:25.000 --> 00:23:34.000] And then you have different kinds of EOAs that are determined by the way you create the private key in the first place.
+[00:23:34.000 --> 00:23:39.000] And in the long run, it is possible that we can deprecate the EOA things entirely
+[00:23:39.000 --> 00:23:47.000] and all the product and infrastructure that manages EOAs including the ERC-167 ecosystem
+[00:23:47.000 --> 00:23:52.000] because we can fully transition to using only frame transactions.
+[00:23:52.000 --> 00:23:56.000] And with the EOA-288, there are no rules and aggregations.
+[00:23:56.000 --> 00:24:00.000] We can scale what we can do in that.
+[00:24:00.000 --> 00:24:02.000] It's a great or logical addition.
+[00:24:02.000 --> 00:24:04.000] Yeah, this is it.
+[00:24:04.000 --> 00:24:06.000] Thank you.

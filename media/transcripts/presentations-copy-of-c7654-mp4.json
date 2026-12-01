@@ -1,0 +1,279 @@
+{
+  "source": {
+    "group": "presentations",
+    "id": "1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj",
+    "name": "Copy of C7654.MP4",
+    "bytes": 3691205023,
+    "url": "https://drive.google.com/file/d/1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 282.772608,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 60,
+      "segments": 7
+    },
+    {
+      "startSeconds": 60,
+      "endSeconds": 120,
+      "segments": 13
+    },
+    {
+      "startSeconds": 120,
+      "endSeconds": 180,
+      "segments": 11
+    },
+    {
+      "startSeconds": 180,
+      "endSeconds": 240,
+      "segments": 9
+    },
+    {
+      "startSeconds": 240,
+      "endSeconds": 282.772608,
+      "segments": 7
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 12000,
+      "text": "So the topic was about AI and security and mainly the main question we were trying to solve"
+    },
+    {
+      "startMs": 12000,
+      "endMs": 21000,
+      "text": "is whether AI's how good are AI at doing their security targets."
+    },
+    {
+      "startMs": 21000,
+      "endMs": 45000,
+      "text": "So let's start from the beginning."
+    },
+    {
+      "startMs": 45000,
+      "endMs": 47000,
+      "text": "So what is AI audience actually?"
+    },
+    {
+      "startMs": 47000,
+      "endMs": 51000,
+      "text": "So AI audience is not that common."
+    },
+    {
+      "startMs": 51000,
+      "endMs": 57000,
+      "text": "I will just try to answer the main definition of what AI are asking AI to do."
+    },
+    {
+      "startMs": 57000,
+      "endMs": 60000,
+      "text": "Well basically AI is asking them to find"
+    },
+    {
+      "startMs": 60000,
+      "endMs": 64000,
+      "text": "all bugs in your face, right? This is a problem that AI is meant to do."
+    },
+    {
+      "startMs": 64000,
+      "endMs": 71000,
+      "text": "I mean, for bug bounty, you basically ask, \"Can you find a bug in a project?\""
+    },
+    {
+      "startMs": 71000,
+      "endMs": 77000,
+      "text": "But for AI athletes, you might be asking, \"Can you find all bugs in a project?\""
+    },
+    {
+      "startMs": 77000,
+      "endMs": 81000,
+      "text": "Normally, AI is not good at these types of problems."
+    },
+    {
+      "startMs": 81000,
+      "endMs": 85000,
+      "text": "So, AI is good at types of problems where you can verify the solution."
+    },
+    {
+      "startMs": 85000,
+      "endMs": 92000,
+      "text": "But if the solution to be verified, you have to include the work of solving the problem,"
+    },
+    {
+      "startMs": 92000,
+      "endMs": 96000,
+      "text": "like the case of AI athletes, it's not good enough."
+    },
+    {
+      "startMs": 96000,
+      "endMs": 98000,
+      "text": "Because it doesn't know when to do it."
+    },
+    {
+      "startMs": 98000,
+      "endMs": 105000,
+      "text": "And this is the kind of thing when Kasparov was trying to beat the group."
+    },
+    {
+      "startMs": 105000,
+      "endMs": 109000,
+      "text": "So, we are in this situation to see how good AI is."
+    },
+    {
+      "startMs": 109000,
+      "endMs": 115000,
+      "text": "We want to see if people can keep the Kasparov or agents can be viewed."
+    },
+    {
+      "startMs": 115000,
+      "endMs": 117000,
+      "text": "So, how are we going to do this?"
+    },
+    {
+      "startMs": 117000,
+      "endMs": 120000,
+      "text": "How are we going to evaluate AI athletes?"
+    },
+    {
+      "startMs": 120000,
+      "endMs": 126000,
+      "text": "How many of the people, apart from our table, do work with companies in terms of who's technology?"
+    },
+    {
+      "startMs": 129000,
+      "endMs": 133000,
+      "text": "There's a much more. So, it's interesting for you. How are we going to do this?"
+    },
+    {
+      "startMs": 134000,
+      "endMs": 141000,
+      "text": "So, our idea is basically to benchmark it within open contents, like do a competition process."
+    },
+    {
+      "startMs": 142000,
+      "endMs": 146000,
+      "text": "And to do this competition, we need some requirements, some conditions to be run."
+    },
+    {
+      "startMs": 147000,
+      "endMs": 152000,
+      "text": "So, the project should be private, it should be a new code base, otherwise it doesn't make sense."
+    },
+    {
+      "startMs": 153000,
+      "endMs": 157000,
+      "text": "I mean, everyone has a new benchmark, it's an old business audience, but it's not a good reference,"
+    },
+    {
+      "startMs": 158000,
+      "endMs": 162000,
+      "text": "because they have seen the bug somewhere, and it's a problem, and even if it's not a problem,"
+    },
+    {
+      "startMs": 163000,
+      "endMs": 165000,
+      "text": "the client might have a lasting agent on this project."
+    },
+    {
+      "startMs": 166000,
+      "endMs": 172000,
+      "text": "So, we want a new, fresh code base that is private, private, because we also don't want humans to be involved, have seen that code."
+    },
+    {
+      "startMs": 174000,
+      "endMs": 177000,
+      "text": "It's like publish it, everyone, run your agent on this and give us a record."
+    },
+    {
+      "startMs": 178000,
+      "endMs": 180000,
+      "text": "And we still do the audit of ourselves."
+    },
+    {
+      "startMs": 180000,
+      "endMs": 186800,
+      "text": "humans and to triage your results and like you do the comparison right and this way you can compare"
+    },
+    {
+      "startMs": 187920,
+      "endMs": 192960,
+      "text": "this is the idea that you came up with of course this has some problems and limitations"
+    },
+    {
+      "startMs": 194880,
+      "endMs": 201360,
+      "text": "one of the main problems here i mean incentives like agents builders could be very incentivized"
+    },
+    {
+      "startMs": 201360,
+      "endMs": 205680,
+      "text": "i mean you can sympathize with pools and prices and they are also incentivized to"
+    },
+    {
+      "startMs": 205680,
+      "endMs": 213280,
+      "text": "to see if their agents are very important how good they are and make use of marketing but for"
+    },
+    {
+      "startMs": 213280,
+      "endMs": 219840,
+      "text": "companies we don't want to get it as like we are benchmarking or like evaluating how good"
+    },
+    {
+      "startMs": 219840,
+      "endMs": 224880,
+      "text": "companies so that's why you have one division of companies we are trying to also solve we don't"
+    },
+    {
+      "startMs": 224880,
+      "endMs": 230800,
+      "text": "have it here also this this approach you want to do regularly so that you can always see how"
+    },
+    {
+      "startMs": 230800,
+      "endMs": 240000,
+      "text": "the main thing is that this is opportunistic you don't always get a project as a new project fails"
+    },
+    {
+      "startMs": 240000,
+      "endMs": 247000,
+      "text": "And once this happens, we need to take our opportunity for this to find all agents in the community."
+    },
+    {
+      "startMs": 247000,
+      "endMs": 253000,
+      "text": "And another problem is not comparable, because once you run it once, you cannot run it again on that project anymore,"
+    },
+    {
+      "startMs": 253000,
+      "endMs": 259000,
+      "text": "because it will have turned on your previous, on this project before, very small."
+    },
+    {
+      "startMs": 259000,
+      "endMs": 264000,
+      "text": "So, this is some limitations, but we are looking really serious if this would work,"
+    },
+    {
+      "startMs": 264000,
+      "endMs": 275000,
+      "text": "and of course, again, I will try to make some structure for it to be public and in place for people to start to test on the NHS."
+    },
+    {
+      "startMs": 275000,
+      "endMs": 276000,
+      "text": "Thank you."
+    },
+    {
+      "startMs": 276000,
+      "endMs": 277000,
+      "text": "Thank you."
+    }
+  ]
+}

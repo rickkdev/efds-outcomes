@@ -1,0 +1,219 @@
+{
+  "aftermovie": {
+    "output": "aftermovie.mp4",
+    "duration_seconds": 60,
+    "edit_list": "media/aftermovie-edit.json",
+    "audio": "Original interview speech, licensed jazz and mechanical click accents. No added conference-noise layer.",
+    "speech_sources": [
+      {
+        "file": "assets/media/real-voices/reel-9.mp4",
+        "driveId": "1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk",
+        "start": 18.92,
+        "duration": 4.2,
+        "at": 0
+      },
+      {
+        "file": "assets/media/hot-take-1.mp4",
+        "driveId": "17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM",
+        "start": 0,
+        "duration": 4,
+        "at": 8.8
+      },
+      {
+        "file": "assets/media/hot-take-1.mp4",
+        "driveId": "17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM",
+        "start": 10.4,
+        "duration": 6.36,
+        "at": 12.8
+      },
+      {
+        "file": "assets/media/real-voices/reel-7B.mp4",
+        "driveId": "1kAeK7ccKJEmk2vJJqhiu1e_noOD1ce0V",
+        "start": 27.4,
+        "duration": 4.4,
+        "at": 21.6
+      },
+      {
+        "file": "assets/media/real-voices/reel-5A.mp4",
+        "driveId": "1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi",
+        "start": 17.84,
+        "duration": 6.72,
+        "at": 29.2
+      },
+      {
+        "file": "assets/media/real-voices/reel-5A.mp4",
+        "driveId": "1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi",
+        "start": 25.36,
+        "duration": 2.92,
+        "at": 35.92
+      },
+      {
+        "file": "assets/media/real-voices/reel-8B.mp4",
+        "driveId": "1PqfWc05tKmS09XnNVQ9_SiUE_66bplPz",
+        "start": 39.24,
+        "duration": 6.56,
+        "at": 42.4
+      },
+      {
+        "file": "assets/media/real-voices/reel-9.mp4",
+        "driveId": "1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk",
+        "start": 101.54,
+        "duration": 5.76,
+        "at": 50
+      },
+      {
+        "file": "assets/media/real-voices/reel-9.mp4",
+        "driveId": "1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk",
+        "start": 109.56,
+        "duration": 0.4,
+        "at": 56
+      }
+    ],
+    "music": {
+      "path": "assets/media/music/george-street-shuffle.mp3",
+      "start": 0,
+      "tempo": 0.9803921568627451,
+      "volume": 0.5,
+      "credit": "George Street Shuffle by Kevin MacLeod (incompetech.com), licensed CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300035",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "visual_sources": [
+      {
+        "file": "assets/media/montage/C0045.mp4",
+        "source": {
+          "sourceId": "1PJ04FY1J9tV50qUfYdjhAXw4NXSHV-Q-",
+          "original": "Copy of C0045.MP4",
+          "format": "Google Drive 720p playback video; original speed"
+        }
+      },
+      {
+        "file": "assets/media/montage/C7584.mp4",
+        "source": {
+          "sourceId": "1em4eitIVBLoRMlZ3AwIgcyjzRdSfdkHG",
+          "original": "Copy of C7584.MP4",
+          "format": "Google Drive 720p playback video; original speed"
+        }
+      },
+      {
+        "file": "assets/media/montage/C7632.mp4",
+        "source": {
+          "sourceId": "1oi_p6pY-uavYbOp52kYDwBQTd-u-g12E",
+          "original": "Copy of C7632.MP4",
+          "format": "Google Drive 720p playback video; original speed"
+        }
+      },
+      {
+        "file": "assets/media/montage/C7594.mp4",
+        "source": {
+          "sourceId": "1VWTdd9olLgn5UXxm0JttotnRwgNu84hB",
+          "original": "Copy of C7594.MP4",
+          "format": "Google Drive 720p playback video; original speed"
+        }
+      },
+      {
+        "file": "assets/media/montage/C7558.mp4",
+        "source": {
+          "sourceId": "1LwxpMerNrdUhWuuUW8wUFI2eFBffE9kX",
+          "original": "Copy of C7558.MP4",
+          "format": "Google Drive 720p playback video; original speed"
+        }
+      },
+      {
+        "file": "assets/media/montage/C0043.mp4",
+        "source": {
+          "sourceId": "13nhVoWabUPVOd2K1aDzM_T8s8maRKijf",
+          "original": "Copy of C0043.MP4",
+          "format": "Google Drive 720p playback video; original speed"
+        }
+      },
+      {
+        "file": "assets/media/montage/C7538.mp4",
+        "source": {
+          "sourceId": "19TXbQiAJcMfJ8tycN9wBE21N6MQuB3CR",
+          "original": "Copy of C7538.MP4",
+          "format": "Google Drive 720p playback video; original speed"
+        }
+      },
+      {
+        "file": "assets/media/montage/C7548.mp4",
+        "source": {
+          "sourceId": "1KTUw9nRrMMJ_TBwAyWZQtfuDxEkJOsgK",
+          "original": "Copy of C7548.MP4",
+          "format": "Google Drive 720p playback video; original speed"
+        }
+      },
+      {
+        "file": "assets/media/montage/C7601.mp4",
+        "source": {
+          "sourceId": "1-NXlDpy_SedsODtZU1Lb5_vOnbw6RobC",
+          "original": "Copy of C7601.MP4",
+          "format": "Google Drive 720p playback video; original speed"
+        }
+      },
+      {
+        "file": "assets/media/montage/C0044.mp4",
+        "source": {
+          "sourceId": "1wNhtYICSymxfyp126YO2t37ZDWnKpL58",
+          "original": "Copy of C0044.MP4",
+          "format": "Google Drive 720p playback video; original speed"
+        }
+      },
+      {
+        "file": "assets/media/montage/C7590.mp4",
+        "source": {
+          "sourceId": "12fDN-zBPhmEcb-jb83AeZ2H82-LqJSZ-",
+          "original": "Copy of C7590.MP4",
+          "format": "Google Drive 720p playback video; original speed"
+        }
+      },
+      {
+        "file": "assets/media/montage/C7617.mp4",
+        "source": {
+          "sourceId": "1SaxiKHmCfb91KzKL5-G3eDjCAYPLtpKT",
+          "original": "Copy of C7617.MP4",
+          "format": "Google Drive 720p playback video; original speed"
+        }
+      },
+      {
+        "file": "assets/media/montage/C0042.mp4",
+        "source": {
+          "sourceId": "13ewCZNZOnUR4vlKuEUQzGbDqGwwBOlmo",
+          "original": "Copy of C0042.MP4",
+          "format": "Google Drive 720p playback video; original speed"
+        }
+      }
+    ]
+  },
+  "interviews": [
+    {
+      "file": "hot-take-1.mp4",
+      "original": "Vertical reel 1A.mp4",
+      "driveId": "17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM"
+    },
+    {
+      "file": "hot-take-2.mp4",
+      "original": "Vertical reel 3B.mp4",
+      "driveId": "1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ"
+    },
+    {
+      "file": "hot-take-4.mp4",
+      "original": "Vertical reel 8A.mp4",
+      "driveId": "1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6"
+    }
+  ],
+  "photos": [
+    {
+      "file": "summit-room.jpg",
+      "driveId": "1ukF4GLXPaQgpRY8i2kUqnlgP1hJ3rFbe"
+    },
+    {
+      "file": "summit-discussion.jpg",
+      "driveId": "1S2J-ddJNc-BBjfwOSL5vnzdboXSzmKJC"
+    },
+    {
+      "file": "summit-wide.jpg",
+      "driveId": "1YKXhIEJsnxgx1wYkl2IT1H94OdWoN5aE"
+    }
+  ]
+}

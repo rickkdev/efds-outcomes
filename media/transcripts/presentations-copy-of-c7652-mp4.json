@@ -1,0 +1,179 @@
+{
+  "source": {
+    "group": "presentations",
+    "id": "1SC2Pje5_deVUgndHYnzb534_94KqAit3",
+    "name": "Copy of C7652.MP4",
+    "bytes": 604134907,
+    "url": "https://drive.google.com/file/d/1SC2Pje5_deVUgndHYnzb534_94KqAit3/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 45.186032,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 45.186032,
+      "segments": 31
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 1000,
+      "text": "How are you?"
+    },
+    {
+      "startMs": 1000,
+      "endMs": 2000,
+      "text": "How are you?"
+    },
+    {
+      "startMs": 2000,
+      "endMs": 3000,
+      "text": "Are you okay?"
+    },
+    {
+      "startMs": 3000,
+      "endMs": 4000,
+      "text": "How are you?"
+    },
+    {
+      "startMs": 4000,
+      "endMs": 5000,
+      "text": "This one."
+    },
+    {
+      "startMs": 5000,
+      "endMs": 6000,
+      "text": "This one."
+    },
+    {
+      "startMs": 6000,
+      "endMs": 7000,
+      "text": "This one."
+    },
+    {
+      "startMs": 7000,
+      "endMs": 8000,
+      "text": "Okay."
+    },
+    {
+      "startMs": 8000,
+      "endMs": 9000,
+      "text": "Test."
+    },
+    {
+      "startMs": 9000,
+      "endMs": 10000,
+      "text": "Okay."
+    },
+    {
+      "startMs": 10000,
+      "endMs": 11000,
+      "text": "Test."
+    },
+    {
+      "startMs": 11000,
+      "endMs": 12000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 12000,
+      "endMs": 13000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 13000,
+      "endMs": 14000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 14000,
+      "endMs": 15000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 15000,
+      "endMs": 16000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 16000,
+      "endMs": 17000,
+      "text": "Okay."
+    },
+    {
+      "startMs": 17000,
+      "endMs": 18000,
+      "text": "Test."
+    },
+    {
+      "startMs": 18000,
+      "endMs": 19000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 19000,
+      "endMs": 20000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 20000,
+      "endMs": 21000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 21000,
+      "endMs": 22000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 22000,
+      "endMs": 23000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 23000,
+      "endMs": 24000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 24000,
+      "endMs": 25000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 25000,
+      "endMs": 26000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 26000,
+      "endMs": 27000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 27000,
+      "endMs": 28000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 28000,
+      "endMs": 29000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 29000,
+      "endMs": 30000,
+      "text": "I'm going to go to the right screen."
+    },
+    {
+      "startMs": 30000,
+      "endMs": 44000,
+      "text": "I'm going to go to the right screen."
+    }
+  ]
+}

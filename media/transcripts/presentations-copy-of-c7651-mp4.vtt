@@ -1,0 +1,202 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.000
+Alright.
+
+00:00:10.000 --> 00:00:11.000
+Okay.
+
+00:00:12.000 --> 00:00:13.000
+Okay, yeah.
+
+00:00:14.000 --> 00:00:16.000
+So you, you've loved a bunch of people.
+
+00:00:17.000 --> 00:00:19.000
+And it's around here we'll discuss the future threats.
+
+00:00:20.000 --> 00:00:22.000
+We discussed a few potential options.
+
+00:00:23.000 --> 00:00:26.000
+Uh, such as Agent Swarms when we walk.
+
+00:00:27.000 --> 00:00:31.000
+And I left myself inside to go with one that's a little...
+
+00:00:32.000 --> 00:00:38.000
+I decided to go, um, with something that affected even that well.
+
+00:00:39.000 --> 00:00:40.000
+Let me stop the stage.
+
+00:00:41.000 --> 00:00:43.000
+Um, we're gonna...
+
+00:00:44.000 --> 00:00:45.000
+Okay, yeah.
+
+00:00:46.000 --> 00:00:52.000
+So imagine we're in a future world, there's like, you know, Moon L2, Mars L2, Agent Swarms when we walk.
+
+00:00:53.000 --> 00:00:54.000
+They're hacking every node.
+
+00:00:54.000 --> 00:00:57.000
+We have like a hundred billion line, five promoted and inferior clients.
+
+00:00:58.000 --> 00:01:00.000
+And suddenly there's, you know...
+
+00:01:00.000 --> 00:01:08.000
+a problem of the internet, and for an unknown amount of time, the actual internet itself is going to be partitioned.
+
+00:01:08.000 --> 00:01:12.000
+So it's a very brief 2027.
+
+00:01:12.000 --> 00:01:23.000
+Alright, so just a very bare bones of Ethereum consensus, more or less, you need two-thirds of the stake,
+
+00:01:23.000 --> 00:01:32.000
+otherwise you're not going to form finality, and you'll start, you'll basically just, not really anywhere,
+
+00:01:32.000 --> 00:01:40.000
+you'll start penalizing parts of the stake that are on your island, and maybe eventually penalize at the point where you can't form consensus,
+
+00:01:40.000 --> 00:01:43.000
+and then there might be a consensus break.
+
+00:01:43.000 --> 00:01:52.000
+And based on how long this is, this might be a recoverable or not recoverable consensus break.
+
+00:01:52.000 --> 00:02:00.000
+And so we, we thought of some prep balls in this circumstance of where we have a,
+
+00:02:00.000 --> 00:02:06.560
+internet and obviously discuss that this would have repercussions for much broader forms of
+
+00:02:06.560 --> 00:02:11.360
+infrastructure but we thought hey the ethereum network actually might be something that you
+
+00:02:11.360 --> 00:02:17.920
+really do want to rely on as a decentralized network in such a circumstance um so there's
+
+00:02:17.920 --> 00:02:22.960
+plastic replay packs i mean this is not unique any kind of work the only things that you might
+
+00:02:22.960 --> 00:02:29.120
+have forks that are quite long-lived here and depending on what kind of transactions you make
+
+00:02:30.000 --> 00:02:34.560
+um they could then be replayed if it turns out that you're you know your entire island with
+
+00:02:34.560 --> 00:02:41.760
+the internet up for life definitely one thing is that the oracle model breaks down the internet is
+
+00:02:41.760 --> 00:02:51.440
+partitioned um a lot of a lot of the way we consider assets on ethereum is the idea that there's one
+
+00:02:51.440 --> 00:03:00.000
+price so there if you consider oracles i mean you can do various things
+
+00:03:00.000 --> 00:03:07.000
+to try and be less susceptible to oracle manipulation but you might have to put them at the cause.
+
+00:03:07.000 --> 00:03:10.000
+You might have to figure out how to do that.
+
+00:03:10.000 --> 00:03:15.000
+So, if you're in a world where this is a credible threat,
+
+00:03:15.000 --> 00:03:20.000
+one of the things we keep up with is that it would be good to have some super-nones.
+
+00:03:20.000 --> 00:03:25.000
+So, particularly, what would the super-nones be focused on?
+
+00:03:25.000 --> 00:03:32.000
+For example, it really depends what kind of model you have on how the internet still would happen.
+
+00:03:32.000 --> 00:03:38.000
+Let's say you really think that it would be regional in that, for whatever reason,
+
+00:03:38.000 --> 00:03:48.000
+intentional attack, you might want to plan a super-node that uses some backup technology,
+
+00:03:48.000 --> 00:03:52.000
+perhaps an EF launch a satellite.
+
+00:03:52.000 --> 00:03:58.000
+And the idea is that there would be solid degraded states,
+
+00:03:58.000 --> 00:04:00.000
+maybe at least...
+
+00:04:00.000 --> 00:04:10.800
+some consensus state of running a lower throughput or what have you based on the circumstance.
+
+00:04:12.800 --> 00:04:19.600
+Another thing is that this becomes a harsh reality that the internet fundamentally breaks.
+
+00:04:19.600 --> 00:04:23.600
+We might consider regional L2s.
+
+00:04:23.600 --> 00:04:28.600
+You know, I joked in this example, we have a moon L2, a Mars L2,
+
+00:04:28.600 --> 00:04:36.200
+both, you know, we're, in those cases, those aren't cases where we're so isolated,
+
+00:04:36.200 --> 00:04:40.200
+that it doesn't really make sense to have consensus.
+
+00:04:40.200 --> 00:04:46.600
+This is kind of a sad reality where we're kind of multiplying crypto to do this,
+
+00:04:46.600 --> 00:04:51.400
+but it could be practical in a case where the internet is truly pragmatic.
+
+00:04:54.200 --> 00:04:57.200
+I think there would be basic consumer protections,
+
+00:04:57.200 --> 00:05:00.000
+was, if this was a
+
+00:05:00.000 --> 00:05:23.000
+The knowledge that could be discovered for a while, it would show the tech finality issues, I mean a very basic thing is if you can't suddenly hit your RPC and it will all step down the money trade, but if you are and there's some sort of finality issues it probably should discourage major actions, it's similar to that you have for experience.
+
+00:05:25.000 --> 00:05:54.000
+And yeah, this might be proactive management for apps, so we have Jocelyn from updating, he was saying that, yeah, for them they would want to pause in such a scenario or they might accumulate that debt, but there's an interesting thing, if you truly have a network split, you might have a multi-sign that can connect to each other, so you have an interesting, yeah, if you're really prepared for such a scenario,
+
+00:05:54.000 --> 00:06:00.000
+do you have an interesting idea of like, do you actually prepare for the horse or you can...
+
+00:06:00.000 --> 00:06:12.000
+Paws independently in a region where you might have different you know or splits that might have the majority of it gets in your signature.
+
+00:06:12.000 --> 00:06:18.000
+And yeah, the takeaway is that Ethereum would be very weird if you have one money broke.
+
+00:06:18.000 --> 00:06:27.000
+And it would really require some credible threat modeling to prepare in general with Ethereum.
+
+00:06:27.000 --> 00:06:36.000
+But yeah, I mean, I think a lot of current, a lot of scary threats that we consider future threats are happening right now.
+
+00:06:36.000 --> 00:06:41.000
+So if you want to hook something that hopefully really is a future threat in the model.
+
+00:06:41.000 --> 00:06:45.000
+Something that we might have to prepare for more than one.
+
+00:06:45.000 --> 00:06:48.000
+That was a presentation.
+
+00:06:54.000 --> 00:06:56.000
+Great, I love this.
+
+00:06:56.000 --> 00:07:00.000
+I think next up we can do the form of a presentation table.
+
+00:07:00.000 --> 00:07:05.000
+and we will do next to the offset covers. Okay?

@@ -1,0 +1,273 @@
+{
+  "automaticTranscripts": true,
+  "sourcesExpected": 25,
+  "sources": [
+    {
+      "id": "17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM",
+      "name": "Copy of Vertical reel 1A.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 31.764898,
+      "segments": 10,
+      "reviewWarnings": []
+    },
+    {
+      "id": "1dNQwZHXoRWeVt7Zpdc8sC2LTKCD9rPcV",
+      "name": "Copy of Vertical reel 1B.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 75.813152,
+      "segments": 12,
+      "reviewWarnings": []
+    },
+    {
+      "id": "1ieqJqN9pfGFzQFAW2TE5X3WFJ1sHlgQ5",
+      "name": "Copy of Vertical reel 2.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 44.489433,
+      "segments": 7,
+      "reviewWarnings": []
+    },
+    {
+      "id": "1O9aWLmlGpWCA3xvOeSHOSwdl9Ao5ARf7",
+      "name": "Copy of Vertical reel 3A.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 34.017234,
+      "segments": 10,
+      "reviewWarnings": []
+    },
+    {
+      "id": "1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ",
+      "name": "Copy of Vertical reel 3B.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 29.373243,
+      "segments": 9,
+      "reviewWarnings": []
+    },
+    {
+      "id": "1PDQmE-dL8FTXp4u80vUplFbRvLSCbenk",
+      "name": "Copy of Vertical reel 4.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 78.181587,
+      "segments": 20,
+      "reviewWarnings": []
+    },
+    {
+      "id": "1I5Ijkj8MUgUdNTxr8ysSa0Q_d5Hfs2pi",
+      "name": "Copy of Vertical reel 5A.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 58.839365,
+      "segments": 18,
+      "reviewWarnings": []
+    },
+    {
+      "id": "1zZ5XpWd58Ijtu52SgcaYgV14QXFloZJP",
+      "name": "Copy of Vertical reel 5B.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 38.939864,
+      "segments": 11,
+      "reviewWarnings": []
+    },
+    {
+      "id": "1ciMVdKLICdU_Ya5rXsS0mQxJwn_KFcCo",
+      "name": "Copy of Vertical reel 6.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 79.551565,
+      "segments": 13,
+      "reviewWarnings": []
+    },
+    {
+      "id": "17h1ZvtMH6yLOaF8ZDaPEfqR4Hxcyumb0",
+      "name": "Copy of Vertical reel 7A.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 74.303855,
+      "segments": 12,
+      "reviewWarnings": []
+    },
+    {
+      "id": "1kAeK7ccKJEmk2vJJqhiu1e_noOD1ce0V",
+      "name": "Copy of Vertical reel 7B.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 71.5639,
+      "segments": 12,
+      "reviewWarnings": []
+    },
+    {
+      "id": "1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6",
+      "name": "Copy of Vertical reel 8A.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 47.206168,
+      "segments": 8,
+      "reviewWarnings": []
+    },
+    {
+      "id": "1PqfWc05tKmS09XnNVQ9_SiUE_66bplPz",
+      "name": "Copy of Vertical reel 8B.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 80.480363,
+      "segments": 13,
+      "reviewWarnings": []
+    },
+    {
+      "id": "1jBNWMzqYHlx5XdKtoCiuZ8-ypfdO68Mk",
+      "name": "Copy of Vertical reel 9.mp4",
+      "group": "interviews",
+      "status": "complete",
+      "durationSeconds": 110.271565,
+      "segments": 38,
+      "reviewWarnings": []
+    },
+    {
+      "id": "1HBWq58_4AcP_p9Ift6Wtubxs-fGJkJB5",
+      "name": "Copy of C7649.MP4",
+      "group": "presentations",
+      "status": "complete",
+      "durationSeconds": 151.742404,
+      "segments": 34,
+      "reviewWarnings": [
+        "Room-recorded speech; listen before publishing exact wording."
+      ]
+    },
+    {
+      "id": "1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg",
+      "name": "Copy of C7650.MP4",
+      "group": "presentations",
+      "status": "complete",
+      "durationSeconds": 230.45805,
+      "segments": 46,
+      "reviewWarnings": [
+        "Room-recorded speech; listen before publishing exact wording."
+      ]
+    },
+    {
+      "id": "18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL",
+      "name": "Copy of C7651.MP4",
+      "group": "presentations",
+      "status": "complete",
+      "durationSeconds": 431.101678,
+      "segments": 67,
+      "reviewWarnings": [
+        "Room-recorded speech; listen before publishing exact wording."
+      ]
+    },
+    {
+      "id": "1SC2Pje5_deVUgndHYnzb534_94KqAit3",
+      "name": "Copy of C7652.MP4",
+      "group": "presentations",
+      "status": "complete",
+      "durationSeconds": 45.186032,
+      "segments": 31,
+      "reviewWarnings": [
+        "Room-recorded speech; listen before publishing exact wording.",
+        "Repeated phrases detected; may include silence hallucinations or microphone setup."
+      ]
+    },
+    {
+      "id": "1aiA2hljE2BUmmJ_Dk7zPSNbWcNi0Z72x",
+      "name": "Copy of C7653.MP4",
+      "group": "presentations",
+      "status": "complete",
+      "durationSeconds": 519.407166,
+      "segments": 75,
+      "reviewWarnings": [
+        "Room-recorded speech; listen before publishing exact wording."
+      ]
+    },
+    {
+      "id": "1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj",
+      "name": "Copy of C7654.MP4",
+      "group": "presentations",
+      "status": "complete",
+      "durationSeconds": 282.772608,
+      "segments": 47,
+      "reviewWarnings": [
+        "Room-recorded speech; listen before publishing exact wording."
+      ]
+    },
+    {
+      "id": "1tFjRInzBKf1oDy8Ahk2opK0VTcBGfVXy",
+      "name": "Copy of C7655.MP4",
+      "group": "presentations",
+      "status": "complete",
+      "durationSeconds": 354.290068,
+      "segments": 70,
+      "reviewWarnings": [
+        "Room-recorded speech; listen before publishing exact wording."
+      ]
+    },
+    {
+      "id": "1mnToZQwKRkGxfZeaEQ7Xew8sRUF7EvSp",
+      "name": "Copy of C7656.MP4",
+      "group": "presentations",
+      "status": "complete",
+      "durationSeconds": 476.21805,
+      "segments": 65,
+      "reviewWarnings": [
+        "Room-recorded speech; listen before publishing exact wording."
+      ]
+    },
+    {
+      "id": "1rB7pQ1i_pZ5QpKqvGY8jNmJ8s4Oby9QA",
+      "name": "EF Keynote.mp4",
+      "group": "keynotes",
+      "status": "complete",
+      "durationSeconds": 1448.298231,
+      "segments": 222,
+      "reviewWarnings": [
+        "Room-recorded speech; listen before publishing exact wording."
+      ]
+    },
+    {
+      "id": "1s38kvvVdwTxNmtwpzkdSn9xgMNr51ed9",
+      "name": "Lido Keynote.mp4",
+      "group": "keynotes",
+      "status": "complete",
+      "durationSeconds": 1651.054875,
+      "segments": 212,
+      "reviewWarnings": [
+        "Room-recorded speech; listen before publishing exact wording."
+      ]
+    },
+    {
+      "id": "12Kb3OycU95xOayuTWvOCb10TVBa0QFxu",
+      "name": "Safe Keynote.mp4",
+      "group": "keynotes",
+      "status": "complete",
+      "durationSeconds": 1421.154104,
+      "segments": 218,
+      "reviewWarnings": [
+        "Room-recorded speech; listen before publishing exact wording."
+      ]
+    }
+  ],
+  "startedAt": "2026-12-01T10:59:20Z",
+  "sourcesComplete": 25,
+  "complete": true,
+  "groupCounts": {
+    "interviews": {
+      "expected": 14,
+      "complete": 14
+    },
+    "presentations": {
+      "expected": 8,
+      "complete": 8
+    },
+    "keynotes": {
+      "expected": 3,
+      "complete": 3
+    }
+  },
+  "totalDurationSeconds": 7866.479458,
+  "completedAt": "2026-12-01T10:59:20Z"
+}

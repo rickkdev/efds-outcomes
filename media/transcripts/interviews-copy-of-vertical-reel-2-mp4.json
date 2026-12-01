@@ -1,0 +1,59 @@
+{
+  "source": {
+    "group": "interviews",
+    "id": "1ieqJqN9pfGFzQFAW2TE5X3WFJ1sHlgQ5",
+    "name": "Copy of Vertical reel 2.mp4",
+    "bytes": 338535166,
+    "url": "https://drive.google.com/file/d/1ieqJqN9pfGFzQFAW2TE5X3WFJ1sHlgQ5/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 44.489433,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 44.489433,
+      "segments": 7
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 4800,
+      "text": "Do you think that, I mean, it's basically AI, like AI is the thing that is causing these problems."
+    },
+    {
+      "startMs": 5220,
+      "endMs": 12020,
+      "text": "Do you think we should pace the frontier? Where is your mind on pacing? Is it too late? Is it"
+    },
+    {
+      "startMs": 12020,
+      "endMs": 17280,
+      "text": "already going to cause these problems? Do we have to rip the bandaid off? What's your take on pacing"
+    },
+    {
+      "startMs": 17280,
+      "endMs": 24060,
+      "text": "and then maybe even hot takes on AI in general? If I had to give one hot take in the Ethereum"
+    },
+    {
+      "startMs": 24060,
+      "endMs": 33020,
+      "text": "security summit is that a lot of companies nowadays with the models out there, like it's"
+    },
+    {
+      "startMs": 33020,
+      "endMs": 36600,
+      "text": "a bit of a weird space right now for traditional auditing. It feels like a lot of the eye auditing"
+    },
+    {
+      "startMs": 36600,
+      "endMs": 44440,
+      "text": "is almost like a DevOps problem on us. So yeah, it is definitely a, I guess that would be my hot take right now."
+    }
+  ]
+}

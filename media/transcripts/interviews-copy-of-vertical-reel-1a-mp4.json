@@ -1,0 +1,74 @@
+{
+  "source": {
+    "group": "interviews",
+    "id": "17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM",
+    "name": "Copy of Vertical reel 1A.mp4",
+    "bytes": 242691091,
+    "url": "https://drive.google.com/file/d/17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 31.764898,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 31.764898,
+      "segments": 10
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 4000,
+      "text": "What's up? I'm Austin Griffith, and I'm here at the Ethereum Forward Defense Summit."
+    },
+    {
+      "startMs": 4500,
+      "endMs": 6280,
+      "text": "I'm here with Michael. Michael, how you doing?"
+    },
+    {
+      "startMs": 6480,
+      "endMs": 7260,
+      "text": "I'm doing pretty good."
+    },
+    {
+      "startMs": 7360,
+      "endMs": 9660,
+      "text": "Any hot takes on security right now?"
+    },
+    {
+      "startMs": 10400,
+      "endMs": 16780,
+      "text": "It's going to get worse, and I think that people are going to have to focus a lot on the off-chain infrastructure first"
+    },
+    {
+      "startMs": 16780,
+      "endMs": 20200,
+      "text": "before focusing on on-chain, just because as soon as you go cross-chain, you're going to need that as well."
+    },
+    {
+      "startMs": 20260,
+      "endMs": 24860,
+      "text": "So I've been kind of pushing that narrative of, I love account abstraction and everything I could bring,"
+    },
+    {
+      "startMs": 24960,
+      "endMs": 28340,
+      "text": "but off-chain infrastructure is where we're likely going to start with the majority of users."
+    },
+    {
+      "startMs": 28340,
+      "endMs": 31060,
+      "text": "- The Web 2 hacks rather than the Web 3 hacks."
+    },
+    {
+      "startMs": 31060,
+      "endMs": 31765,
+      "text": "- Exactly."
+    }
+  ]
+}

@@ -1,0 +1,1219 @@
+{
+  "source": {
+    "group": "keynotes",
+    "id": "1s38kvvVdwTxNmtwpzkdSn9xgMNr51ed9",
+    "name": "Lido Keynote.mp4",
+    "bytes": 3501581229,
+    "url": "https://drive.google.com/file/d/1s38kvvVdwTxNmtwpzkdSn9xgMNr51ed9/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 1651.054875,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 60,
+      "segments": 6
+    },
+    {
+      "startSeconds": 60,
+      "endSeconds": 120,
+      "segments": 3
+    },
+    {
+      "startSeconds": 120,
+      "endSeconds": 180,
+      "segments": 11
+    },
+    {
+      "startSeconds": 180,
+      "endSeconds": 240,
+      "segments": 9
+    },
+    {
+      "startSeconds": 240,
+      "endSeconds": 300,
+      "segments": 10
+    },
+    {
+      "startSeconds": 300,
+      "endSeconds": 360,
+      "segments": 10
+    },
+    {
+      "startSeconds": 360,
+      "endSeconds": 420,
+      "segments": 8
+    },
+    {
+      "startSeconds": 420,
+      "endSeconds": 480,
+      "segments": 14
+    },
+    {
+      "startSeconds": 480,
+      "endSeconds": 540,
+      "segments": 3
+    },
+    {
+      "startSeconds": 540,
+      "endSeconds": 600,
+      "segments": 9
+    },
+    {
+      "startSeconds": 600,
+      "endSeconds": 660,
+      "segments": 11
+    },
+    {
+      "startSeconds": 660,
+      "endSeconds": 720,
+      "segments": 2
+    },
+    {
+      "startSeconds": 720,
+      "endSeconds": 780,
+      "segments": 7
+    },
+    {
+      "startSeconds": 780,
+      "endSeconds": 840,
+      "segments": 10
+    },
+    {
+      "startSeconds": 840,
+      "endSeconds": 900,
+      "segments": 11
+    },
+    {
+      "startSeconds": 900,
+      "endSeconds": 960,
+      "segments": 3
+    },
+    {
+      "startSeconds": 960,
+      "endSeconds": 1020,
+      "segments": 9
+    },
+    {
+      "startSeconds": 1020,
+      "endSeconds": 1080,
+      "segments": 4
+    },
+    {
+      "startSeconds": 1080,
+      "endSeconds": 1140,
+      "segments": 3
+    },
+    {
+      "startSeconds": 1140,
+      "endSeconds": 1200,
+      "segments": 10
+    },
+    {
+      "startSeconds": 1200,
+      "endSeconds": 1260,
+      "segments": 12
+    },
+    {
+      "startSeconds": 1260,
+      "endSeconds": 1320,
+      "segments": 7
+    },
+    {
+      "startSeconds": 1320,
+      "endSeconds": 1380,
+      "segments": 7
+    },
+    {
+      "startSeconds": 1380,
+      "endSeconds": 1440,
+      "segments": 5
+    },
+    {
+      "startSeconds": 1440,
+      "endSeconds": 1500,
+      "segments": 10
+    },
+    {
+      "startSeconds": 1500,
+      "endSeconds": 1560,
+      "segments": 3
+    },
+    {
+      "startSeconds": 1560,
+      "endSeconds": 1620,
+      "segments": 9
+    },
+    {
+      "startSeconds": 1620,
+      "endSeconds": 1651.054875,
+      "segments": 6
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 11000,
+      "text": "So, let's talk about a pretty unusual thing, though very important these days, about an audit that narrates, or how we approach Evergreen Security United."
+    },
+    {
+      "startMs": 12000,
+      "endMs": 24000,
+      "text": "And we need to start with the following. I think we all agree that we all do audits for whatever we deploy on-chain, sometimes even for things we do off-chain."
+    },
+    {
+      "startMs": 25000,
+      "endMs": 29000,
+      "text": "But the problem is, we all do it wrong. And let me explain why."
+    },
+    {
+      "startMs": 30000,
+      "endMs": 40000,
+      "text": "So, this is the typical place of the audit within a vast development flow. It's at the very end. Right before release."
+    },
+    {
+      "startMs": 41000,
+      "endMs": 51000,
+      "text": "Almost exclusively for the on-chain market. The reason is simple. Audit is expensive, and you cannot run multiple audits without running out of money, right?"
+    },
+    {
+      "startMs": 53000,
+      "endMs": 60000,
+      "text": "So, that was the approach that helped through for basically my whole crypto career, and way before I joined crypto."
+    },
+    {
+      "startMs": 60000,
+      "endMs": 79640,
+      "text": "But this approach has a flaw. And it's not just that you have re-audit at the very end. It's that you usually extend timelines, because after the audit you usually need to fix stuff that has been discovered, then you need to re-audit, and then this process might repeat for quite a few times."
+    },
+    {
+      "startMs": 79640,
+      "endMs": 97720,
+      "text": "And believe me, I saw audits that have worked through this cycle for big projects, for big products, multiples of times. And by the way, off-chain parts, UIs, interfaces, and stuff like that are still untouched."
+    },
+    {
+      "startMs": 97720,
+      "endMs": 120000,
+      "text": "But what if, instead of doing this old-school approach, we accept the fact that we are living in a new reality, and we transition to an audit that does not begin at the beginning of the current feature or current release development, which doesn't end at the release."
+    },
+    {
+      "startMs": 120000,
+      "endMs": 126100,
+      "text": "which lasts all over, all over, for all development, for all releases."
+    },
+    {
+      "startMs": 127120,
+      "endMs": 133280,
+      "text": "And it is extended to the parts that we're usually never covered with audits."
+    },
+    {
+      "startMs": 133460,
+      "endMs": 137460,
+      "text": "They might have been covered with bounties or something like that, but not with audits."
+    },
+    {
+      "startMs": 138060,
+      "endMs": 140340,
+      "text": "Okay, so how do we achieve that?"
+    },
+    {
+      "startMs": 140560,
+      "endMs": 146100,
+      "text": "Good news is that frontier models these days, especially over the last year,"
+    },
+    {
+      "startMs": 146540,
+      "endMs": 151940,
+      "text": "became so powerful that you basically don't need to do much."
+    },
+    {
+      "startMs": 154480,
+      "endMs": 157040,
+      "text": "And they will do most of the habit."
+    },
+    {
+      "startMs": 157620,
+      "endMs": 162200,
+      "text": "So the main question now is, do we even need to do something?"
+    },
+    {
+      "startMs": 163020,
+      "endMs": 170760,
+      "text": "Maybe the approach to evergreen security is opening up your LLL or your agent of choice,"
+    },
+    {
+      "startMs": 171500,
+      "endMs": 176800,
+      "text": "typing in something like that, clicking enter, and hoping for the results."
+    },
+    {
+      "startMs": 177440,
+      "endMs": 180000,
+      "text": "Well, unfortunately, it wouldn't."
+    },
+    {
+      "startMs": 180000,
+      "endMs": 185900,
+      "text": "not work like that. But I have to admit that even by doing that at the Frontier model,"
+    },
+    {
+      "startMs": 185900,
+      "endMs": 191860,
+      "text": "you will already get a pretty good result. But still not enough. We can easily go a few"
+    },
+    {
+      "startMs": 191860,
+      "endMs": 199900,
+      "text": "steps ahead of that. So, introducing LIDO Lens, the LIDO's approach to evergreen security."
+    },
+    {
+      "startMs": 200460,
+      "endMs": 206340,
+      "text": "And to understand what Lens is, how it works, and how we tackle the things above just asking"
+    },
+    {
+      "startMs": 206340,
+      "endMs": 213580,
+      "text": "to make no mistakes and buy no bugs, we start with a core idea of this approach. And the"
+    },
+    {
+      "startMs": 213580,
+      "endMs": 219800,
+      "text": "core idea is basically a three-step thing. So, first of all, you need your agents to create"
+    },
+    {
+      "startMs": 219800,
+      "endMs": 226600,
+      "text": "a dossier about the project. And not just about the project itself, but about its surroundings,"
+    },
+    {
+      "startMs": 227020,
+      "endMs": 233120,
+      "text": "integrations, over and over and over again. So, you feed the majority of the information"
+    },
+    {
+      "startMs": 233120,
+      "endMs": 240000,
+      "text": "or all of the information that you have. And that specifically tasks agents to organize this"
+    },
+    {
+      "startMs": 240000,
+      "endMs": 245840,
+      "text": "data into a reliable database and this is a typical approach because i believe most of you"
+    },
+    {
+      "startMs": 245840,
+      "endMs": 252080,
+      "text": "do it for your repos right you have this knowledge base that makes it easier for agents to interact"
+    },
+    {
+      "startMs": 252080,
+      "endMs": 259600,
+      "text": "okay so the first step 3g obvious the second one is a little bit more nuanced and we will talk"
+    },
+    {
+      "startMs": 259600,
+      "endMs": 267280,
+      "text": "about it in a second how to utilize this this knowledge base to achieve sustainable and"
+    },
+    {
+      "startMs": 267280,
+      "endMs": 274000,
+      "text": "predictable results and the final thing that we need to wrap it up all into some readable actionable"
+    },
+    {
+      "startMs": 274000,
+      "endMs": 280800,
+      "text": "report okay let's have a close look at these steps so first of all again with us here i would not stop"
+    },
+    {
+      "startMs": 280800,
+      "endMs": 286000,
+      "text": "here for long it's pretty simple it's just a knowledge base regarding your project and refer"
+    },
+    {
+      "startMs": 286000,
+      "endMs": 291120,
+      "text": "to regarding all of the side projects of the connections and integrations and stuff like that"
+    },
+    {
+      "startMs": 291120,
+      "endMs": 294000,
+      "text": "again if you do this job every day nothing to cover here"
+    },
+    {
+      "startMs": 295680,
+      "endMs": 300000,
+      "text": "though the second thing is more interesting imagine you already have this knowledge that"
+    },
+    {
+      "startMs": 300000,
+      "endMs": 306040,
+      "text": "base. And we go back to this, do the audit make no mistakes? Well, in this list tab,"
+    },
+    {
+      "startMs": 306200,
+      "endMs": 310760,
+      "text": "the result will be better because you have the structured knowledge base that agent can"
+    },
+    {
+      "startMs": 310760,
+      "endMs": 316160,
+      "text": "already use. However, the depth and the coverage of the result will be pretty unpredictable."
+    },
+    {
+      "startMs": 316420,
+      "endMs": 321860,
+      "text": "So it might go like that, or like that, or whatever other result. But what we really"
+    },
+    {
+      "startMs": 321860,
+      "endMs": 329720,
+      "text": "want is we want something like that. And to achieve that, we select special agents like"
+    },
+    {
+      "startMs": 329720,
+      "endMs": 336620,
+      "text": "distinct agents, and we task them with a very limited scope to start from a very limited"
+    },
+    {
+      "startMs": 336620,
+      "endMs": 344620,
+      "text": "point, so that during one iteration or during one session of agent research, it can reach"
+    },
+    {
+      "startMs": 344620,
+      "endMs": 350760,
+      "text": "deep enough within the specified area, so that there will be as few blind spots as possible."
+    },
+    {
+      "startMs": 350900,
+      "endMs": 356000,
+      "text": "And then you repeat the process. For sure, most of your agents might reach out to the same"
+    },
+    {
+      "startMs": 356000,
+      "endMs": 360000,
+      "text": "or to take final points or findings from different startups."
+    },
+    {
+      "startMs": 360000,
+      "endMs": 367000,
+      "text": "And this is not a problem, we will figure it out at the last step, which is figuring out how to make a report."
+    },
+    {
+      "startMs": 367000,
+      "endMs": 375000,
+      "text": "And here, again, imagine we did two previous steps, so we have this here, and we have results of this focused area research."
+    },
+    {
+      "startMs": 375000,
+      "endMs": 384000,
+      "text": "Now the task is, how do we form a report out of that, so that we first of all not end up with something like this, just two findings."
+    },
+    {
+      "startMs": 384000,
+      "endMs": 393000,
+      "text": "100% confirmed with three proofs of concept and stuff like that, but the problem is that we are missing a lot of other things that might have been important,"
+    },
+    {
+      "startMs": 393000,
+      "endMs": 397000,
+      "text": "but we kicked them out because we were afraid of the noise."
+    },
+    {
+      "startMs": 397000,
+      "endMs": 405000,
+      "text": "The opposite side of the spectrum is, well, let's take a look at everything that at least distantly resembles something real."
+    },
+    {
+      "startMs": 405000,
+      "endMs": 413000,
+      "text": "And then we end up with a pile of nonsense, while the real findings are somewhere in between these two approaches."
+    },
+    {
+      "startMs": 413000,
+      "endMs": 420000,
+      "text": "And the key to achieve this point is to add this missing point."
+    },
+    {
+      "startMs": 420000,
+      "endMs": 424240,
+      "text": "part that is missing in the agents, which is human intuition and human input."
+    },
+    {
+      "startMs": 424240,
+      "endMs": 429920,
+      "text": "So to do that, our first few runs might indeed produce a lot of findings."
+    },
+    {
+      "startMs": 429920,
+      "endMs": 436180,
+      "text": "So we start with this excessive findings thing, but then we do a human-guided triage."
+    },
+    {
+      "startMs": 436180,
+      "endMs": 441900,
+      "text": "We assign severities, we assign sequences, we're saying this should definitely be fixed,"
+    },
+    {
+      "startMs": 441900,
+      "endMs": 442900,
+      "text": "keep track of it."
+    },
+    {
+      "startMs": 442900,
+      "endMs": 449240,
+      "text": "This, well, it's an absolute nonsense, throw it away and go to this category, and this"
+    },
+    {
+      "startMs": 449240,
+      "endMs": 453960,
+      "text": "is an accepted risk, okay, we do know that this is a real finding, but please stop showing"
+    },
+    {
+      "startMs": 453960,
+      "endMs": 458380,
+      "text": "it like every five minutes or in a hundred thousand different forms."
+    },
+    {
+      "startMs": 458380,
+      "endMs": 464080,
+      "text": "Okay, so that was the description of the core idea, like core principles, and as you can"
+    },
+    {
+      "startMs": 464080,
+      "endMs": 469700,
+      "text": "see, each and every one of you can easily, easily implement these principles just by asking"
+    },
+    {
+      "startMs": 469700,
+      "endMs": 472200,
+      "text": "your agents to build something like that."
+    },
+    {
+      "startMs": 472200,
+      "endMs": 473200,
+      "text": "Cool."
+    },
+    {
+      "startMs": 473200,
+      "endMs": 478480,
+      "text": "Now let's take a look at the actual engine and how we implement these principles in practice"
+    },
+    {
+      "startMs": 478480,
+      "endMs": 480000,
+      "text": "and what our mother"
+    },
+    {
+      "startMs": 480000,
+      "endMs": 500880,
+      "text": "other traits that you might be interested in. And here, the key idea that we're going to be utilizing is that context matters. If we take these first principles, these basic ideas, straight as I explain that, it will work for, I don't know, a small product, maybe a small DeFi application."
+    },
+    {
+      "startMs": 500880,
+      "endMs": 517560,
+      "text": "But as soon as you move to the scale of LIDA or Aave or any other major DeFi application, you will never fit all that you need, like all of the context about the project integration and stuff. And that's into context window of even the most advanced model."
+    },
+    {
+      "startMs": 517560,
+      "endMs": 540000,
+      "text": "So, the idea is that we're going to be filling in this context in a dynamic way. But what's going to be in this context? Well, first of all, remember we talked about triaging, about giving LLMs this additional input about what matters, what not, and what's absolute doctrine. So, we will keep that. And we will keep findings even further, because"
+    },
+    {
+      "startMs": 540000,
+      "endMs": 545440,
+      "text": "on each and every iteration we will recheck things that were discovered before we will even"
+    },
+    {
+      "startMs": 545440,
+      "endMs": 551360,
+      "text": "give another look to the things that were previously acknowledged but now got some additional"
+    },
+    {
+      "startMs": 551360,
+      "endMs": 557360,
+      "text": "information so the findings will leave with the project and even in between branches so that it"
+    },
+    {
+      "startMs": 557360,
+      "endMs": 565760,
+      "text": "will add this preciseness to the output of the results next for sure we will precisely collect"
+    },
+    {
+      "startMs": 565760,
+      "endMs": 572560,
+      "text": "this dossier thing by putting basically everything that you everything that we have the more you give the"
+    },
+    {
+      "startMs": 572560,
+      "endMs": 578960,
+      "text": "more you have the better just do not forget to ask them to ask your large language model to make it"
+    },
+    {
+      "startMs": 578960,
+      "endMs": 586080,
+      "text": "neat to arrange it in folders and compress so that it's useful but again the more information you have"
+    },
+    {
+      "startMs": 586080,
+      "endMs": 591280,
+      "text": "the more input you have especially sources that are not obvious like for example for lida it was very"
+    },
+    {
+      "startMs": 591280,
+      "endMs": 600000,
+      "text": "useful to run this uh ai audits with the inputs from the research form so this is definitely not the thing where you"
+    },
+    {
+      "startMs": 600000,
+      "endMs": 605440,
+      "text": "are looking day by day. As an auditor, you usually look at what specification has been"
+    },
+    {
+      "startMs": 605440,
+      "endMs": 610560,
+      "text": "provided by the customer, okay, what's specified in the documentation, what are the comments"
+    },
+    {
+      "startMs": 610560,
+      "endMs": 615500,
+      "text": "to the code. But there is more to it. There are governance proposals, there are research"
+    },
+    {
+      "startMs": 615500,
+      "endMs": 621120,
+      "text": "proposals, there are even tweets by contributors that might matter here. So all of this context"
+    },
+    {
+      "startMs": 621120,
+      "endMs": 628420,
+      "text": "might actually be added to make your audit better. Now, we do need to build a map. And"
+    },
+    {
+      "startMs": 628420,
+      "endMs": 634260,
+      "text": "as you can see on this map, out of all of the things that we initially put as the context,"
+    },
+    {
+      "startMs": 634260,
+      "endMs": 639540,
+      "text": "not everything matters. So for example, in this example, for Stomps, code swap integration"
+    },
+    {
+      "startMs": 639540,
+      "endMs": 644340,
+      "text": "does not matter. It's not involved. However, it's very important for the other parts of the"
+    },
+    {
+      "startMs": 644340,
+      "endMs": 651340,
+      "text": "world. Same goes for Chainlink. While, like, agent for governance and STD as the token itself"
+    },
+    {
+      "startMs": 651340,
+      "endMs": 656840,
+      "text": "is really important. So we keep that within a context, we get rid of the others. And as"
+    },
+    {
+      "startMs": 656840,
+      "endMs": 660000,
+      "text": "And as you can see, our context window, by the way,"
+    },
+    {
+      "startMs": 660000,
+      "endMs": 689980,
+      "text": "more and more full, but we are not done yet. The next thing that we are looking at, and this is also important, we are not just looking at the production branch or the next 3Ds getting prepared. No. Because running this AI audit is that cheap, we can do it on every branch or like multiple branches at a time to get our input as fast as possible before it goes to bug-bought, before it goes anywhere, like it might be just you as a developer."
+    },
+    {
+      "startMs": 690000,
+      "endMs": 719980,
+      "text": "And your tool. Okay, so we put that into context window as well. And finally, I know that now large language models are insanely good at using each and every tool, escaping from the environment, blah, blah, blah, blah, blah. However, if you already have a tool set ready, why not to let the model know about which tool set you have, and again, save a bit of tokens and make it a little bit more precise and avoid these weird inventions where, I don't know, to copy file you need a file."
+    },
+    {
+      "startMs": 720000,
+      "endMs": 735000,
+      "text": "And as we reach the point where we can no longer put stuff into context, like even the stuff needed, we can go one step ahead."
+    },
+    {
+      "startMs": 735000,
+      "endMs": 742000,
+      "text": "And as agents, okay, that was the initial context, that was the things that we thought mattered."
+    },
+    {
+      "startMs": 742000,
+      "endMs": 751000,
+      "text": "But now, within the focus areas that you are working, repeat the exercise and keep only stuff that matters at this exact iteration."
+    },
+    {
+      "startMs": 751000,
+      "endMs": 762000,
+      "text": "And that will help you to, again, have enough space within a context window while maintaining the deepest possible depth of the research."
+    },
+    {
+      "startMs": 762000,
+      "endMs": 766000,
+      "text": "And for sure, there should always be a next task."
+    },
+    {
+      "startMs": 766000,
+      "endMs": 777000,
+      "text": "So this process runs in iterations, because the more iterations you do, like on each and every iteration, on each and every launch of this focused research, you gather new information."
+    },
+    {
+      "startMs": 777000,
+      "endMs": 780000,
+      "text": "And this information serves as an input for the network."
+    },
+    {
+      "startMs": 780000,
+      "endMs": 786460,
+      "text": "next iteration and so on and so forth. And as we observed ourselves, like the first rounds"
+    },
+    {
+      "startMs": 786460,
+      "endMs": 792820,
+      "text": "of Lens were exciting, not good enough, it was exciting. We've got like a bunch of interesting"
+    },
+    {
+      "startMs": 792820,
+      "endMs": 799000,
+      "text": "findings. But the more it has been evolving, the more data it has been producing, the more"
+    },
+    {
+      "startMs": 799000,
+      "endMs": 804980,
+      "text": "precise it became, the more mature it became. And reading findings from Lens at the beginning"
+    },
+    {
+      "startMs": 804980,
+      "endMs": 809920,
+      "text": "was exciting, but it was like, oh, this is wrong. But okay, you got the idea right, but it's"
+    },
+    {
+      "startMs": 809920,
+      "endMs": 815100,
+      "text": "terrible to read. Now it's like reading a top tier report from the auditors, which is well"
+    },
+    {
+      "startMs": 815100,
+      "endMs": 821840,
+      "text": "framed, well explained, and goes well, well deep with, again, reasoning why it's an issue"
+    },
+    {
+      "startMs": 821840,
+      "endMs": 828240,
+      "text": "and how it can be fixed. Now, what can be the trigger for you to rerun the audit? Imagine"
+    },
+    {
+      "startMs": 828240,
+      "endMs": 834160,
+      "text": "that, okay, the project is, I don't know, eloquent, your agents are satisfied with all of the focus"
+    },
+    {
+      "startMs": 834160,
+      "endMs": 840000,
+      "text": "areas that have been discovered and recovered. Well, the two main triggers here."
+    },
+    {
+      "startMs": 840000,
+      "endMs": 846920,
+      "text": "is either changes to your code, so you merge an important PR, well, okay, your agents can"
+    },
+    {
+      "startMs": 846920,
+      "endMs": 851760,
+      "text": "wake up with that, they can scan the GIF, they can determine again which focus area should"
+    },
+    {
+      "startMs": 851760,
+      "endMs": 858480,
+      "text": "be reinvestigated and reach your findings. And the other cool thing, and this is what"
+    },
+    {
+      "startMs": 858480,
+      "endMs": 862920,
+      "text": "we are using frequently, is whenever someone boasts, oh, that's a brand new model going"
+    },
+    {
+      "startMs": 862920,
+      "endMs": 868600,
+      "text": "out there, super cool, it can, I don't know, find who was your grand granddad just by looking"
+    },
+    {
+      "startMs": 868600,
+      "endMs": 874660,
+      "text": "with your face, then you attach this thing to your harness, and you do that. And again,"
+    },
+    {
+      "startMs": 874940,
+      "endMs": 879500,
+      "text": "the great thing that I like here is that all of these approaches, they are applicable to"
+    },
+    {
+      "startMs": 879500,
+      "endMs": 885180,
+      "text": "any tier model. The differences are minimal, like the way how you interact, and that would"
+    },
+    {
+      "startMs": 885180,
+      "endMs": 891800,
+      "text": "be very noticeable. The principles work, no matter if it's open AI, anthropic, deep sea,"
+    },
+    {
+      "startMs": 891980,
+      "endMs": 897080,
+      "text": "whatever, you can use it out there. Moving up next, and we are, by the way, reaching the"
+    },
+    {
+      "startMs": 897200,
+      "endMs": 900000,
+      "text": "I don't point so bear with me."
+    },
+    {
+      "startMs": 900000,
+      "endMs": 926000,
+      "text": "And this one I like, this one I really like. So we determined the scope of focus areas. Like, as human, when the plan is determined, you follow the plan, you reach the end of the plan, you set aside. You greet yourself like, what a bad, I reached the whole plan. But for LLM, LLM never gets time. So it will be a waste not to make it work, especially if your subscription is time-based rather than explicitly token-based."
+    },
+    {
+      "startMs": 926000,
+      "endMs": 951000,
+      "text": "So why not to make your agent ask more questions? Why not to make your agent hesitate about whether you did enough? And again, the more input you have, the more findings, the more reports or like what bounty reports you have to the contacts, the more reasons your agent has to start hesitating about this or that, to start asking this or that question and reinvestigating it."
+    },
+    {
+      "startMs": 951000,
+      "endMs": 960000,
+      "text": "So even when the basic coverage is done, tell your agent to look for another question that he, being an auditor, would want to ask you."
+    },
+    {
+      "startMs": 960000,
+      "endMs": 967000,
+      "text": "or something like that. And it will enrich your research even further and will make your AI report even better."
+    },
+    {
+      "startMs": 967000,
+      "endMs": 973000,
+      "text": "So, enough with the principles. I'm already tired of myself."
+    },
+    {
+      "startMs": 973000,
+      "endMs": 979000,
+      "text": "Now let's talk two examples of what Lance actually taught without a single point of human intervention."
+    },
+    {
+      "startMs": 979000,
+      "endMs": 987000,
+      "text": "So right now Lance is running in a fully automated mode and the only thing Sergey does is update the subscription to a brand new model when it goes up."
+    },
+    {
+      "startMs": 987000,
+      "endMs": 994000,
+      "text": "No, I mean, for you. So the first thing is the Gloss Builder onboarding issue."
+    },
+    {
+      "startMs": 994000,
+      "endMs": 1001000,
+      "text": "As you all know, Web3DM hardcore was about to get a hoodie and payment and it got delayed because of a different reason, not because of that."
+    },
+    {
+      "startMs": 1001000,
+      "endMs": 1006000,
+      "text": "But luckily, because of the delay, we were able to convince four developers to fix that."
+    },
+    {
+      "startMs": 1006000,
+      "endMs": 1013000,
+      "text": "And the issue is, on one hand, very simple. On the other hand, you would never think about it, like, out of nowhere."
+    },
+    {
+      "startMs": 1013000,
+      "endMs": 1020000,
+      "text": "So when you deposit, when you make a deposit to a validator, only the first deposit is fully checked, the rest are just considered."
+    },
+    {
+      "startMs": 1020000,
+      "endMs": 1034000,
+      "text": "But the invariant here is that no matter whether your deposit is the first in the line or the second or whatever, there should be a validator eventually on the consensus layer."
+    },
+    {
+      "startMs": 1034000,
+      "endMs": 1046000,
+      "text": "Like even if someone attacked you and created a validator before you with different parameters, this validator would still have the same public key so you can rely on the fact that eventually some validator with this public key would appear."
+    },
+    {
+      "startMs": 1046000,
+      "endMs": 1064000,
+      "text": "But when they did this one-time thing for onboarding builders through the validator queue, they did it the way that if your validator deposit is front-run by a builder deposit, then your validator deposit will be credited to a builder and validator would never appear."
+    },
+    {
+      "startMs": 1064000,
+      "endMs": 1080000,
+      "text": "So this is very great stuff. This is an obvious thing that we were able to discover only via LANs and we were very much criticised by core developers that \"hey, we have so many devlets, why you discovered it that late?\""
+    },
+    {
+      "startMs": 1080000,
+      "endMs": 1097520,
+      "text": "discovered that. And all things still ends. The other thing I like even more, because it shows why the context around the protocol also matters, and why it matters that you do these runs, not once, not twice, but on a constant basis."
+    },
+    {
+      "startMs": 1097520,
+      "endMs": 1116000,
+      "text": "So, the problem is relatively simple, but it's a very, very good example to show you. So, the LIDO governance, cross-chain governance, on its own, has zero issues. It has been audited, the code is perfectly fine, it has been deployed like two or three years ago. No issues whatsoever."
+    },
+    {
+      "startMs": 1116000,
+      "endMs": 1140000,
+      "text": "And you would never touch that. Like, in a normal situation, it would sit there and you would be confident that everything is fine. But the external dependency on the interviewing side had changed, and Lance caught this thing on the code that has been audited and still has no issues, like, for three years. But because external dependency changed, AI was able to caught that. Again, with the traditional audit flow, you will never know."
+    },
+    {
+      "startMs": 1140000,
+      "endMs": 1144420,
+      "text": "go to this topic because why would you? And there's only luck that you can hope for to"
+    },
+    {
+      "startMs": 1144420,
+      "endMs": 1151980,
+      "text": "find such a thing. So these were two coolest examples and I will stop here. Finally, why"
+    },
+    {
+      "startMs": 1151980,
+      "endMs": 1158120,
+      "text": "should you, all of you, for your product or project and whatever, build your own solution?"
+    },
+    {
+      "startMs": 1158500,
+      "endMs": 1163240,
+      "text": "Why aren't we just saying, oh, we are open sourcing LAMs, just go take it, it's available"
+    },
+    {
+      "startMs": 1163240,
+      "endMs": 1169800,
+      "text": "for everyone. Well, because it will be useless. The thing that matters lives right here."
+    },
+    {
+      "startMs": 1170480,
+      "endMs": 1177260,
+      "text": "It's in your brain. Because you are the person who knows your project best. You know the weak"
+    },
+    {
+      "startMs": 1177260,
+      "endMs": 1182280,
+      "text": "spots. You know the context around it. You know the scope. You know what matters, what"
+    },
+    {
+      "startMs": 1182280,
+      "endMs": 1188280,
+      "text": "don't. You know the previous history. And all of the stuff that I explained is actually easier"
+    },
+    {
+      "startMs": 1188280,
+      "endMs": 1194980,
+      "text": "to code with Asia than for me, than it was for me to describe. You can just take my slides"
+    },
+    {
+      "startMs": 1194980,
+      "endMs": 1200000,
+      "text": "for the recording of this video. Feed it to your large language model. And within each"
+    },
+    {
+      "startMs": 1200000,
+      "endMs": 1207160,
+      "text": "you can build your own system and the key component here will be not the system itself, the system is cell phone."
+    },
+    {
+      "startMs": 1207160,
+      "endMs": 1212660,
+      "text": "The key component will be the information and the input that you will give to this system."
+    },
+    {
+      "startMs": 1212660,
+      "endMs": 1217880,
+      "text": "And with that in place, your system will be run, it will not cost you much, trust me,"
+    },
+    {
+      "startMs": 1217880,
+      "endMs": 1223140,
+      "text": "you can run it under like $200 subscription easily if it's not a tremendously large project."
+    },
+    {
+      "startMs": 1223140,
+      "endMs": 1226780,
+      "text": "But the output that you get out of it is priceless."
+    },
+    {
+      "startMs": 1227780,
+      "endMs": 1237100,
+      "text": "So, find things yourself, find it early, before Bounty report, before they explore it."
+    },
+    {
+      "startMs": 1237100,
+      "endMs": 1241980,
+      "text": "Go and build your own audit that never ends. Thank you."
+    },
+    {
+      "startMs": 1249900,
+      "endMs": 1253340,
+      "text": "Do we have any questions for those people?"
+    },
+    {
+      "startMs": 1253340,
+      "endMs": 1255560,
+      "text": "I was not expecting that."
+    },
+    {
+      "startMs": 1256120,
+      "endMs": 1256740,
+      "text": "Ah, okay."
+    },
+    {
+      "startMs": 1256940,
+      "endMs": 1257160,
+      "text": "Okay."
+    },
+    {
+      "startMs": 1259560,
+      "endMs": 1260000,
+      "text": "Okay."
+    },
+    {
+      "startMs": 1260000,
+      "endMs": 1262000,
+      "text": "Ok, hand."
+    },
+    {
+      "startMs": 1263000,
+      "endMs": 1265000,
+      "text": "They all came over at the same time."
+    },
+    {
+      "startMs": 1268000,
+      "endMs": 1286000,
+      "text": "I'm curious about, you mentioned that one of the filters in this huge noise of detections was the human filtering reaction, right?"
+    },
+    {
+      "startMs": 1286000,
+      "endMs": 1293000,
+      "text": "And that is, in some of my experience, sometimes it is kind of the mighty terror for that."
+    },
+    {
+      "startMs": 1293000,
+      "endMs": 1308000,
+      "text": "Because it's this assumption that a human will be able to decide unilaterally that, or by a group which creates this infinite loop of conversations and reality etc."
+    },
+    {
+      "startMs": 1308000,
+      "endMs": 1312000,
+      "text": "This is not really ever going to happen."
+    },
+    {
+      "startMs": 1312000,
+      "endMs": 1320000,
+      "text": "Or this doesn't apply to us because we are on change or not of change or whatever, or the other way."
+    },
+    {
+      "startMs": 1320000,
+      "endMs": 1339000,
+      "text": "I usually go to this really old policy or this really old method of adding policy as code on CICP pipelines to sort of complement that triage and not just simply say decide yourself as a human, right?"
+    },
+    {
+      "startMs": 1339000,
+      "endMs": 1346000,
+      "text": "This is my recommendation as a system to avoid dynamics. What was your experience around that?"
+    },
+    {
+      "startMs": 1346000,
+      "endMs": 1349000,
+      "text": "Yeah, that's a very good question. Thank you very much."
+    },
+    {
+      "startMs": 1350000,
+      "endMs": 1359000,
+      "text": "So the approach itself, like the basic one, where you simply say that, okay, this one is acknowledged, might indeed be too reckless."
+    },
+    {
+      "startMs": 1359000,
+      "endMs": 1366000,
+      "text": "That this finding might stay acknowledged forever, no one will ever revisit that, and it might hide some issues."
+    },
+    {
+      "startMs": 1366000,
+      "endMs": 1375000,
+      "text": "That's one side of the thing. The other side is, again, not trusting human at all, or like asking for a second opinion, like who would you ask for a second opinion?"
+    },
+    {
+      "startMs": 1375000,
+      "endMs": 1380000,
+      "text": "The best case scenario, you can ask a second human for a second human."
+    },
+    {
+      "startMs": 1380000,
+      "endMs": 1394400,
+      "text": "How we maintain balance here is the thing that we mentioned that all of the findings, even those marked as acknowledged, are frequently revisited, basically on every route that at least very touches this finding."
+    },
+    {
+      "startMs": 1394400,
+      "endMs": 1410100,
+      "text": "And as soon as the agent sees that, okay, we have this finding, and this finding has been acknowledged, now we stumbled upon a thing that looks similar, but has additional details, or some assumption has been changed."
+    },
+    {
+      "startMs": 1410100,
+      "endMs": 1419800,
+      "text": "So if something is like not apples to apples with this finding, it will be a new finding, or like this one will be updated, and it will pop up again for re-triage."
+    },
+    {
+      "startMs": 1419800,
+      "endMs": 1428300,
+      "text": "I admit that it might not be the best solution here, and the best solution is again to build a very robust triage system."
+    },
+    {
+      "startMs": 1428300,
+      "endMs": 1440000,
+      "text": "I'm not quite sure if there is a tool available for that, I mean you can choose whatever you want, but our approach here is to pop this findings back up as soon as our"
+    },
+    {
+      "startMs": 1440000,
+      "endMs": 1447840,
+      "text": "agent is not sure that the previous resolution was right or is still actual and by doing that"
+    },
+    {
+      "startMs": 1449440,
+      "endMs": 1454960,
+      "text": "again i will say that maybe some very very low severity findings were marked as acknowledged"
+    },
+    {
+      "startMs": 1454960,
+      "endMs": 1460080,
+      "text": "that reported as bug bounty that might have been like two or three over the last half year"
+    },
+    {
+      "startMs": 1460080,
+      "endMs": 1464480,
+      "text": "so there is a problem with that and you should be careful about that about who triages that"
+    },
+    {
+      "startMs": 1465040,
+      "endMs": 1469280,
+      "text": "but at the same time there has been many findings that were initially marked as"
+    },
+    {
+      "startMs": 1469280,
+      "endMs": 1474320,
+      "text": "acknowledged but after an update after additional run with additional information"
+    },
+    {
+      "startMs": 1474320,
+      "endMs": 1478800,
+      "text": "this time is popped up again and we reassess them and we fix them"
+    },
+    {
+      "startMs": 1481280,
+      "endMs": 1486880,
+      "text": "great thank you uh we have time for one more question uh and then we can forward"
+    },
+    {
+      "startMs": 1486880,
+      "endMs": 1491760,
+      "text": "them to the dema after the keynote setup so uh who is first"
+    },
+    {
+      "startMs": 1494320,
+      "endMs": 1500000,
+      "text": "okay i will go to you because you've got the the nice event swag"
+    },
+    {
+      "startMs": 1500000,
+      "endMs": 1529980,
+      "text": "so I have to say that was a pretty incredible presentation I'm left wondering for teams that are on the building side other than the security side how do you make sense of the volume of the findings right because I think that agents are really good at spitting out a lot of things and then you need to have a validation pipeline and maybe a group of concepts etc"
+    },
+    {
+      "startMs": 1530000,
+      "endMs": 1558240,
+      "text": "to kind of narrow things down so how would you think about that if you're in a protocol team yeah so I am leading the protocol like part of the protocol team the safety protocol part and yes it takes time it doesn't take that much time as you expect it to take the first the very first iteration is hard as I mentioned you can"
+    },
+    {
+      "startMs": 1558240,
+      "endMs": 1560000,
+      "text": "Amen."
+    },
+    {
+      "startMs": 1560000,
+      "endMs": 1565680,
+      "text": "like adjust the null so that for the very first iteration it will not like spill all of the findings"
+    },
+    {
+      "startMs": 1565680,
+      "endMs": 1571440,
+      "text": "possible and then you can adjust it back to add more and more later but the usual approach here"
+    },
+    {
+      "startMs": 1572240,
+      "endMs": 1579040,
+      "text": "in my teams is that each and every developer is responsible for a bunch of applications and there"
+    },
+    {
+      "startMs": 1579040,
+      "endMs": 1585120,
+      "text": "is like a two hour a week routine which are pre-reserved where the developer is ready to"
+    },
+    {
+      "startMs": 1585120,
+      "endMs": 1592160,
+      "text": "spend time on triage and stuff so usually if first of all we achieve the point where the severity is"
+    },
+    {
+      "startMs": 1592160,
+      "endMs": 1597600,
+      "text": "defined in a pretty good way so everything like higher than medium like higher critical is getting"
+    },
+    {
+      "startMs": 1597600,
+      "endMs": 1605280,
+      "text": "triaged as soon as it arrives the rest of the stuff like medium low and below can sit there for a while"
+    },
+    {
+      "startMs": 1605280,
+      "endMs": 1611120,
+      "text": "because we are running this not just in the production code but mostly on the code that we"
+    },
+    {
+      "startMs": 1611120,
+      "endMs": 1620000,
+      "text": "are developing right now where we have time to fix that it's this two hour routine a week usually is enough to make great"
+    },
+    {
+      "startMs": 1620000,
+      "endMs": 1624320,
+      "text": "progress. And again, the more information you feed into the system, there are only so many"
+    },
+    {
+      "startMs": 1624320,
+      "endMs": 1630800,
+      "text": "findings that can be in the code in general. So after a few weeks of maybe using this whole two"
+    },
+    {
+      "startMs": 1630800,
+      "endMs": 1635920,
+      "text": "hours, you will end up in a situation where you need like 15 minutes away. Unless you are rolling"
+    },
+    {
+      "startMs": 1635920,
+      "endMs": 1642080,
+      "text": "out something massively new, and there you will need again to repeat the process or two weeks of"
+    },
+    {
+      "startMs": 1642080,
+      "endMs": 1647600,
+      "text": "intense work than 15 minutes away. I'm not saying that it's going to be like the case for everyone,"
+    },
+    {
+      "startMs": 1647600,
+      "endMs": 1649520,
+      "text": "But I'm saying this is what we have in practice."
+    }
+  ]
+}

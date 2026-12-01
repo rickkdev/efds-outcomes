@@ -1,0 +1,8 @@
+[00:00:00.000 --> 00:00:04.880] GM, I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit. I'm here with Ani from
+[00:00:04.880 --> 00:00:11.460] SAFE. Hot takes on the whole security summit. What do you got? So many hot takes today. Well,
+[00:00:11.560 --> 00:00:18.840] one obvious hot. Yeah, it's really hot in Bombay. Obviously, one hot take was that, hey, when we
+[00:00:18.840 --> 00:00:24.920] were organizing these roundtables, we saw, you know, all the roundtables fill out, except the
+[00:00:24.920 --> 00:00:31.380] last one to fill out was the OPSEC tables. And hey, like, we can't have that. The problems
+[00:00:31.380 --> 00:00:36.160] we're facing are, of course, there are, you know, threats coming from AI and all that. So many of
+[00:00:36.160 --> 00:00:40.860] them are not cryptography breaking, right? Even though that is a real threat, we should work on
+[00:00:40.860 --> 00:00:47.180] that. But hey, let's sort out our OPSEC. It's, yeah, it's more important than we all.

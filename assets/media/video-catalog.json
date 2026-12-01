@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "sources": {
+    "17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM": {
+      "source_id": "17btpC0V27M0ML0dnWbqjWrN3EWb9mhFM",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 1A.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-1A.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-1A-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-1A-preview.mp4"
+      },
+      "start": 0,
+      "duration": 31.708333,
+      "source_has_audio": true,
+      "fingerprint": "2cb990e488a1a53480cd6df5d6b8e4d023accd90570c792cc69dfa0fb0d14221",
+      "status": "ready",
+      "sha256": {
+        "video": "238903dbd94538736ffee3083e7143884a2ed2db5ff267f1cc4a7036e937c2cf",
+        "poster": "885382568d0ea3d927abfad370e3d59d8c166f509c5d6d9a04521d6ba48a7a5c",
+        "preview": "2269cad43926814478cc6408e6f94fb41e8073cd077a276f28955e6616079e12"
+      },
+      "bytes": {
+        "video": 3103466,
+        "poster": 62769,
+        "preview": 535703
+      }
+    },
+    "1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ": {
+      "source_id": "1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ",
+      "group": "interviews",
+      "filename": "Copy of Vertical reel 3B.mp4",
+      "outputs": {
+        "video": "assets/media/full/interviews/Vertical-reel-3B.mp4",
+        "poster": "assets/media/full/interviews/Vertical-reel-3B-poster.jpg",
+        "preview": "assets/media/full/interviews/Vertical-reel-3B-preview.mp4"
+      },
+      "start": 0,
+      "duration": 29.333333,
+      "source_has_audio": true,
+      "fingerprint": "ff6acd7486a2286c43fdd2d985d6e6d1a6ee73edf0ecb7a180d85a5c9b7e8993",
+      "status": "ready",
+      "sha256": {
+        "video": "bddc10752561ad9a81cb2b4c966eb2c74ed9ac99bdb3636904e262e817016427",
+        "poster": "ab92786699a661a011c184bedebceb055e864a157246b69c0aa6ccfb92b39f5e",
+        "preview": "ff27400f8909533b5408f072961aec2f24ad6fd0e83c0a1a2905fae104d057d1"
+      },
+      "bytes": {
+        "video": 2354860,
+        "poster": 64001,
+        "preview": 318550
+      }
+    }
+  }
+}

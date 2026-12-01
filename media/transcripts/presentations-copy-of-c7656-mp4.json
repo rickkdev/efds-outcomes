@@ -1,0 +1,384 @@
+{
+  "source": {
+    "group": "presentations",
+    "id": "1mnToZQwKRkGxfZeaEQ7Xew8sRUF7EvSp",
+    "name": "Copy of C7656.MP4",
+    "bytes": 6241404537,
+    "url": "https://drive.google.com/file/d/1mnToZQwKRkGxfZeaEQ7Xew8sRUF7EvSp/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 476.21805,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 60,
+      "segments": 15
+    },
+    {
+      "startSeconds": 60,
+      "endSeconds": 120,
+      "segments": 3
+    },
+    {
+      "startSeconds": 120,
+      "endSeconds": 180,
+      "segments": 4
+    },
+    {
+      "startSeconds": 180,
+      "endSeconds": 240,
+      "segments": 9
+    },
+    {
+      "startSeconds": 240,
+      "endSeconds": 300,
+      "segments": 15
+    },
+    {
+      "startSeconds": 300,
+      "endSeconds": 360,
+      "segments": 4
+    },
+    {
+      "startSeconds": 360,
+      "endSeconds": 420,
+      "segments": 5
+    },
+    {
+      "startSeconds": 420,
+      "endSeconds": 476.21805,
+      "segments": 10
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 4000,
+      "text": "Yes, that's it. Thank you for coming."
+    },
+    {
+      "startMs": 4000,
+      "endMs": 8000,
+      "text": "Last but not least,"
+    },
+    {
+      "startMs": 8000,
+      "endMs": 12000,
+      "text": "XM compound is in AI era. So, what it is about?"
+    },
+    {
+      "startMs": 12000,
+      "endMs": 16000,
+      "text": "Basically, we depart from this task."
+    },
+    {
+      "startMs": 16000,
+      "endMs": 20000,
+      "text": "Every protocol should have seen this"
+    },
+    {
+      "startMs": 20000,
+      "endMs": 24000,
+      "text": "during the past years. Initially, we were paying attention to"
+    },
+    {
+      "startMs": 24000,
+      "endMs": 28000,
+      "text": "our properties via limited resources, via pretty"
+    },
+    {
+      "startMs": 28000,
+      "endMs": 32000,
+      "text": "sensitive process of response, and"
+    },
+    {
+      "startMs": 32000,
+      "endMs": 36000,
+      "text": "we have no issue to respond timely, to respond carefully,"
+    },
+    {
+      "startMs": 36000,
+      "endMs": 40000,
+      "text": "to respond to every kind of submission that we have."
+    },
+    {
+      "startMs": 40000,
+      "endMs": 44000,
+      "text": "But starting from 2025, the landscape started to change."
+    },
+    {
+      "startMs": 44000,
+      "endMs": 48000,
+      "text": "Many protocols should have been drawn"
+    },
+    {
+      "startMs": 48000,
+      "endMs": 52000,
+      "text": "through triage. So, that's why we raised"
+    },
+    {
+      "startMs": 52000,
+      "endMs": 56000,
+      "text": "this topic for today's discussion."
+    },
+    {
+      "startMs": 56000,
+      "endMs": 60000,
+      "text": "Following, the slider starts for the all-time"
+    },
+    {
+      "startMs": 60000,
+      "endMs": 87000,
+      "text": "started from 2021. We have a decent amount of payments made. However, as you see, initially it was proclaimed that 180 words were critical, but after trying to reason about the impact, we paid three critical payments for our bounties ever."
+    },
+    {
+      "startMs": 87000,
+      "endMs": 114000,
+      "text": "However, we pay regularly for other securities, even goodwill payments and all this stuff. So, what's the goal? The goal is to have the most of the security that you can buy. We tried to break down this goal into two pieces. The first one is incentives alignment. So nowadays it's much cheaper to submit funding rather than proper money."
+    },
+    {
+      "startMs": 114000,
+      "endMs": 120000,
+      "text": "And this was time there."
+    },
+    {
+      "startMs": 120000,
+      "endMs": 146000,
+      "text": "The other issue is that confidence and efficiency of the process is more or less diluted by means of the same bugs, like valid, invalid, staying in the same queue, it loses the focus, same people try to survive the triage and material finding, get lost."
+    },
+    {
+      "startMs": 146000,
+      "endMs": 155000,
+      "text": "So, root calls AI made fine and cheap, deciding remain quite possible."
+    },
+    {
+      "startMs": 155000,
+      "endMs": 165000,
+      "text": "So, let's jump to the fixes that we found within the table. Thank you folks for your ideas and inspiration."
+    },
+    {
+      "startMs": 165000,
+      "endMs": 180000,
+      "text": "The first one is about making the rules legible in the call for protocols, to maintain their scopes, to align with deployed concepts, to publish the formula, how do you access the rules?"
+    },
+    {
+      "startMs": 180000,
+      "endMs": 187000,
+      "text": "assess impact. How do you assess severity? How do you assess payment? Keep track of records."
+    },
+    {
+      "startMs": 187000,
+      "endMs": 192000,
+      "text": "I mean, on one side, it's pretty scary to say that you have abilities, you need to price them,"
+    },
+    {
+      "startMs": 192000,
+      "endMs": 199000,
+      "text": "but on the other side of things, like, if you do buy them, if you report about them,"
+    },
+    {
+      "startMs": 199000,
+      "endMs": 205000,
+      "text": "it creates better runway for your protocol, for your trust with your customer."
+    },
+    {
+      "startMs": 205000,
+      "endMs": 216000,
+      "text": "The next thing is, like, price the noise, so that nowadays many platforms still try to figure,"
+    },
+    {
+      "startMs": 216000,
+      "endMs": 221000,
+      "text": "like, what is the best way to make some kind of cheaper retryage."
+    },
+    {
+      "startMs": 221000,
+      "endMs": 229000,
+      "text": "So, it's a whole slide that comes, and it can basically submit tons of findings,"
+    },
+    {
+      "startMs": 229000,
+      "endMs": 234000,
+      "text": "trying the best across multiple protocols."
+    },
+    {
+      "startMs": 234000,
+      "endMs": 240000,
+      "text": "And after that, we see the DOS."
+    },
+    {
+      "startMs": 240000,
+      "endMs": 244000,
+      "text": "denial of service for triage in process"
+    },
+    {
+      "startMs": 244000,
+      "endMs": 248000,
+      "text": "what we see might be a way forward"
+    },
+    {
+      "startMs": 248000,
+      "endMs": 252000,
+      "text": "suppose we switch from"
+    },
+    {
+      "startMs": 252000,
+      "endMs": 256000,
+      "text": "simple submission to two step process"
+    },
+    {
+      "startMs": 256000,
+      "endMs": 260000,
+      "text": "so initial retriage can basically"
+    },
+    {
+      "startMs": 260000,
+      "endMs": 264000,
+      "text": "try to decide whether the submission should go through"
+    },
+    {
+      "startMs": 264000,
+      "endMs": 268000,
+      "text": "or if the submission looks too noisy, too low quality"
+    },
+    {
+      "startMs": 268000,
+      "endMs": 272000,
+      "text": "but still instead of denying it, the way to"
+    },
+    {
+      "startMs": 272000,
+      "endMs": 276000,
+      "text": "proceed is basically request some reasonable fee"
+    },
+    {
+      "startMs": 276000,
+      "endMs": 280000,
+      "text": "ideally this fee should be adjustable"
+    },
+    {
+      "startMs": 280000,
+      "endMs": 284000,
+      "text": "so based on the triage results, you can expect that"
+    },
+    {
+      "startMs": 284000,
+      "endMs": 288000,
+      "text": "fee might be less prohibitive or more prohibitive"
+    },
+    {
+      "startMs": 288000,
+      "endMs": 292000,
+      "text": "but anyways, white hat can insist"
+    },
+    {
+      "startMs": 292000,
+      "endMs": 296000,
+      "text": "and should insist on valid submission and there is a way"
+    },
+    {
+      "startMs": 296000,
+      "endMs": 300000,
+      "text": "Fix number 3"
+    },
+    {
+      "startMs": 300000,
+      "endMs": 318000,
+      "text": "that's mostly for engineering teams and protocols, previously the duty of charge was like something for specific people or guys who have like spare time or something"
+    },
+    {
+      "startMs": 318000,
+      "endMs": 328000,
+      "text": "nowadays it's not the case anymore, so when you run an engineering team you should allocate some exact amount of time"
+    },
+    {
+      "startMs": 328000,
+      "endMs": 352000,
+      "text": "their job duties to charge and to have this process continuous otherwise you miss this cadence of vulnerability records and you switch to reactive mode of work, however you should always try to be proactive"
+    },
+    {
+      "startMs": 352000,
+      "endMs": 360000,
+      "text": "so who does what? 3 actors, 3 lists of items"
+    },
+    {
+      "startMs": 360000,
+      "endMs": 372000,
+      "text": "Protocols, as I said, they basically need to publish that formula, publish that about reasoning, provide more transparency."
+    },
+    {
+      "startMs": 372000,
+      "endMs": 384000,
+      "text": "Platforms should encourage webcasts to participate, to inform new people, implement this two-step submission,"
+    },
+    {
+      "startMs": 384000,
+      "endMs": 396000,
+      "text": "with dynamic feeds, with additional mechanisms that make the inbound flux manageable."
+    },
+    {
+      "startMs": 396000,
+      "endMs": 406000,
+      "text": "And researchers, researchers should try to make their reports as much as close to the scope rules for that."
+    },
+    {
+      "startMs": 406000,
+      "endMs": 420000,
+      "text": "Once again, platforms can provide some ready-to-use skills, so if I want to submit a part of the library, I can pre-structure my submission"
+    },
+    {
+      "startMs": 420000,
+      "endMs": 431000,
+      "text": "skills and scope requirements on that, it will get better triage, it will get better reasoning, and SLA also won't be hit."
+    },
+    {
+      "startMs": 431000,
+      "endMs": 440000,
+      "text": "So, three simple rules: show formula, rise the noise, and make triage a duty to the teams."
+    },
+    {
+      "startMs": 440000,
+      "endMs": 442000,
+      "text": "That's probably it. Thank you."
+    },
+    {
+      "startMs": 446000,
+      "endMs": 449000,
+      "text": "Okay, that was the roundtables."
+    },
+    {
+      "startMs": 449000,
+      "endMs": 453000,
+      "text": "So, I believe we still have some snacks outside."
+    },
+    {
+      "startMs": 453000,
+      "endMs": 457000,
+      "text": "I know it's also freezing a bit, so you guys can go outside and open it up again."
+    },
+    {
+      "startMs": 457000,
+      "endMs": 463000,
+      "text": "I think we're trying to get the AC also down, or like, turn it off, maybe?"
+    },
+    {
+      "startMs": 463000,
+      "endMs": 464000,
+      "text": "Okay."
+    },
+    {
+      "startMs": 466000,
+      "endMs": 472000,
+      "text": "Yeah, take five minutes, grab a snack, and then afterwards we'll have the last roundtable, or just a drink,"
+    },
+    {
+      "startMs": 472000,
+      "endMs": 474220,
+      "text": "And a few people talked about our clothes."
+    }
+  ]
+}

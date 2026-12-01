@@ -1,0 +1,47 @@
+[00:00:00.000 --> 00:00:12.000] So the topic was about AI and security and mainly the main question we were trying to solve
+[00:00:12.000 --> 00:00:21.000] is whether AI's how good are AI at doing their security targets.
+[00:00:21.000 --> 00:00:45.000] So let's start from the beginning.
+[00:00:45.000 --> 00:00:47.000] So what is AI audience actually?
+[00:00:47.000 --> 00:00:51.000] So AI audience is not that common.
+[00:00:51.000 --> 00:00:57.000] I will just try to answer the main definition of what AI are asking AI to do.
+[00:00:57.000 --> 00:01:00.000] Well basically AI is asking them to find
+[00:01:00.000 --> 00:01:04.000] all bugs in your face, right? This is a problem that AI is meant to do.
+[00:01:04.000 --> 00:01:11.000] I mean, for bug bounty, you basically ask, "Can you find a bug in a project?"
+[00:01:11.000 --> 00:01:17.000] But for AI athletes, you might be asking, "Can you find all bugs in a project?"
+[00:01:17.000 --> 00:01:21.000] Normally, AI is not good at these types of problems.
+[00:01:21.000 --> 00:01:25.000] So, AI is good at types of problems where you can verify the solution.
+[00:01:25.000 --> 00:01:32.000] But if the solution to be verified, you have to include the work of solving the problem,
+[00:01:32.000 --> 00:01:36.000] like the case of AI athletes, it's not good enough.
+[00:01:36.000 --> 00:01:38.000] Because it doesn't know when to do it.
+[00:01:38.000 --> 00:01:45.000] And this is the kind of thing when Kasparov was trying to beat the group.
+[00:01:45.000 --> 00:01:49.000] So, we are in this situation to see how good AI is.
+[00:01:49.000 --> 00:01:55.000] We want to see if people can keep the Kasparov or agents can be viewed.
+[00:01:55.000 --> 00:01:57.000] So, how are we going to do this?
+[00:01:57.000 --> 00:02:00.000] How are we going to evaluate AI athletes?
+[00:02:00.000 --> 00:02:06.000] How many of the people, apart from our table, do work with companies in terms of who's technology?
+[00:02:09.000 --> 00:02:13.000] There's a much more. So, it's interesting for you. How are we going to do this?
+[00:02:14.000 --> 00:02:21.000] So, our idea is basically to benchmark it within open contents, like do a competition process.
+[00:02:22.000 --> 00:02:26.000] And to do this competition, we need some requirements, some conditions to be run.
+[00:02:27.000 --> 00:02:32.000] So, the project should be private, it should be a new code base, otherwise it doesn't make sense.
+[00:02:33.000 --> 00:02:37.000] I mean, everyone has a new benchmark, it's an old business audience, but it's not a good reference,
+[00:02:38.000 --> 00:02:42.000] because they have seen the bug somewhere, and it's a problem, and even if it's not a problem,
+[00:02:43.000 --> 00:02:45.000] the client might have a lasting agent on this project.
+[00:02:46.000 --> 00:02:52.000] So, we want a new, fresh code base that is private, private, because we also don't want humans to be involved, have seen that code.
+[00:02:54.000 --> 00:02:57.000] It's like publish it, everyone, run your agent on this and give us a record.
+[00:02:58.000 --> 00:03:00.000] And we still do the audit of ourselves.
+[00:03:00.000 --> 00:03:06.800] humans and to triage your results and like you do the comparison right and this way you can compare
+[00:03:07.920 --> 00:03:12.960] this is the idea that you came up with of course this has some problems and limitations
+[00:03:14.880 --> 00:03:21.360] one of the main problems here i mean incentives like agents builders could be very incentivized
+[00:03:21.360 --> 00:03:25.680] i mean you can sympathize with pools and prices and they are also incentivized to
+[00:03:25.680 --> 00:03:33.280] to see if their agents are very important how good they are and make use of marketing but for
+[00:03:33.280 --> 00:03:39.840] companies we don't want to get it as like we are benchmarking or like evaluating how good
+[00:03:39.840 --> 00:03:44.880] companies so that's why you have one division of companies we are trying to also solve we don't
+[00:03:44.880 --> 00:03:50.800] have it here also this this approach you want to do regularly so that you can always see how
+[00:03:50.800 --> 00:04:00.000] the main thing is that this is opportunistic you don't always get a project as a new project fails
+[00:04:00.000 --> 00:04:07.000] And once this happens, we need to take our opportunity for this to find all agents in the community.
+[00:04:07.000 --> 00:04:13.000] And another problem is not comparable, because once you run it once, you cannot run it again on that project anymore,
+[00:04:13.000 --> 00:04:19.000] because it will have turned on your previous, on this project before, very small.
+[00:04:19.000 --> 00:04:24.000] So, this is some limitations, but we are looking really serious if this would work,
+[00:04:24.000 --> 00:04:35.000] and of course, again, I will try to make some structure for it to be public and in place for people to start to test on the NHS.
+[00:04:35.000 --> 00:04:36.000] Thank you.
+[00:04:36.000 --> 00:04:37.000] Thank you.

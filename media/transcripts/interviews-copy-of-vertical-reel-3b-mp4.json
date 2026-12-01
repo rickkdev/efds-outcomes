@@ -1,0 +1,69 @@
+{
+  "source": {
+    "group": "interviews",
+    "id": "1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ",
+    "name": "Copy of Vertical reel 3B.mp4",
+    "bytes": 224092529,
+    "url": "https://drive.google.com/file/d/1zksxCtUJjxrI8V-x8hUZW23pD8oZDJRZ/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 29.373243,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 29.373243,
+      "segments": 9
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 6400,
+      "text": "Hopefully we'll see something, a better rollout of frame transactions than we had of 7.702."
+    },
+    {
+      "startMs": 6400,
+      "endMs": 10400,
+      "text": "Basically, the number one use for 7.702 is sweeper contracts."
+    },
+    {
+      "startMs": 10400,
+      "endMs": 12400,
+      "text": "Yeah, it's sweep contracts, unfortunately."
+    },
+    {
+      "startMs": 12400,
+      "endMs": 14880,
+      "text": "And I also don't think that frame transactions actually solve this either,"
+    },
+    {
+      "startMs": 14880,
+      "endMs": 17360,
+      "text": "because I have the same problem of being transaction-based."
+    },
+    {
+      "startMs": 17360,
+      "endMs": 19040,
+      "text": "So transactions, yes, can have assertions,"
+    },
+    {
+      "startMs": 19040,
+      "endMs": 23280,
+      "text": "but there's no verification at the account level of having policies at that level yet."
+    },
+    {
+      "startMs": 23280,
+      "endMs": 25040,
+      "text": "So I think we need frame transactions,"
+    },
+    {
+      "startMs": 25040,
+      "endMs": 29360,
+      "text": "but also still more to get account-level spending policies actually implemented on EOS."
+    }
+  ]
+}

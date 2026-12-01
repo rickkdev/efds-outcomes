@@ -1,0 +1,1229 @@
+{
+  "source": {
+    "group": "keynotes",
+    "id": "12Kb3OycU95xOayuTWvOCb10TVBa0QFxu",
+    "name": "Safe Keynote.mp4",
+    "bytes": 3015515858,
+    "url": "https://drive.google.com/file/d/12Kb3OycU95xOayuTWvOCb10TVBa0QFxu/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 1421.154104,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 60,
+      "segments": 14
+    },
+    {
+      "startSeconds": 60,
+      "endSeconds": 120,
+      "segments": 8
+    },
+    {
+      "startSeconds": 120,
+      "endSeconds": 180,
+      "segments": 9
+    },
+    {
+      "startSeconds": 180,
+      "endSeconds": 240,
+      "segments": 11
+    },
+    {
+      "startSeconds": 240,
+      "endSeconds": 300,
+      "segments": 16
+    },
+    {
+      "startSeconds": 300,
+      "endSeconds": 360,
+      "segments": 9
+    },
+    {
+      "startSeconds": 360,
+      "endSeconds": 420,
+      "segments": 3
+    },
+    {
+      "startSeconds": 420,
+      "endSeconds": 480,
+      "segments": 4
+    },
+    {
+      "startSeconds": 480,
+      "endSeconds": 540,
+      "segments": 9
+    },
+    {
+      "startSeconds": 540,
+      "endSeconds": 600,
+      "segments": 3
+    },
+    {
+      "startSeconds": 600,
+      "endSeconds": 660,
+      "segments": 19
+    },
+    {
+      "startSeconds": 660,
+      "endSeconds": 720,
+      "segments": 10
+    },
+    {
+      "startSeconds": 720,
+      "endSeconds": 780,
+      "segments": 12
+    },
+    {
+      "startSeconds": 780,
+      "endSeconds": 840,
+      "segments": 11
+    },
+    {
+      "startSeconds": 840,
+      "endSeconds": 900,
+      "segments": 7
+    },
+    {
+      "startSeconds": 900,
+      "endSeconds": 960,
+      "segments": 6
+    },
+    {
+      "startSeconds": 960,
+      "endSeconds": 1020,
+      "segments": 7
+    },
+    {
+      "startSeconds": 1020,
+      "endSeconds": 1080,
+      "segments": 6
+    },
+    {
+      "startSeconds": 1080,
+      "endSeconds": 1140,
+      "segments": 3
+    },
+    {
+      "startSeconds": 1140,
+      "endSeconds": 1200,
+      "segments": 11
+    },
+    {
+      "startSeconds": 1200,
+      "endSeconds": 1260,
+      "segments": 10
+    },
+    {
+      "startSeconds": 1260,
+      "endSeconds": 1320,
+      "segments": 14
+    },
+    {
+      "startSeconds": 1320,
+      "endSeconds": 1380,
+      "segments": 12
+    },
+    {
+      "startSeconds": 1380,
+      "endSeconds": 1421.154104,
+      "segments": 4
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 4000,
+      "text": "Putting together in such a historic venue. Super nice to be here."
+    },
+    {
+      "startMs": 4000,
+      "endMs": 10000,
+      "text": "So I tried to make my presentation with a few elements of what makes India"
+    },
+    {
+      "startMs": 10000,
+      "endMs": 15000,
+      "text": "and trying to sneak into the security part in it."
+    },
+    {
+      "startMs": 15000,
+      "endMs": 19000,
+      "text": "So hopefully there's a little you think away from here about India as well."
+    },
+    {
+      "startMs": 19000,
+      "endMs": 21000,
+      "text": "I would say just a little."
+    },
+    {
+      "startMs": 21000,
+      "endMs": 27000,
+      "text": "So today I want to talk about making multi-state safe with forward defense."
+    },
+    {
+      "startMs": 27000,
+      "endMs": 31000,
+      "text": "So firstly, what the hell is forward defense?"
+    },
+    {
+      "startMs": 31000,
+      "endMs": 36000,
+      "text": "Especially I see a room full of people wearing cricket sweaters."
+    },
+    {
+      "startMs": 36000,
+      "endMs": 39000,
+      "text": "So I think let's start with that, right?"
+    },
+    {
+      "startMs": 39000,
+      "endMs": 43000,
+      "text": "The point of cricket is like, you know, you're batting, you're a pitcher, a baller,"
+    },
+    {
+      "startMs": 43000,
+      "endMs": 49000,
+      "text": "and you're protecting your crickets or stunts from the ball getting hit, let's say."
+    },
+    {
+      "startMs": 49000,
+      "endMs": 54000,
+      "text": "The point is that one of the fundamental defense techniques in cricket is that"
+    },
+    {
+      "startMs": 54000,
+      "endMs": 58000,
+      "text": "you go forward with your bat before the ball bounces."
+    },
+    {
+      "startMs": 58000,
+      "endMs": 60000,
+      "text": "And why is that?"
+    },
+    {
+      "startMs": 60000,
+      "endMs": 68500,
+      "text": "important is because once the ball hits the pitch, it may swing, it may turn, it may cut through in a more unpredictable way."
+    },
+    {
+      "startMs": 68920,
+      "endMs": 79040,
+      "text": "So the best defense for a batsman is to actually go forward, to go on the offensive before you can anticipate that the ball can be a threat."
+    },
+    {
+      "startMs": 79520,
+      "endMs": 85260,
+      "text": "And that's the theme I wanted to kind of capture on how do we actually go on the offensive with defensive, right?"
+    },
+    {
+      "startMs": 85440,
+      "endMs": 95280,
+      "text": "Because I think everyone in this room were really, especially in the last maybe 10 days, things are going a little bit for I, I would say maybe."
+    },
+    {
+      "startMs": 95940,
+      "endMs": 104480,
+      "text": "And I would say that the offensive AI overall has been compounding at an increasingly alarming rate, right?"
+    },
+    {
+      "startMs": 104840,
+      "endMs": 110340,
+      "text": "And defense has to compound faster, or at least if not, it just needs to keep up."
+    },
+    {
+      "startMs": 110340,
+      "endMs": 116620,
+      "text": "But I think ideally, we want defensive AI also to compound at the same rate or higher."
+    },
+    {
+      "startMs": 117620,
+      "endMs": 120000,
+      "text": "So what did we do?"
+    },
+    {
+      "startMs": 120000,
+      "endMs": 126560,
+      "text": "in the past what did Multisave actually solve so far right like I think with Multisave one of the"
+    },
+    {
+      "startMs": 126560,
+      "endMs": 132560,
+      "text": "things that I feel comfortable establishing is that you secured the problem of keys signature"
+    },
+    {
+      "startMs": 132560,
+      "endMs": 140560,
+      "text": "authentication and you're authorizing a signature to perform a transaction but I think what we're"
+    },
+    {
+      "startMs": 140560,
+      "endMs": 147440,
+      "text": "starting to see is that that is not enough because there are things that that the ball is coming to"
+    },
+    {
+      "startMs": 147440,
+      "endMs": 154080,
+      "text": "you're going forward right as we say so nothing is seems seems to be checking what the signature"
+    },
+    {
+      "startMs": 154080,
+      "endMs": 161760,
+      "text": "actually does so hold that long right for example like if you see now I'm calling this the big b's"
+    },
+    {
+      "startMs": 162720,
+      "endMs": 170320,
+      "text": "the three big b's by bid bid bid bid bid bid bid bid bid and these are alarming numbers and the two"
+    },
+    {
+      "startMs": 170320,
+      "endMs": 176800,
+      "text": "common denominators was if I understand this correctly as well is that there was no key lead found"
+    },
+    {
+      "startMs": 176880,
+      "endMs": 180000,
+      "text": "The signatures were valid."
+    },
+    {
+      "startMs": 180000,
+      "endMs": 189000,
+      "text": "And this seems to be what we designed and made that work anyway, but what seems to be"
+    },
+    {
+      "startMs": 189000,
+      "endMs": 192000,
+      "text": "getting through is something we haven't been anticipating."
+    },
+    {
+      "startMs": 192000,
+      "endMs": 197000,
+      "text": "So nothing broke, but yet everything was silent."
+    },
+    {
+      "startMs": 197000,
+      "endMs": 202000,
+      "text": "So this is a report that I got from Seal, a great team."
+    },
+    {
+      "startMs": 202000,
+      "endMs": 209000,
+      "text": "There's a lot of insightful data in the public, and if I read the data correctly, it's about"
+    },
+    {
+      "startMs": 209000,
+      "endMs": 214000,
+      "text": "80% of the confirmed losses recently were signed with a legitimate key."
+    },
+    {
+      "startMs": 214000,
+      "endMs": 221000,
+      "text": "And just about like 10 days ago, maybe last week or 10 days ago, 7.5 million had was drained"
+    },
+    {
+      "startMs": 221000,
+      "endMs": 229000,
+      "text": "from a safe account, but it was returned already because a white hat bought there first."
+    },
+    {
+      "startMs": 229000,
+      "endMs": 232000,
+      "text": "So that was the offense, right?"
+    },
+    {
+      "startMs": 232000,
+      "endMs": 238000,
+      "text": "And it was interesting because this is the current trend line of how things are forming."
+    },
+    {
+      "startMs": 238000,
+      "endMs": 240000,
+      "text": "So, and I'm going to say,"
+    },
+    {
+      "startMs": 240000,
+      "endMs": 246000,
+      "text": "I call this point of going forward, let's call it a \"circuit breaker\"."
+    },
+    {
+      "startMs": 246000,
+      "endMs": 249000,
+      "text": "Today this circuit breaker exists."
+    },
+    {
+      "startMs": 249000,
+      "endMs": 253000,
+      "text": "Today, if you see the black line at the bottom,"
+    },
+    {
+      "startMs": 253000,
+      "endMs": 258000,
+      "text": "let's look at the Binance event in perspective here."
+    },
+    {
+      "startMs": 258000,
+      "endMs": 262000,
+      "text": "The circuit breaker was the issuers freezing the stolen funds,"
+    },
+    {
+      "startMs": 262000,
+      "endMs": 265000,
+      "text": "about $3 billion as I understand it."
+    },
+    {
+      "startMs": 265000,
+      "endMs": 267000,
+      "text": "So that happened."
+    },
+    {
+      "startMs": 267000,
+      "endMs": 269000,
+      "text": "But that happened very late."
+    },
+    {
+      "startMs": 269000,
+      "endMs": 272000,
+      "text": "That happened after the transaction was executed."
+    },
+    {
+      "startMs": 272000,
+      "endMs": 275000,
+      "text": "That's really late into the game, right?"
+    },
+    {
+      "startMs": 275000,
+      "endMs": 280000,
+      "text": "We are an entire industry that we are actually before the transaction."
+    },
+    {
+      "startMs": 280000,
+      "endMs": 283000,
+      "text": "We want to prevent things before the transaction, right?"
+    },
+    {
+      "startMs": 283000,
+      "endMs": 287000,
+      "text": "Because we live in a world where we accept that it's irreversible,"
+    },
+    {
+      "startMs": 287000,
+      "endMs": 292000,
+      "text": "which is very counterintuitive to how most of the finance actually has designed there,"
+    },
+    {
+      "startMs": 292000,
+      "endMs": 296000,
+      "text": "where you can reverse transactions and assets and states."
+    },
+    {
+      "startMs": 296000,
+      "endMs": 300000,
+      "text": "So, the point of forward defense is to kind of move that circuit breaker"
+    },
+    {
+      "startMs": 300000,
+      "endMs": 305440,
+      "text": "much earlier in your transaction life cycle so for me when I look at this"
+    },
+    {
+      "startMs": 305440,
+      "endMs": 313740,
+      "text": "problem I tend to think of it in layers so I see this today as five layers from"
+    },
+    {
+      "startMs": 313740,
+      "endMs": 318900,
+      "text": "from the account to the chain so that for me there are five layers between from"
+    },
+    {
+      "startMs": 318900,
+      "endMs": 325020,
+      "text": "your multi-sick account and to the blockchain let's say it starts with the account the multi-sick"
+    },
+    {
+      "startMs": 325020,
+      "endMs": 330960,
+      "text": "it's been around for a while and hopefully it does not need much introduction there but the next thing"
+    },
+    {
+      "startMs": 330960,
+      "endMs": 338520,
+      "text": "is policies it's it's your layer to express what an account can do and should not do and what it"
+    },
+    {
+      "startMs": 338520,
+      "endMs": 346860,
+      "text": "may do and then you have this layer where you are able to pre-empt what your transaction that you are"
+    },
+    {
+      "startMs": 346860,
+      "endMs": 353640,
+      "text": "about the size like static checks like pre-transaction and then and then this is something I want to talk"
+    },
+    {
+      "startMs": 353640,
+      "endMs": 360000,
+      "text": "about which is safe net which is a protocol that can actually enforce security that we've been developing"
+    },
+    {
+      "startMs": 360000,
+      "endMs": 381500,
+      "text": "for a long time now which is live since a few weeks ago and lastly a guard. A guard has been around for a while but we are a guard to actually protect and honor that enforcement when things cut through, account policies, free transaction checks and all the way to when you're interacting with the blockchain."
+    },
+    {
+      "startMs": 381500,
+      "endMs": 404000,
+      "text": "So I want to look at this one by one. I will skip the multi-save part. So the first thing we did is bring policy primitives native to the safe. So we built a few things which is part of the policy engine which allow you to express what your account can and cannot do on-chain."
+    },
+    {
+      "startMs": 404000,
+      "endMs": 420000,
+      "text": "And this also means that it can be enforced on-chain. It's not just static policies or off-chain policies. I think we need more of these instruments and this can severely restrict your safe if you very well know."
+    },
+    {
+      "startMs": 420000,
+      "endMs": 443320,
+      "text": "Because I think if you have your life savings in a single save account, for example, it should be very hard to move those funds. It should be slow. Their friction should be designed into it. It should not be the same account where you perhaps are buying some perks or your features or creating a name."
+    },
+    {
+      "startMs": 443320,
+      "endMs": 453240,
+      "text": "You can compose your stuff into multiple accounts. And when you do that, you just need to express different policies for the purpose of your account account."
+    },
+    {
+      "startMs": 453240,
+      "endMs": 464640,
+      "text": "And then one of the things we are trying to do is map a lot of what users are asking for into these policies. That's how we kind of essentially designed these."
+    },
+    {
+      "startMs": 464640,
+      "endMs": 480000,
+      "text": "And one of the things that I released six out today is like the very first one to talk about, which is a 400 code batch that can call anything is scary. Or the third one, let me say it's like maybe when I do a hard work,"
+    },
+    {
+      "startMs": 480000,
+      "endMs": 485520,
+      "text": "100 million transaction, as opposed to my usual 1 million transaction, it needs the signature"
+    },
+    {
+      "startMs": 485520,
+      "endMs": 493400,
+      "text": "of my CEO or CFO, like this one extra signature. And this is a very dynamic policy expression"
+    },
+    {
+      "startMs": 493400,
+      "endMs": 500700,
+      "text": "of how you want your account to pay. And the design of the policy engine is quite simple,"
+    },
+    {
+      "startMs": 500700,
+      "endMs": 508140,
+      "text": "I would say, and it's simple by design. And there are two things it can do, which is essentially"
+    },
+    {
+      "startMs": 508140,
+      "endMs": 515580,
+      "text": "act as a guard to signers and modules, and each rule is its own contract. And ultimately"
+    },
+    {
+      "startMs": 515580,
+      "endMs": 523000,
+      "text": "it does simple two things. If the policy says yes, it allows you to execute the transaction,"
+    },
+    {
+      "startMs": 523000,
+      "endMs": 532400,
+      "text": "and if nothing happens or if the policy says no, it just does nothing. And one of the default"
+    },
+    {
+      "startMs": 532400,
+      "endMs": 536280,
+      "text": "functionalities we baked into the policy engine is that if you change the policy, if you change"
+    },
+    {
+      "startMs": 536280,
+      "endMs": 540000,
+      "text": "If you change the policy, if you change the rule itself,"
+    },
+    {
+      "startMs": 540000,
+      "endMs": 568000,
+      "text": "configuration. We want it to be slow by design. So it goes into this delay period where it's in public and you can apply it in that window or the application of that policy has expired. So what I want to wrap with the policy engine here is that we are being very opinionated about how policies can be applied but also how the rules that you set can be changed before you can actually apply those to the transactions."
+    },
+    {
+      "startMs": 569000,
+      "endMs": 598000,
+      "text": "And then let's move on to the layer 3 now which is your pre-transaction checks. We call it safe shield. If you have used the UI, the safe UI, safe products recently, it kind of sits right next to your transaction and it just tells you what we see with the ton of rules that we run which is this is an address in your address book or this is the first time your safe account is interacting with this contract. Actually none of the safe accounts have actually interacted with this contract at all."
+    },
+    {
+      "startMs": 598000,
+      "endMs": 600000,
+      "text": "Apple, you are the very first one."
+    },
+    {
+      "startMs": 600000,
+      "endMs": 602440,
+      "text": "So it gives you a sort of threat analysis."
+    },
+    {
+      "startMs": 602440,
+      "endMs": 605200,
+      "text": "But, and this has been really helpful."
+    },
+    {
+      "startMs": 605200,
+      "endMs": 607840,
+      "text": "We call it a co-pilot, like a shield co-pilot."
+    },
+    {
+      "startMs": 607840,
+      "endMs": 610520,
+      "text": "It just sits right next to the transaction lifecycle."
+    },
+    {
+      "startMs": 610520,
+      "endMs": 612880,
+      "text": "And we are able to provide users"
+    },
+    {
+      "startMs": 612880,
+      "endMs": 615040,
+      "text": "with some sort of threat analysis."
+    },
+    {
+      "startMs": 615040,
+      "endMs": 617920,
+      "text": "However, this has helped a lot, however."
+    },
+    {
+      "startMs": 617920,
+      "endMs": 621280,
+      "text": "It's still not enough, because these are still"
+    },
+    {
+      "startMs": 621280,
+      "endMs": 623880,
+      "text": "pre-transaction checks, right, like static checks."
+    },
+    {
+      "startMs": 623880,
+      "endMs": 627760,
+      "text": "These are not enforced, because what we also know is,"
+    },
+    {
+      "startMs": 627760,
+      "endMs": 631520,
+      "text": "Safe's been around for a long time, there are everyone."
+    },
+    {
+      "startMs": 631520,
+      "endMs": 636200,
+      "text": "Like you probably wouldn't build your own audit and engines."
+    },
+    {
+      "startMs": 636200,
+      "endMs": 637960,
+      "text": "You probably also build your own UIs."
+    },
+    {
+      "startMs": 637960,
+      "endMs": 639840,
+      "text": "And we believe, and people are already doing that."
+    },
+    {
+      "startMs": 639840,
+      "endMs": 643360,
+      "text": "We self-host SafeUIs, we use it in Rappi,"
+    },
+    {
+      "startMs": 643360,
+      "endMs": 647480,
+      "text": "we use it in Ambire, we use it in all kinds of audits."
+    },
+    {
+      "startMs": 647480,
+      "endMs": 651520,
+      "text": "So setting a policy which is off-chain and pre-transaction"
+    },
+    {
+      "startMs": 651520,
+      "endMs": 656560,
+      "text": "may not translate into your workflows."
+    },
+    {
+      "startMs": 656560,
+      "endMs": 660000,
+      "text": "Because that's maybe where now in a while that your entire workflows"
+    },
+    {
+      "startMs": 660000,
+      "endMs": 665020,
+      "text": "you can be ordered, not just the isolated parts of your stack."
+    },
+    {
+      "startMs": 665600,
+      "endMs": 669020,
+      "text": "So this is what led us to SafeNet."
+    },
+    {
+      "startMs": 669800,
+      "endMs": 678780,
+      "text": "So SafeNet is a defensive protocol that can leverage parties that we call sentinels"
+    },
+    {
+      "startMs": 678780,
+      "endMs": 685020,
+      "text": "that can help detect these threats, also on-chain, but also enforce them on-chain."
+    },
+    {
+      "startMs": 685320,
+      "endMs": 692660,
+      "text": "And we put it all together from the account, the policy engine, where we have a SafeNet policy"
+    },
+    {
+      "startMs": 692660,
+      "endMs": 699360,
+      "text": "as a fallback policy that we can actually add, and then use a decentralized mechanism"
+    },
+    {
+      "startMs": 699360,
+      "endMs": 706380,
+      "text": "to get a verdict, whether, quite simply, it says if your transaction is benign or malicious"
+    },
+    {
+      "startMs": 706380,
+      "endMs": 708840,
+      "text": "or inconclusive sort of thing."
+    },
+    {
+      "startMs": 708840,
+      "endMs": 716420,
+      "text": "So even if you are using a very bespoke setup with your VPNs, your own UI, etc., when"
+    },
+    {
+      "startMs": 716420,
+      "endMs": 720000,
+      "text": "you set up a policy, you can..."
+    },
+    {
+      "startMs": 720000,
+      "endMs": 726440,
+      "text": "leverage SafeNet, it will still, you leverage the power of independent security providers"
+    },
+    {
+      "startMs": 726440,
+      "endMs": 729360,
+      "text": "providing these checks where it can be enforced."
+    },
+    {
+      "startMs": 729980,
+      "endMs": 735360,
+      "text": "So this is a very powerful tool and a lot of what we're trying to do is also kind of"
+    },
+    {
+      "startMs": 735360,
+      "endMs": 740900,
+      "text": "build a new ecosystem around this very new center, I would say."
+    },
+    {
+      "startMs": 742180,
+      "endMs": 747140,
+      "text": "So to kind of recap, these are the five layers I'm starting to kind of let you see."
+    },
+    {
+      "startMs": 747140,
+      "endMs": 751560,
+      "text": "And if you were to visualize how we audit it, it's like something that cuts through top down"
+    },
+    {
+      "startMs": 751560,
+      "endMs": 756260,
+      "text": "and you want to audit all these layers into your daily workflows at the end."
+    },
+    {
+      "startMs": 756500,
+      "endMs": 762400,
+      "text": "So I don't think any layer has to be perfect, but the most important thing is that the last"
+    },
+    {
+      "startMs": 762400,
+      "endMs": 768160,
+      "text": "layer, the last line of defense, is the one that blocks or is capable of actually blocking."
+    },
+    {
+      "startMs": 770140,
+      "endMs": 775760,
+      "text": "So and how we are leveraging all of this is also with our SafeEcosystem, which has been"
+    },
+    {
+      "startMs": 775760,
+      "endMs": 777220,
+      "text": "around for quite a while"
+    },
+    {
+      "startMs": 777220,
+      "endMs": 780000,
+      "text": "and how we expect or we anticipate them"
+    },
+    {
+      "startMs": 780000,
+      "endMs": 786840,
+      "text": "how people can be participating is, one, staking into SAFE means you are participating in this network."
+    },
+    {
+      "startMs": 787040,
+      "endMs": 792520,
+      "text": "You are helping us validate and attest these transactions coming in and out."
+    },
+    {
+      "startMs": 792940,
+      "endMs": 798420,
+      "text": "And a lot of the governance is going to be run by the DAO."
+    },
+    {
+      "startMs": 798560,
+      "endMs": 802880,
+      "text": "You can vote it and ultimately you can fund it because DAO still holds the fee switch,"
+    },
+    {
+      "startMs": 802880,
+      "endMs": 809880,
+      "text": "which we're still maturing while thinking about the token economics of how rewards can,"
+    },
+    {
+      "startMs": 810000,
+      "endMs": 813800,
+      "text": "we direct it to sentinels, validators, etc."
+    },
+    {
+      "startMs": 813800,
+      "endMs": 817760,
+      "text": "But this is a time we're inviting everyone to come participate and shape it."
+    },
+    {
+      "startMs": 817760,
+      "endMs": 825560,
+      "text": "So SAFE's been around for quite a bit and this I'm particularly very proud of because in a day we want,"
+    },
+    {
+      "startMs": 825560,
+      "endMs": 829560,
+      "text": "I think there is a huge need for building BeFi and the future of finance,"
+    },
+    {
+      "startMs": 829560,
+      "endMs": 838800,
+      "text": "but I think we also need to build defensive measures to this ever-evolving threat landscape."
+    },
+    {
+      "startMs": 838800,
+      "endMs": 840000,
+      "text": "and it starts with"
+    },
+    {
+      "startMs": 840000,
+      "endMs": 850040,
+      "text": "protocol, product, but also the DAO and the community, how we can all express it because SAFE ultimately stands for making self-custody easy and secure."
+    },
+    {
+      "startMs": 851140,
+      "endMs": 864500,
+      "text": "So the last thing, like the last couple of things, two slides, I would say, we have this ancient India has this concept of UGAS, which is what means is cycles, right?"
+    },
+    {
+      "startMs": 864500,
+      "endMs": 879900,
+      "text": "Like, every cycle has, like, the humanities went on for a long time, every cycle comes with its own challenges and deities and culture, traditions, etc."
+    },
+    {
+      "startMs": 880200,
+      "endMs": 883840,
+      "text": "And every cycle has its own threats as well."
+    },
+    {
+      "startMs": 884420,
+      "endMs": 889920,
+      "text": "And as you know, in crypto, we don't work in calendar years, we work in cycles, right?"
+    },
+    {
+      "startMs": 889920,
+      "endMs": 892420,
+      "text": "Like, we call them bear and bull cycles."
+    },
+    {
+      "startMs": 892880,
+      "endMs": 900000,
+      "text": "And I think it's a, I wanted to put that into perspective, it's a, so every age, in general, has its threat."
+    },
+    {
+      "startMs": 900000,
+      "endMs": 910000,
+      "text": "And it's quite natural to be in that part of that rhythm and respond to it, not resist the cycle but actually be part of that cycle and see where we are."
+    },
+    {
+      "startMs": 910000,
+      "endMs": 925000,
+      "text": "So what I see for this next cycle is that we advance a lot more of our defensive security capabilities at scale, hopefully to set this standard beyond crypto as well."
+    },
+    {
+      "startMs": 925000,
+      "endMs": 933000,
+      "text": "So as you know, as Ani has mentioned, there's roundtables, you are already sitting at some roundtables."
+    },
+    {
+      "startMs": 933000,
+      "endMs": 946000,
+      "text": "What you could perhaps take and do if I could inspire something for the afternoon session, something for everyone is learn, adopt the standards, ask questions, we have safe people embedded here and there."
+    },
+    {
+      "startMs": 946000,
+      "endMs": 952000,
+      "text": "Break our contracts, we actually have two new on-chain products, the policy engine and save them after 7 years."
+    },
+    {
+      "startMs": 952000,
+      "endMs": 960000,
+      "text": "And turn on our policies and save them and try to use it, break it, provide a speed back."
+    },
+    {
+      "startMs": 960000,
+      "endMs": 972000,
+      "text": "One of the things that we're actively doing right now is we're looking for people who can run a sense of or run a validator to be actually part of save it and be active in the defense."
+    },
+    {
+      "startMs": 972000,
+      "endMs": 982000,
+      "text": "So with that, I want to conclude by saying that the way to best move forward in this next cycle is go forward with forward defense and go to the ball."
+    },
+    {
+      "startMs": 982000,
+      "endMs": 989000,
+      "text": "And if that's one thing, one key takeaway I can have from everybody is that this one sentence, go to the ball."
+    },
+    {
+      "startMs": 990000,
+      "endMs": 998000,
+      "text": "Okay, we have time for a couple of questions."
+    },
+    {
+      "startMs": 998000,
+      "endMs": 1001000,
+      "text": "So yeah, we've got one at the back."
+    },
+    {
+      "startMs": 1010000,
+      "endMs": 1015000,
+      "text": "Hi, so I have a question regarding the different layers that you've been showing."
+    },
+    {
+      "startMs": 1015000,
+      "endMs": 1020000,
+      "text": "basically how are they separated from each other in the sense that"
+    },
+    {
+      "startMs": 1020000,
+      "endMs": 1027000,
+      "text": "Basically I have like two questions. Are they reusing the same tech stack?"
+    },
+    {
+      "startMs": 1027000,
+      "endMs": 1038000,
+      "text": "For example, if one layer is venerable to like an injection attack in a package, if it's like web-based or whatever, is this going to affect other layers of security?"
+    },
+    {
+      "startMs": 1038000,
+      "endMs": 1047000,
+      "text": "And the other question is more related to how the data is created and is it sanitized at some point?"
+    },
+    {
+      "startMs": 1047000,
+      "endMs": 1065000,
+      "text": "Because for example, if the data is given to the user but the underlying data, like the Google data that I'm signing, the actual thing is different but the same malicious data is given to all the layers of security, they might think it's valid."
+    },
+    {
+      "startMs": 1065000,
+      "endMs": 1069000,
+      "text": "So basically, are they using different sources for this code data?"
+    },
+    {
+      "startMs": 1069000,
+      "endMs": 1080000,
+      "text": "I just want to know how they are separated somehow or not."
+    },
+    {
+      "startMs": 1080000,
+      "endMs": 1100460,
+      "text": "So two questions. First one is the layers that you mentioned, how, yeah, so one of the things we, let's say, and I think everyone should, and I think a lot of teams already are, is that you have, you start with a threat model, right, like compromising one, what does that mean?"
+    },
+    {
+      "startMs": 1100460,
+      "endMs": 1120000,
+      "text": "You know, where do you have your single point of failure? But we are actively trying to do this, especially like, if one layer was compromised, can it still stop the transaction? And I would say we are advancing towards that direction very, very actively, but it really starts with that question."
+    },
+    {
+      "startMs": 1120000,
+      "endMs": 1140000,
+      "text": "It's like, you know, every product and feature that we build is like, what can I compromise in these layers if that would eventually compromise a transaction itself? And I would say there's no like a silver bullet. It's a culture. It's a culture of asking that and just doing it."
+    },
+    {
+      "startMs": 1140000,
+      "endMs": 1145280,
+      "text": "over and over again so we we are seeing this it is no single answer to kind of"
+    },
+    {
+      "startMs": 1145280,
+      "endMs": 1150140,
+      "text": "composite all the layers together but we are actually doing this though like and I"
+    },
+    {
+      "startMs": 1150140,
+      "endMs": 1154700,
+      "text": "think we're learning also from how other teams are doing it and what was your"
+    },
+    {
+      "startMs": 1154700,
+      "endMs": 1164840,
+      "text": "second question sir yeah so so the data on how the sentinels are creating the"
+    },
+    {
+      "startMs": 1164840,
+      "endMs": 1169220,
+      "text": "verdict right fine understand if I remember correctly right now we have"
+    },
+    {
+      "startMs": 1169220,
+      "endMs": 1176820,
+      "text": "everyone running the same and we want to we see a world where every sentinel can"
+    },
+    {
+      "startMs": 1176820,
+      "endMs": 1181280,
+      "text": "actually bring their ingredients to the market so we are creating these on chain"
+    },
+    {
+      "startMs": 1181280,
+      "endMs": 1185540,
+      "text": "security markets let's say that right so maybe there's one team that is"
+    },
+    {
+      "startMs": 1185540,
+      "endMs": 1190440,
+      "text": "specializing in just adverse poisoning detection for example and there's another"
+    },
+    {
+      "startMs": 1190440,
+      "endMs": 1198440,
+      "text": "team that is looking at the behavior of an analyst which is perhaps one of the most"
+    },
+    {
+      "startMs": 1198440,
+      "endMs": 1200000,
+      "text": "complex 1-2-x"
+    },
+    {
+      "startMs": 1200000,
+      "endMs": 1206240,
+      "text": "detect on-chain. You know, you go in from Malaysia and then two hours later from LA you are asking"
+    },
+    {
+      "startMs": 1206240,
+      "endMs": 1211360,
+      "text": "a policy change on your account that needs to get flagged, right? But getting that behavior also"
+    },
+    {
+      "startMs": 1211360,
+      "endMs": 1219040,
+      "text": "on-chain is quite difficult. But we, in the architecture of SafeNet, I believe the team"
+    },
+    {
+      "startMs": 1219040,
+      "endMs": 1225040,
+      "text": "has already accounted for this, which is bringing in oracles to kind of like connect these two worlds."
+    },
+    {
+      "startMs": 1225040,
+      "endMs": 1231680,
+      "text": "But ultimately, we want to have independent checkers with their own rule engine. And my hope is that"
+    },
+    {
+      "startMs": 1231680,
+      "endMs": 1238080,
+      "text": "we see a world where you as a user can actually say, I want to get this, all my transactions run"
+    },
+    {
+      "startMs": 1238080,
+      "endMs": 1243760,
+      "text": "by this one sentinel or five sentinels or ten sentinels. And we want to create that marketplace"
+    },
+    {
+      "startMs": 1243760,
+      "endMs": 1250640,
+      "text": "to connect the security markets to the user transactions there. And so we're quite, quite"
+    },
+    {
+      "startMs": 1250640,
+      "endMs": 1257440,
+      "text": "early in the status. We have ADIUS, which is the main net for this. I would ask, we want people"
+    },
+    {
+      "startMs": 1257440,
+      "endMs": 1260000,
+      "text": "to participate, ask those questions, participate."
+    },
+    {
+      "startMs": 1260000,
+      "endMs": 1262460,
+      "text": "in our governance forums as well."
+    },
+    {
+      "startMs": 1262460,
+      "endMs": 1265000,
+      "text": "Definitely break in, and we want people to break in"
+    },
+    {
+      "startMs": 1265000,
+      "endMs": 1268020,
+      "text": "before we can actually use it at scale as well."
+    },
+    {
+      "startMs": 1268020,
+      "endMs": 1271440,
+      "text": "But the goal is to kind of get this working at scale."
+    },
+    {
+      "startMs": 1273360,
+      "endMs": 1276080,
+      "text": "- Thanks, we could maybe do one more question."
+    },
+    {
+      "startMs": 1288500,
+      "endMs": 1292260,
+      "text": "- So what will the validator economics look like on,"
+    },
+    {
+      "startMs": 1292260,
+      "endMs": 1297180,
+      "text": "let's say a scale, let's say five or 10 years from now,"
+    },
+    {
+      "startMs": 1297180,
+      "endMs": 1301940,
+      "text": "how will this price, will save users,"
+    },
+    {
+      "startMs": 1301940,
+      "endMs": 1305060,
+      "text": "will that be included as part of their transaction fee,"
+    },
+    {
+      "startMs": 1305060,
+      "endMs": 1307940,
+      "text": "will there be like extra incentives or disincentives"
+    },
+    {
+      "startMs": 1307940,
+      "endMs": 1312060,
+      "text": "if you, after you fly a transaction you shouldn't have,"
+    },
+    {
+      "startMs": 1312060,
+      "endMs": 1315880,
+      "text": "or you fly something and others didn't."
+    },
+    {
+      "startMs": 1315880,
+      "endMs": 1317000,
+      "text": "What does that look like?"
+    },
+    {
+      "startMs": 1317000,
+      "endMs": 1320000,
+      "text": "I'll give you a top line, but you're sitting right behind"
+    },
+    {
+      "startMs": 1320000,
+      "endMs": 1325820,
+      "text": "the two teams who are architecting the save net from the top line, the two members of our team."
+    },
+    {
+      "startMs": 1325820,
+      "endMs": 1332920,
+      "text": "So the top line is that you need 3.5 million save tokens to participate."
+    },
+    {
+      "startMs": 1333320,
+      "endMs": 1338420,
+      "text": "It's still permission right now before we can make it open and permissionless."
+    },
+    {
+      "startMs": 1338520,
+      "endMs": 1341000,
+      "text": "We want to have high signal entrances at the beginning."
+    },
+    {
+      "startMs": 1342220,
+      "endMs": 1344000,
+      "text": "In terms of transaction fees, yes."
+    },
+    {
+      "startMs": 1344240,
+      "endMs": 1349380,
+      "text": "So in order to participate or get the value from save net,"
+    },
+    {
+      "startMs": 1349820,
+      "endMs": 1357520,
+      "text": "our go-to-market very early is that we pay 40 cents a transaction which gets split between the sentinence today."
+    },
+    {
+      "startMs": 1358200,
+      "endMs": 1364400,
+      "text": "In the future, we want to see how we can create a share between validators, sentinence, the DAO,"
+    },
+    {
+      "startMs": 1364740,
+      "endMs": 1367920,
+      "text": "so that this entire system becomes self-sustaining."
+    },
+    {
+      "startMs": 1368420,
+      "endMs": 1372160,
+      "text": "And we are exploring very different models to kind of get to that point."
+    },
+    {
+      "startMs": 1372600,
+      "endMs": 1376800,
+      "text": "So in save wallet, the product side, we have two mechanisms."
+    },
+    {
+      "startMs": 1377100,
+      "endMs": 1380000,
+      "text": "One is Hayden Watson, we always want to make it"
+    },
+    {
+      "startMs": 1380000,
+      "endMs": 1392000,
+      "text": "opt in on like by default. So you opt in and you pay part of the transaction fees. We see this as a more less invasive way rather, to kind of get the value from SafeNet."
+    },
+    {
+      "startMs": 1392000,
+      "endMs": 1404000,
+      "text": "The second is there are teams who just want a invoice at the end of the day, like at the year end, have predictable costs and they just want it rolled up rather than incurred transaction by transaction."
+    },
+    {
+      "startMs": 1404000,
+      "endMs": 1415000,
+      "text": "So we're exploring this. So that's what we're doing at SafeLabs as well. We're doing products that are bringing the convenience part towards the more secure features around self-custody."
+    },
+    {
+      "startMs": 1415000,
+      "endMs": 1421000,
+      "text": "So by transaction and by transcription, we'll do it pretty quickly."
+    }
+  ]
+}

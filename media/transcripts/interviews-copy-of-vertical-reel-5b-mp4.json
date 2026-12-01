@@ -1,0 +1,79 @@
+{
+  "source": {
+    "group": "interviews",
+    "id": "1zZ5XpWd58Ijtu52SgcaYgV14QXFloZJP",
+    "name": "Copy of Vertical reel 5B.mp4",
+    "bytes": 296721833,
+    "url": "https://drive.google.com/file/d/1zZ5XpWd58Ijtu52SgcaYgV14QXFloZJP/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 38.939864,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 38.939864,
+      "segments": 11
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 3460,
+      "text": "With AI coming in, we have to rip off the Band-Aid, security."
+    },
+    {
+      "startMs": 4000,
+      "endMs": 6560,
+      "text": "What are your hot takes on security right now?"
+    },
+    {
+      "startMs": 6660,
+      "endMs": 10520,
+      "text": "So my hot take would be probably like following what Justin Drake said,"
+    },
+    {
+      "startMs": 10580,
+      "endMs": 15340,
+      "text": "is that you should like go in bunker mode and on your code you should like"
+    },
+    {
+      "startMs": 15340,
+      "endMs": 19780,
+      "text": "formally verify everything because it's free compared to what it used to be"
+    },
+    {
+      "startMs": 19780,
+      "endMs": 24740,
+      "text": "and maybe rewrite everything in Lean because it's free compared to what it used to be."
+    },
+    {
+      "startMs": 24740,
+      "endMs": 30700,
+      "text": "So that's free, but yeah, it's like two on the code on the formal application"
+    },
+    {
+      "startMs": 30700,
+      "endMs": 34160,
+      "text": "and one on the overall security and the OPSEC and everything."
+    },
+    {
+      "startMs": 34500,
+      "endMs": 37700,
+      "text": "Formally verify all the things and write everything in Lean."
+    },
+    {
+      "startMs": 37840,
+      "endMs": 38200,
+      "text": "Exactly."
+    },
+    {
+      "startMs": 38380,
+      "endMs": 38600,
+      "text": "Great."
+    }
+  ]
+}

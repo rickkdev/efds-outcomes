@@ -1,0 +1,655 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Putting together in such a historic venue. Super nice to be here.
+
+00:00:04.000 --> 00:00:10.000
+So I tried to make my presentation with a few elements of what makes India
+
+00:00:10.000 --> 00:00:15.000
+and trying to sneak into the security part in it.
+
+00:00:15.000 --> 00:00:19.000
+So hopefully there's a little you think away from here about India as well.
+
+00:00:19.000 --> 00:00:21.000
+I would say just a little.
+
+00:00:21.000 --> 00:00:27.000
+So today I want to talk about making multi-state safe with forward defense.
+
+00:00:27.000 --> 00:00:31.000
+So firstly, what the hell is forward defense?
+
+00:00:31.000 --> 00:00:36.000
+Especially I see a room full of people wearing cricket sweaters.
+
+00:00:36.000 --> 00:00:39.000
+So I think let's start with that, right?
+
+00:00:39.000 --> 00:00:43.000
+The point of cricket is like, you know, you're batting, you're a pitcher, a baller,
+
+00:00:43.000 --> 00:00:49.000
+and you're protecting your crickets or stunts from the ball getting hit, let's say.
+
+00:00:49.000 --> 00:00:54.000
+The point is that one of the fundamental defense techniques in cricket is that
+
+00:00:54.000 --> 00:00:58.000
+you go forward with your bat before the ball bounces.
+
+00:00:58.000 --> 00:01:00.000
+And why is that?
+
+00:01:00.000 --> 00:01:08.500
+important is because once the ball hits the pitch, it may swing, it may turn, it may cut through in a more unpredictable way.
+
+00:01:08.920 --> 00:01:19.040
+So the best defense for a batsman is to actually go forward, to go on the offensive before you can anticipate that the ball can be a threat.
+
+00:01:19.520 --> 00:01:25.260
+And that's the theme I wanted to kind of capture on how do we actually go on the offensive with defensive, right?
+
+00:01:25.440 --> 00:01:35.280
+Because I think everyone in this room were really, especially in the last maybe 10 days, things are going a little bit for I, I would say maybe.
+
+00:01:35.940 --> 00:01:44.480
+And I would say that the offensive AI overall has been compounding at an increasingly alarming rate, right?
+
+00:01:44.840 --> 00:01:50.340
+And defense has to compound faster, or at least if not, it just needs to keep up.
+
+00:01:50.340 --> 00:01:56.620
+But I think ideally, we want defensive AI also to compound at the same rate or higher.
+
+00:01:57.620 --> 00:02:00.000
+So what did we do?
+
+00:02:00.000 --> 00:02:06.560
+in the past what did Multisave actually solve so far right like I think with Multisave one of the
+
+00:02:06.560 --> 00:02:12.560
+things that I feel comfortable establishing is that you secured the problem of keys signature
+
+00:02:12.560 --> 00:02:20.560
+authentication and you're authorizing a signature to perform a transaction but I think what we're
+
+00:02:20.560 --> 00:02:27.440
+starting to see is that that is not enough because there are things that that the ball is coming to
+
+00:02:27.440 --> 00:02:34.080
+you're going forward right as we say so nothing is seems seems to be checking what the signature
+
+00:02:34.080 --> 00:02:41.760
+actually does so hold that long right for example like if you see now I'm calling this the big b's
+
+00:02:42.720 --> 00:02:50.320
+the three big b's by bid bid bid bid bid bid bid bid bid and these are alarming numbers and the two
+
+00:02:50.320 --> 00:02:56.800
+common denominators was if I understand this correctly as well is that there was no key lead found
+
+00:02:56.880 --> 00:03:00.000
+The signatures were valid.
+
+00:03:00.000 --> 00:03:09.000
+And this seems to be what we designed and made that work anyway, but what seems to be
+
+00:03:09.000 --> 00:03:12.000
+getting through is something we haven't been anticipating.
+
+00:03:12.000 --> 00:03:17.000
+So nothing broke, but yet everything was silent.
+
+00:03:17.000 --> 00:03:22.000
+So this is a report that I got from Seal, a great team.
+
+00:03:22.000 --> 00:03:29.000
+There's a lot of insightful data in the public, and if I read the data correctly, it's about
+
+00:03:29.000 --> 00:03:34.000
+80% of the confirmed losses recently were signed with a legitimate key.
+
+00:03:34.000 --> 00:03:41.000
+And just about like 10 days ago, maybe last week or 10 days ago, 7.5 million had was drained
+
+00:03:41.000 --> 00:03:49.000
+from a safe account, but it was returned already because a white hat bought there first.
+
+00:03:49.000 --> 00:03:52.000
+So that was the offense, right?
+
+00:03:52.000 --> 00:03:58.000
+And it was interesting because this is the current trend line of how things are forming.
+
+00:03:58.000 --> 00:04:00.000
+So, and I'm going to say,
+
+00:04:00.000 --> 00:04:06.000
+I call this point of going forward, let's call it a "circuit breaker".
+
+00:04:06.000 --> 00:04:09.000
+Today this circuit breaker exists.
+
+00:04:09.000 --> 00:04:13.000
+Today, if you see the black line at the bottom,
+
+00:04:13.000 --> 00:04:18.000
+let's look at the Binance event in perspective here.
+
+00:04:18.000 --> 00:04:22.000
+The circuit breaker was the issuers freezing the stolen funds,
+
+00:04:22.000 --> 00:04:25.000
+about $3 billion as I understand it.
+
+00:04:25.000 --> 00:04:27.000
+So that happened.
+
+00:04:27.000 --> 00:04:29.000
+But that happened very late.
+
+00:04:29.000 --> 00:04:32.000
+That happened after the transaction was executed.
+
+00:04:32.000 --> 00:04:35.000
+That's really late into the game, right?
+
+00:04:35.000 --> 00:04:40.000
+We are an entire industry that we are actually before the transaction.
+
+00:04:40.000 --> 00:04:43.000
+We want to prevent things before the transaction, right?
+
+00:04:43.000 --> 00:04:47.000
+Because we live in a world where we accept that it's irreversible,
+
+00:04:47.000 --> 00:04:52.000
+which is very counterintuitive to how most of the finance actually has designed there,
+
+00:04:52.000 --> 00:04:56.000
+where you can reverse transactions and assets and states.
+
+00:04:56.000 --> 00:05:00.000
+So, the point of forward defense is to kind of move that circuit breaker
+
+00:05:00.000 --> 00:05:05.440
+much earlier in your transaction life cycle so for me when I look at this
+
+00:05:05.440 --> 00:05:13.740
+problem I tend to think of it in layers so I see this today as five layers from
+
+00:05:13.740 --> 00:05:18.900
+from the account to the chain so that for me there are five layers between from
+
+00:05:18.900 --> 00:05:25.020
+your multi-sick account and to the blockchain let's say it starts with the account the multi-sick
+
+00:05:25.020 --> 00:05:30.960
+it's been around for a while and hopefully it does not need much introduction there but the next thing
+
+00:05:30.960 --> 00:05:38.520
+is policies it's it's your layer to express what an account can do and should not do and what it
+
+00:05:38.520 --> 00:05:46.860
+may do and then you have this layer where you are able to pre-empt what your transaction that you are
+
+00:05:46.860 --> 00:05:53.640
+about the size like static checks like pre-transaction and then and then this is something I want to talk
+
+00:05:53.640 --> 00:06:00.000
+about which is safe net which is a protocol that can actually enforce security that we've been developing
+
+00:06:00.000 --> 00:06:21.500
+for a long time now which is live since a few weeks ago and lastly a guard. A guard has been around for a while but we are a guard to actually protect and honor that enforcement when things cut through, account policies, free transaction checks and all the way to when you're interacting with the blockchain.
+
+00:06:21.500 --> 00:06:44.000
+So I want to look at this one by one. I will skip the multi-save part. So the first thing we did is bring policy primitives native to the safe. So we built a few things which is part of the policy engine which allow you to express what your account can and cannot do on-chain.
+
+00:06:44.000 --> 00:07:00.000
+And this also means that it can be enforced on-chain. It's not just static policies or off-chain policies. I think we need more of these instruments and this can severely restrict your safe if you very well know.
+
+00:07:00.000 --> 00:07:23.320
+Because I think if you have your life savings in a single save account, for example, it should be very hard to move those funds. It should be slow. Their friction should be designed into it. It should not be the same account where you perhaps are buying some perks or your features or creating a name.
+
+00:07:23.320 --> 00:07:33.240
+You can compose your stuff into multiple accounts. And when you do that, you just need to express different policies for the purpose of your account account.
+
+00:07:33.240 --> 00:07:44.640
+And then one of the things we are trying to do is map a lot of what users are asking for into these policies. That's how we kind of essentially designed these.
+
+00:07:44.640 --> 00:08:00.000
+And one of the things that I released six out today is like the very first one to talk about, which is a 400 code batch that can call anything is scary. Or the third one, let me say it's like maybe when I do a hard work,
+
+00:08:00.000 --> 00:08:05.520
+100 million transaction, as opposed to my usual 1 million transaction, it needs the signature
+
+00:08:05.520 --> 00:08:13.400
+of my CEO or CFO, like this one extra signature. And this is a very dynamic policy expression
+
+00:08:13.400 --> 00:08:20.700
+of how you want your account to pay. And the design of the policy engine is quite simple,
+
+00:08:20.700 --> 00:08:28.140
+I would say, and it's simple by design. And there are two things it can do, which is essentially
+
+00:08:28.140 --> 00:08:35.580
+act as a guard to signers and modules, and each rule is its own contract. And ultimately
+
+00:08:35.580 --> 00:08:43.000
+it does simple two things. If the policy says yes, it allows you to execute the transaction,
+
+00:08:43.000 --> 00:08:52.400
+and if nothing happens or if the policy says no, it just does nothing. And one of the default
+
+00:08:52.400 --> 00:08:56.280
+functionalities we baked into the policy engine is that if you change the policy, if you change
+
+00:08:56.280 --> 00:09:00.000
+If you change the policy, if you change the rule itself,
+
+00:09:00.000 --> 00:09:28.000
+configuration. We want it to be slow by design. So it goes into this delay period where it's in public and you can apply it in that window or the application of that policy has expired. So what I want to wrap with the policy engine here is that we are being very opinionated about how policies can be applied but also how the rules that you set can be changed before you can actually apply those to the transactions.
+
+00:09:29.000 --> 00:09:58.000
+And then let's move on to the layer 3 now which is your pre-transaction checks. We call it safe shield. If you have used the UI, the safe UI, safe products recently, it kind of sits right next to your transaction and it just tells you what we see with the ton of rules that we run which is this is an address in your address book or this is the first time your safe account is interacting with this contract. Actually none of the safe accounts have actually interacted with this contract at all.
+
+00:09:58.000 --> 00:10:00.000
+Apple, you are the very first one.
+
+00:10:00.000 --> 00:10:02.440
+So it gives you a sort of threat analysis.
+
+00:10:02.440 --> 00:10:05.200
+But, and this has been really helpful.
+
+00:10:05.200 --> 00:10:07.840
+We call it a co-pilot, like a shield co-pilot.
+
+00:10:07.840 --> 00:10:10.520
+It just sits right next to the transaction lifecycle.
+
+00:10:10.520 --> 00:10:12.880
+And we are able to provide users
+
+00:10:12.880 --> 00:10:15.040
+with some sort of threat analysis.
+
+00:10:15.040 --> 00:10:17.920
+However, this has helped a lot, however.
+
+00:10:17.920 --> 00:10:21.280
+It's still not enough, because these are still
+
+00:10:21.280 --> 00:10:23.880
+pre-transaction checks, right, like static checks.
+
+00:10:23.880 --> 00:10:27.760
+These are not enforced, because what we also know is,
+
+00:10:27.760 --> 00:10:31.520
+Safe's been around for a long time, there are everyone.
+
+00:10:31.520 --> 00:10:36.200
+Like you probably wouldn't build your own audit and engines.
+
+00:10:36.200 --> 00:10:37.960
+You probably also build your own UIs.
+
+00:10:37.960 --> 00:10:39.840
+And we believe, and people are already doing that.
+
+00:10:39.840 --> 00:10:43.360
+We self-host SafeUIs, we use it in Rappi,
+
+00:10:43.360 --> 00:10:47.480
+we use it in Ambire, we use it in all kinds of audits.
+
+00:10:47.480 --> 00:10:51.520
+So setting a policy which is off-chain and pre-transaction
+
+00:10:51.520 --> 00:10:56.560
+may not translate into your workflows.
+
+00:10:56.560 --> 00:11:00.000
+Because that's maybe where now in a while that your entire workflows
+
+00:11:00.000 --> 00:11:05.020
+you can be ordered, not just the isolated parts of your stack.
+
+00:11:05.600 --> 00:11:09.020
+So this is what led us to SafeNet.
+
+00:11:09.800 --> 00:11:18.780
+So SafeNet is a defensive protocol that can leverage parties that we call sentinels
+
+00:11:18.780 --> 00:11:25.020
+that can help detect these threats, also on-chain, but also enforce them on-chain.
+
+00:11:25.320 --> 00:11:32.660
+And we put it all together from the account, the policy engine, where we have a SafeNet policy
+
+00:11:32.660 --> 00:11:39.360
+as a fallback policy that we can actually add, and then use a decentralized mechanism
+
+00:11:39.360 --> 00:11:46.380
+to get a verdict, whether, quite simply, it says if your transaction is benign or malicious
+
+00:11:46.380 --> 00:11:48.840
+or inconclusive sort of thing.
+
+00:11:48.840 --> 00:11:56.420
+So even if you are using a very bespoke setup with your VPNs, your own UI, etc., when
+
+00:11:56.420 --> 00:12:00.000
+you set up a policy, you can...
+
+00:12:00.000 --> 00:12:06.440
+leverage SafeNet, it will still, you leverage the power of independent security providers
+
+00:12:06.440 --> 00:12:09.360
+providing these checks where it can be enforced.
+
+00:12:09.980 --> 00:12:15.360
+So this is a very powerful tool and a lot of what we're trying to do is also kind of
+
+00:12:15.360 --> 00:12:20.900
+build a new ecosystem around this very new center, I would say.
+
+00:12:22.180 --> 00:12:27.140
+So to kind of recap, these are the five layers I'm starting to kind of let you see.
+
+00:12:27.140 --> 00:12:31.560
+And if you were to visualize how we audit it, it's like something that cuts through top down
+
+00:12:31.560 --> 00:12:36.260
+and you want to audit all these layers into your daily workflows at the end.
+
+00:12:36.500 --> 00:12:42.400
+So I don't think any layer has to be perfect, but the most important thing is that the last
+
+00:12:42.400 --> 00:12:48.160
+layer, the last line of defense, is the one that blocks or is capable of actually blocking.
+
+00:12:50.140 --> 00:12:55.760
+So and how we are leveraging all of this is also with our SafeEcosystem, which has been
+
+00:12:55.760 --> 00:12:57.220
+around for quite a while
+
+00:12:57.220 --> 00:13:00.000
+and how we expect or we anticipate them
+
+00:13:00.000 --> 00:13:06.840
+how people can be participating is, one, staking into SAFE means you are participating in this network.
+
+00:13:07.040 --> 00:13:12.520
+You are helping us validate and attest these transactions coming in and out.
+
+00:13:12.940 --> 00:13:18.420
+And a lot of the governance is going to be run by the DAO.
+
+00:13:18.560 --> 00:13:22.880
+You can vote it and ultimately you can fund it because DAO still holds the fee switch,
+
+00:13:22.880 --> 00:13:29.880
+which we're still maturing while thinking about the token economics of how rewards can,
+
+00:13:30.000 --> 00:13:33.800
+we direct it to sentinels, validators, etc.
+
+00:13:33.800 --> 00:13:37.760
+But this is a time we're inviting everyone to come participate and shape it.
+
+00:13:37.760 --> 00:13:45.560
+So SAFE's been around for quite a bit and this I'm particularly very proud of because in a day we want,
+
+00:13:45.560 --> 00:13:49.560
+I think there is a huge need for building BeFi and the future of finance,
+
+00:13:49.560 --> 00:13:58.800
+but I think we also need to build defensive measures to this ever-evolving threat landscape.
+
+00:13:58.800 --> 00:14:00.000
+and it starts with
+
+00:14:00.000 --> 00:14:10.040
+protocol, product, but also the DAO and the community, how we can all express it because SAFE ultimately stands for making self-custody easy and secure.
+
+00:14:11.140 --> 00:14:24.500
+So the last thing, like the last couple of things, two slides, I would say, we have this ancient India has this concept of UGAS, which is what means is cycles, right?
+
+00:14:24.500 --> 00:14:39.900
+Like, every cycle has, like, the humanities went on for a long time, every cycle comes with its own challenges and deities and culture, traditions, etc.
+
+00:14:40.200 --> 00:14:43.840
+And every cycle has its own threats as well.
+
+00:14:44.420 --> 00:14:49.920
+And as you know, in crypto, we don't work in calendar years, we work in cycles, right?
+
+00:14:49.920 --> 00:14:52.420
+Like, we call them bear and bull cycles.
+
+00:14:52.880 --> 00:15:00.000
+And I think it's a, I wanted to put that into perspective, it's a, so every age, in general, has its threat.
+
+00:15:00.000 --> 00:15:10.000
+And it's quite natural to be in that part of that rhythm and respond to it, not resist the cycle but actually be part of that cycle and see where we are.
+
+00:15:10.000 --> 00:15:25.000
+So what I see for this next cycle is that we advance a lot more of our defensive security capabilities at scale, hopefully to set this standard beyond crypto as well.
+
+00:15:25.000 --> 00:15:33.000
+So as you know, as Ani has mentioned, there's roundtables, you are already sitting at some roundtables.
+
+00:15:33.000 --> 00:15:46.000
+What you could perhaps take and do if I could inspire something for the afternoon session, something for everyone is learn, adopt the standards, ask questions, we have safe people embedded here and there.
+
+00:15:46.000 --> 00:15:52.000
+Break our contracts, we actually have two new on-chain products, the policy engine and save them after 7 years.
+
+00:15:52.000 --> 00:16:00.000
+And turn on our policies and save them and try to use it, break it, provide a speed back.
+
+00:16:00.000 --> 00:16:12.000
+One of the things that we're actively doing right now is we're looking for people who can run a sense of or run a validator to be actually part of save it and be active in the defense.
+
+00:16:12.000 --> 00:16:22.000
+So with that, I want to conclude by saying that the way to best move forward in this next cycle is go forward with forward defense and go to the ball.
+
+00:16:22.000 --> 00:16:29.000
+And if that's one thing, one key takeaway I can have from everybody is that this one sentence, go to the ball.
+
+00:16:30.000 --> 00:16:38.000
+Okay, we have time for a couple of questions.
+
+00:16:38.000 --> 00:16:41.000
+So yeah, we've got one at the back.
+
+00:16:50.000 --> 00:16:55.000
+Hi, so I have a question regarding the different layers that you've been showing.
+
+00:16:55.000 --> 00:17:00.000
+basically how are they separated from each other in the sense that
+
+00:17:00.000 --> 00:17:07.000
+Basically I have like two questions. Are they reusing the same tech stack?
+
+00:17:07.000 --> 00:17:18.000
+For example, if one layer is venerable to like an injection attack in a package, if it's like web-based or whatever, is this going to affect other layers of security?
+
+00:17:18.000 --> 00:17:27.000
+And the other question is more related to how the data is created and is it sanitized at some point?
+
+00:17:27.000 --> 00:17:45.000
+Because for example, if the data is given to the user but the underlying data, like the Google data that I'm signing, the actual thing is different but the same malicious data is given to all the layers of security, they might think it's valid.
+
+00:17:45.000 --> 00:17:49.000
+So basically, are they using different sources for this code data?
+
+00:17:49.000 --> 00:18:00.000
+I just want to know how they are separated somehow or not.
+
+00:18:00.000 --> 00:18:20.460
+So two questions. First one is the layers that you mentioned, how, yeah, so one of the things we, let's say, and I think everyone should, and I think a lot of teams already are, is that you have, you start with a threat model, right, like compromising one, what does that mean?
+
+00:18:20.460 --> 00:18:40.000
+You know, where do you have your single point of failure? But we are actively trying to do this, especially like, if one layer was compromised, can it still stop the transaction? And I would say we are advancing towards that direction very, very actively, but it really starts with that question.
+
+00:18:40.000 --> 00:19:00.000
+It's like, you know, every product and feature that we build is like, what can I compromise in these layers if that would eventually compromise a transaction itself? And I would say there's no like a silver bullet. It's a culture. It's a culture of asking that and just doing it.
+
+00:19:00.000 --> 00:19:05.280
+over and over again so we we are seeing this it is no single answer to kind of
+
+00:19:05.280 --> 00:19:10.140
+composite all the layers together but we are actually doing this though like and I
+
+00:19:10.140 --> 00:19:14.700
+think we're learning also from how other teams are doing it and what was your
+
+00:19:14.700 --> 00:19:24.840
+second question sir yeah so so the data on how the sentinels are creating the
+
+00:19:24.840 --> 00:19:29.220
+verdict right fine understand if I remember correctly right now we have
+
+00:19:29.220 --> 00:19:36.820
+everyone running the same and we want to we see a world where every sentinel can
+
+00:19:36.820 --> 00:19:41.280
+actually bring their ingredients to the market so we are creating these on chain
+
+00:19:41.280 --> 00:19:45.540
+security markets let's say that right so maybe there's one team that is
+
+00:19:45.540 --> 00:19:50.440
+specializing in just adverse poisoning detection for example and there's another
+
+00:19:50.440 --> 00:19:58.440
+team that is looking at the behavior of an analyst which is perhaps one of the most
+
+00:19:58.440 --> 00:20:00.000
+complex 1-2-x
+
+00:20:00.000 --> 00:20:06.240
+detect on-chain. You know, you go in from Malaysia and then two hours later from LA you are asking
+
+00:20:06.240 --> 00:20:11.360
+a policy change on your account that needs to get flagged, right? But getting that behavior also
+
+00:20:11.360 --> 00:20:19.040
+on-chain is quite difficult. But we, in the architecture of SafeNet, I believe the team
+
+00:20:19.040 --> 00:20:25.040
+has already accounted for this, which is bringing in oracles to kind of like connect these two worlds.
+
+00:20:25.040 --> 00:20:31.680
+But ultimately, we want to have independent checkers with their own rule engine. And my hope is that
+
+00:20:31.680 --> 00:20:38.080
+we see a world where you as a user can actually say, I want to get this, all my transactions run
+
+00:20:38.080 --> 00:20:43.760
+by this one sentinel or five sentinels or ten sentinels. And we want to create that marketplace
+
+00:20:43.760 --> 00:20:50.640
+to connect the security markets to the user transactions there. And so we're quite, quite
+
+00:20:50.640 --> 00:20:57.440
+early in the status. We have ADIUS, which is the main net for this. I would ask, we want people
+
+00:20:57.440 --> 00:21:00.000
+to participate, ask those questions, participate.
+
+00:21:00.000 --> 00:21:02.460
+in our governance forums as well.
+
+00:21:02.460 --> 00:21:05.000
+Definitely break in, and we want people to break in
+
+00:21:05.000 --> 00:21:08.020
+before we can actually use it at scale as well.
+
+00:21:08.020 --> 00:21:11.440
+But the goal is to kind of get this working at scale.
+
+00:21:13.360 --> 00:21:16.080
+- Thanks, we could maybe do one more question.
+
+00:21:28.500 --> 00:21:32.260
+- So what will the validator economics look like on,
+
+00:21:32.260 --> 00:21:37.180
+let's say a scale, let's say five or 10 years from now,
+
+00:21:37.180 --> 00:21:41.940
+how will this price, will save users,
+
+00:21:41.940 --> 00:21:45.060
+will that be included as part of their transaction fee,
+
+00:21:45.060 --> 00:21:47.940
+will there be like extra incentives or disincentives
+
+00:21:47.940 --> 00:21:52.060
+if you, after you fly a transaction you shouldn't have,
+
+00:21:52.060 --> 00:21:55.880
+or you fly something and others didn't.
+
+00:21:55.880 --> 00:21:57.000
+What does that look like?
+
+00:21:57.000 --> 00:22:00.000
+I'll give you a top line, but you're sitting right behind
+
+00:22:00.000 --> 00:22:05.820
+the two teams who are architecting the save net from the top line, the two members of our team.
+
+00:22:05.820 --> 00:22:12.920
+So the top line is that you need 3.5 million save tokens to participate.
+
+00:22:13.320 --> 00:22:18.420
+It's still permission right now before we can make it open and permissionless.
+
+00:22:18.520 --> 00:22:21.000
+We want to have high signal entrances at the beginning.
+
+00:22:22.220 --> 00:22:24.000
+In terms of transaction fees, yes.
+
+00:22:24.240 --> 00:22:29.380
+So in order to participate or get the value from save net,
+
+00:22:29.820 --> 00:22:37.520
+our go-to-market very early is that we pay 40 cents a transaction which gets split between the sentinence today.
+
+00:22:38.200 --> 00:22:44.400
+In the future, we want to see how we can create a share between validators, sentinence, the DAO,
+
+00:22:44.740 --> 00:22:47.920
+so that this entire system becomes self-sustaining.
+
+00:22:48.420 --> 00:22:52.160
+And we are exploring very different models to kind of get to that point.
+
+00:22:52.600 --> 00:22:56.800
+So in save wallet, the product side, we have two mechanisms.
+
+00:22:57.100 --> 00:23:00.000
+One is Hayden Watson, we always want to make it
+
+00:23:00.000 --> 00:23:12.000
+opt in on like by default. So you opt in and you pay part of the transaction fees. We see this as a more less invasive way rather, to kind of get the value from SafeNet.
+
+00:23:12.000 --> 00:23:24.000
+The second is there are teams who just want a invoice at the end of the day, like at the year end, have predictable costs and they just want it rolled up rather than incurred transaction by transaction.
+
+00:23:24.000 --> 00:23:35.000
+So we're exploring this. So that's what we're doing at SafeLabs as well. We're doing products that are bringing the convenience part towards the more secure features around self-custody.
+
+00:23:35.000 --> 00:23:41.000
+So by transaction and by transcription, we'll do it pretty quickly.

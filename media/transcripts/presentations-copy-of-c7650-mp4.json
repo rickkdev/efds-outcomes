@@ -1,0 +1,269 @@
+{
+  "source": {
+    "group": "presentations",
+    "id": "1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg",
+    "name": "Copy of C7650.MP4",
+    "bytes": 3020102647,
+    "url": "https://drive.google.com/file/d/1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 230.45805,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 60,
+      "segments": 5
+    },
+    {
+      "startSeconds": 60,
+      "endSeconds": 120,
+      "segments": 9
+    },
+    {
+      "startSeconds": 120,
+      "endSeconds": 180,
+      "segments": 24
+    },
+    {
+      "startSeconds": 180,
+      "endSeconds": 230.45805,
+      "segments": 8
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 2000,
+      "text": "."
+    },
+    {
+      "startMs": 30000,
+      "endMs": 49000,
+      "text": "Okay. Hey, everyone. My name is Jacob. I'm from the Block 18, and our table is the Security Developer Tooling."
+    },
+    {
+      "startMs": 49000,
+      "endMs": 56000,
+      "text": "Our topic today is going to be Know Your State. I wish I could see the slides, but it's distributed."
+    },
+    {
+      "startMs": 56000,
+      "endMs": 57380,
+      "text": "oh, we can, let's go."
+    },
+    {
+      "startMs": 58100,
+      "endMs": 60000,
+      "text": "Yeah, a live map of what"
+    },
+    {
+      "startMs": 60000,
+      "endMs": 65680,
+      "text": "you own, what you would depend on, and what you want to know that goes wrong before it"
+    },
+    {
+      "startMs": 65680,
+      "endMs": 73120,
+      "text": "does. So this is the team, a little picture. It's a must for a hackathon like this. And"
+    },
+    {
+      "startMs": 73120,
+      "endMs": 78760,
+      "text": "let's get into the problem. So teams lack a clear, up-to-date view of their on-chain"
+    },
+    {
+      "startMs": 78760,
+      "endMs": 86080,
+      "text": "of space. And so ideally, they don't find what's the risk of exposure until after the"
+    },
+    {
+      "startMs": 86080,
+      "endMs": 91440,
+      "text": "incident, right? For example, with CapCal, the team has actually traced the connected"
+    },
+    {
+      "startMs": 91440,
+      "endMs": 97920,
+      "text": "protocols, their dependencies, reactively after the incident. And the idea here is to be able"
+    },
+    {
+      "startMs": 97920,
+      "endMs": 103120,
+      "text": "to understand your on-chain state and their dependencies and the threats alongside that"
+    },
+    {
+      "startMs": 104080,
+      "endMs": 111920,
+      "text": "before something goes wrong. So what's the idea here? The goal is to start with a few known addresses."
+    },
+    {
+      "startMs": 112640,
+      "endMs": 120000,
+      "text": "Our team here has talked to many teams in space and sometimes they're aware of a few of the contracts that they have on-chain."
+    },
+    {
+      "startMs": 120000,
+      "endMs": 122940,
+      "text": "that they don't actually know their entire on-chain state."
+    },
+    {
+      "startMs": 122940,
+      "endMs": 126500,
+      "text": "So the goal here is to use AI orchestration,"
+    },
+    {
+      "startMs": 126500,
+      "endMs": 130960,
+      "text": "basically to feed through a few known addresses,"
+    },
+    {
+      "startMs": 130960,
+      "endMs": 132560,
+      "text": "use AI-driven discovery,"
+    },
+    {
+      "startMs": 132560,
+      "endMs": 134900,
+      "text": "and then map their entire on-chain state"
+    },
+    {
+      "startMs": 134900,
+      "endMs": 137860,
+      "text": "and from their direct model."
+    },
+    {
+      "startMs": 137860,
+      "endMs": 139640,
+      "text": "Two things here."
+    },
+    {
+      "startMs": 139640,
+      "endMs": 142760,
+      "text": "One, to be able to prevent and understand"
+    },
+    {
+      "startMs": 142760,
+      "endMs": 143860,
+      "text": "what can actually go wrong,"
+    },
+    {
+      "startMs": 143860,
+      "endMs": 145760,
+      "text": "and then two, to actually be able to respond"
+    },
+    {
+      "startMs": 145760,
+      "endMs": 147680,
+      "text": "when something does great."
+    },
+    {
+      "startMs": 147680,
+      "endMs": 149700,
+      "text": "I'll go through this since I know we're out of time,"
+    },
+    {
+      "startMs": 149700,
+      "endMs": 153200,
+      "text": "but basically how it works is start with a few addresses"
+    },
+    {
+      "startMs": 153200,
+      "endMs": 154860,
+      "text": "and end with a threat model."
+    },
+    {
+      "startMs": 154860,
+      "endMs": 158320,
+      "text": "So start with a few known contracts, tokens,"
+    },
+    {
+      "startMs": 158320,
+      "endMs": 161080,
+      "text": "treasuries, saves, maybe even your employer."
+    },
+    {
+      "startMs": 161080,
+      "endMs": 162700,
+      "text": "From there, you can actually go ahead"
+    },
+    {
+      "startMs": 162700,
+      "endMs": 164300,
+      "text": "and read the live-chain."
+    },
+    {
+      "startMs": 165440,
+      "endMs": 166500,
+      "text": "You know, read the live-chain."
+    },
+    {
+      "startMs": 166500,
+      "endMs": 169000,
+      "text": "Follow the deployers, factories, and any proxies"
+    },
+    {
+      "startMs": 169000,
+      "endMs": 172100,
+      "text": "to find contracts that nobody has listed."
+    },
+    {
+      "startMs": 172100,
+      "endMs": 175540,
+      "text": "From there, you can actually read the contracts or programs"
+    },
+    {
+      "startMs": 175540,
+      "endMs": 178540,
+      "text": "and understand exactly what it does on-chain,"
+    },
+    {
+      "startMs": 178540,
+      "endMs": 180000,
+      "text": "and cause a greater event."
+    },
+    {
+      "startMs": 180000,
+      "endMs": 185000,
+      "text": "and then actually understand their dependencies and then end up with a threat model."
+    },
+    {
+      "startMs": 185000,
+      "endMs": 190000,
+      "text": "And so yeah, basically the idea is your protocol is bigger than just your repo."
+    },
+    {
+      "startMs": 190000,
+      "endMs": 195000,
+      "text": "You need to understand everything that it relies on and who relies on you."
+    },
+    {
+      "startMs": 195000,
+      "endMs": 203000,
+      "text": "And then lastly you end with the second output being your threat model broken down by severity."
+    },
+    {
+      "startMs": 205000,
+      "endMs": 214000,
+      "text": "Yeah, and so the idea basically is you can now leverage AI and to be able to understand your own chain of state"
+    },
+    {
+      "startMs": 214000,
+      "endMs": 219000,
+      "text": "and know before, when an exploit does happen, are you impacted?"
+    },
+    {
+      "startMs": 219000,
+      "endMs": 223000,
+      "text": "Does that actually impact you, know your own chain of state and be able to lift up?"
+    },
+    {
+      "startMs": 223000,
+      "endMs": 225000,
+      "text": "Thanks everyone."
+    }
+  ]
+}

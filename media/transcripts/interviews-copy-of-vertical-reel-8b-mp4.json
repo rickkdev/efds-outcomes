@@ -1,0 +1,89 @@
+{
+  "source": {
+    "group": "interviews",
+    "id": "1PqfWc05tKmS09XnNVQ9_SiUE_66bplPz",
+    "name": "Copy of Vertical reel 8B.mp4",
+    "bytes": 615444134,
+    "url": "https://drive.google.com/file/d/1PqfWc05tKmS09XnNVQ9_SiUE_66bplPz/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 80.480363,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 80.480363,
+      "segments": 13
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 6500,
+      "text": "Okay, you said that the OPSEC table was one of the last to fill, but any other like meta"
+    },
+    {
+      "startMs": 6500,
+      "endMs": 13120,
+      "text": "observations of the Ethereum forward security? Everybody knows that this is worth working on,"
+    },
+    {
+      "startMs": 13220,
+      "endMs": 18100,
+      "text": "like everybody is committed to contribute their best because they know that, hey, everything is"
+    },
+    {
+      "startMs": 18100,
+      "endMs": 24680,
+      "text": "downstream of security. My joke today, my opening joke was, I want to put an ERC to rename crops"
+    },
+    {
+      "startMs": 24680,
+      "endMs": 32960,
+      "text": "to scrop because S is in the front, front load security because, you know, censorship resistant,"
+    },
+    {
+      "startMs": 33100,
+      "endMs": 38520,
+      "text": "open source, private is all nice. But security has got to come from it. But if it's not secure,"
+    },
+    {
+      "startMs": 38940,
+      "endMs": 44300,
+      "text": "everything is downstream of security and everybody is committed to kind of working on this and"
+    },
+    {
+      "startMs": 44300,
+      "endMs": 50140,
+      "text": "building this together because, yeah, we better, like the threats that are coming to our industry"
+    },
+    {
+      "startMs": 50140,
+      "endMs": 56920,
+      "text": "and to beyond our industry, like to Web2, like with AI, it's really sophisticated and there's high"
+    },
+    {
+      "startMs": 56920,
+      "endMs": 63620,
+      "text": "leverage available for people to attack with very low resources. You know, you with an obliterated"
+    },
+    {
+      "startMs": 63620,
+      "endMs": 68740,
+      "text": "model and a little bit of Mac minis can stitch up very sophisticated attacks. That's crazy. And we"
+    },
+    {
+      "startMs": 68740,
+      "endMs": 74880,
+      "text": "need to make sure that we have all our best minds working on this. We hosted a CTF at DevCon and the"
+    },
+    {
+      "startMs": 74880,
+      "endMs": 80260,
+      "text": "winner was using his phone. Winner and third place was using their phone, kind of CTF. Imagine that. Yeah."
+    }
+  ]
+}

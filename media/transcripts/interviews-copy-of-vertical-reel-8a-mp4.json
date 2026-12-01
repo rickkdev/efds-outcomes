@@ -1,0 +1,64 @@
+{
+  "source": {
+    "group": "interviews",
+    "id": "1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6",
+    "name": "Copy of Vertical reel 8A.mp4",
+    "bytes": 361310428,
+    "url": "https://drive.google.com/file/d/1_6lUVVLycpSpIMt6c2G88UZcDh-zC1c6/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 47.206168,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 47.206168,
+      "segments": 8
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 4880,
+      "text": "GM, I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit. I'm here with Ani from"
+    },
+    {
+      "startMs": 4880,
+      "endMs": 11460,
+      "text": "SAFE. Hot takes on the whole security summit. What do you got? So many hot takes today. Well,"
+    },
+    {
+      "startMs": 11560,
+      "endMs": 18840,
+      "text": "one obvious hot. Yeah, it's really hot in Bombay. Obviously, one hot take was that, hey, when we"
+    },
+    {
+      "startMs": 18840,
+      "endMs": 24920,
+      "text": "were organizing these roundtables, we saw, you know, all the roundtables fill out, except the"
+    },
+    {
+      "startMs": 24920,
+      "endMs": 31380,
+      "text": "last one to fill out was the OPSEC tables. And hey, like, we can't have that. The problems"
+    },
+    {
+      "startMs": 31380,
+      "endMs": 36160,
+      "text": "we're facing are, of course, there are, you know, threats coming from AI and all that. So many of"
+    },
+    {
+      "startMs": 36160,
+      "endMs": 40860,
+      "text": "them are not cryptography breaking, right? Even though that is a real threat, we should work on"
+    },
+    {
+      "startMs": 40860,
+      "endMs": 47180,
+      "text": "that. But hey, let's sort out our OPSEC. It's, yeah, it's more important than we all."
+    }
+  ]
+}

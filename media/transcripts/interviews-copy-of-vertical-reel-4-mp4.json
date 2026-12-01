@@ -1,0 +1,124 @@
+{
+  "source": {
+    "group": "interviews",
+    "id": "1PDQmE-dL8FTXp4u80vUplFbRvLSCbenk",
+    "name": "Copy of Vertical reel 4.mp4",
+    "bytes": 596174309,
+    "url": "https://drive.google.com/file/d/1PDQmE-dL8FTXp4u80vUplFbRvLSCbenk/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 78.181587,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 78.181587,
+      "segments": 20
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 3000,
+      "text": "What's up? I'm Austin Griffith. We're here at the Ethereum Forward Defense Summit."
+    },
+    {
+      "startMs": 3160,
+      "endMs": 6300,
+      "text": "I got Jacob from Blockade. So what are you guys discovering inside here?"
+    },
+    {
+      "startMs": 6400,
+      "endMs": 8420,
+      "text": "What table were you sitting at? What did you guys come up with?"
+    },
+    {
+      "startMs": 8540,
+      "endMs": 10640,
+      "text": "We're at the Security Developer Tooling."
+    },
+    {
+      "startMs": 11080,
+      "endMs": 18580,
+      "text": "We're having some pretty good discussions about how we can use AI to keep organizations safer"
+    },
+    {
+      "startMs": 18580,
+      "endMs": 22920,
+      "text": "by understanding their on-chain estate. And so far, some good talks."
+    },
+    {
+      "startMs": 23140,
+      "endMs": 27240,
+      "text": "Awesome. And hot takes on security, AI, anything open-ended?"
+    },
+    {
+      "startMs": 27240,
+      "endMs": 31760,
+      "text": "Yeah, I would say my hot take is security by obfuscation is back."
+    },
+    {
+      "startMs": 32040,
+      "endMs": 32440,
+      "text": "It's dead."
+    },
+    {
+      "startMs": 32900,
+      "endMs": 38440,
+      "text": "You know, I think nowadays everything is open source, and we appreciated that because you were able to find vulnerabilities."
+    },
+    {
+      "startMs": 39060,
+      "endMs": 44040,
+      "text": "However, nowadays with AI constantly scanning open source repos, it's a little bit scary."
+    },
+    {
+      "startMs": 44240,
+      "endMs": 47120,
+      "text": "So maybe Ledger being closed source isn't the worst thing anymore."
+    },
+    {
+      "startMs": 47620,
+      "endMs": 50500,
+      "text": "Wow. Okay. Wow. There's a good hot take. Okay."
+    },
+    {
+      "startMs": 50940,
+      "endMs": 55060,
+      "text": "And Blockade, basically, you're scanning things and giving people warnings."
+    },
+    {
+      "startMs": 55420,
+      "endMs": 60140,
+      "text": "How much of that is AI and how much of that is, like, deterministic systems versus non-deterministic?"
+    },
+    {
+      "startMs": 60400,
+      "endMs": 61380,
+      "text": "Like, what does that even look like?"
+    },
+    {
+      "startMs": 61400,
+      "endMs": 66020,
+      "text": "Yeah, I mean, in production, it's very much rule-based and then, of course, more traditional machine learning."
+    },
+    {
+      "startMs": 66660,
+      "endMs": 70440,
+      "text": "However, agents are incredibly powerful at reading on-chain."
+    },
+    {
+      "startMs": 70620,
+      "endMs": 77920,
+      "text": "And so I think there's many, many more security infrastructure to come built off agents."
+    },
+    {
+      "startMs": 77920,
+      "endMs": 78160,
+      "text": "Yeah."
+    }
+  ]
+}

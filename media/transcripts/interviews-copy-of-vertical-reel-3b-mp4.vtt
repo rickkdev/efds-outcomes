@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.400
+Hopefully we'll see something, a better rollout of frame transactions than we had of 7.702.
+
+00:00:06.400 --> 00:00:10.400
+Basically, the number one use for 7.702 is sweeper contracts.
+
+00:00:10.400 --> 00:00:12.400
+Yeah, it's sweep contracts, unfortunately.
+
+00:00:12.400 --> 00:00:14.880
+And I also don't think that frame transactions actually solve this either,
+
+00:00:14.880 --> 00:00:17.360
+because I have the same problem of being transaction-based.
+
+00:00:17.360 --> 00:00:19.040
+So transactions, yes, can have assertions,
+
+00:00:19.040 --> 00:00:23.280
+but there's no verification at the account level of having policies at that level yet.
+
+00:00:23.280 --> 00:00:25.040
+So I think we need frame transactions,
+
+00:00:25.040 --> 00:00:29.360
+but also still more to get account-level spending policies actually implemented on EOS.

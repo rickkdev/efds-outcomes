@@ -1,0 +1,12 @@
+[00:00:00.000 --> 00:00:06.540] With AI, security, Web3, any hot takes across the board, do you have any hot takes?
+[00:00:07.240 --> 00:00:16.660] So AI is obviously everyone is talking about it. It amplifies the threat. It makes attacks faster.
+[00:00:17.300 --> 00:00:22.100] So the speed and scale is something that we have not seen earlier. So that's only going to get
+[00:00:22.100 --> 00:00:27.400] worse, I think, from a security perspective. But a lot of, at least from an OPSEC perspective,
+[00:00:27.400 --> 00:00:32.960] it is still that human factor. It's still that device security. It is still that, you know,
+[00:00:33.000 --> 00:00:39.300] the processes that we know, but we do not follow, right? So somebody needs to take a serious look.
+[00:00:39.900 --> 00:00:46.820] There needs to be transparency, right? On-chain, we have the contracts. We use Sourcify. We use
+[00:00:46.820 --> 00:00:51.260] the blockchain explorers. We know that, hey, I mean, even there, there are issues that people think
+[00:00:51.260 --> 00:00:56.700] it's just a smart contract audit, but there's a lot more. But with OPSEC, as a user, there is no way
+[00:00:56.700 --> 00:01:02.420] that, I mean, there's no way that I can know that a particular team or a project has had good OPSEC.
+[00:01:02.800 --> 00:01:08.060] So tighten up your OPSEC from the top down. Make sure everybody within your organization has
+[00:01:08.060 --> 00:01:11.000] tight OPSEC. Make sure it's transparent. Make sure they can communicate.

@@ -1,0 +1,212 @@
+[00:00:00.000 --> 00:00:11.000] So, let's talk about a pretty unusual thing, though very important these days, about an audit that narrates, or how we approach Evergreen Security United.
+[00:00:12.000 --> 00:00:24.000] And we need to start with the following. I think we all agree that we all do audits for whatever we deploy on-chain, sometimes even for things we do off-chain.
+[00:00:25.000 --> 00:00:29.000] But the problem is, we all do it wrong. And let me explain why.
+[00:00:30.000 --> 00:00:40.000] So, this is the typical place of the audit within a vast development flow. It's at the very end. Right before release.
+[00:00:41.000 --> 00:00:51.000] Almost exclusively for the on-chain market. The reason is simple. Audit is expensive, and you cannot run multiple audits without running out of money, right?
+[00:00:53.000 --> 00:01:00.000] So, that was the approach that helped through for basically my whole crypto career, and way before I joined crypto.
+[00:01:00.000 --> 00:01:19.640] But this approach has a flaw. And it's not just that you have re-audit at the very end. It's that you usually extend timelines, because after the audit you usually need to fix stuff that has been discovered, then you need to re-audit, and then this process might repeat for quite a few times.
+[00:01:19.640 --> 00:01:37.720] And believe me, I saw audits that have worked through this cycle for big projects, for big products, multiples of times. And by the way, off-chain parts, UIs, interfaces, and stuff like that are still untouched.
+[00:01:37.720 --> 00:02:00.000] But what if, instead of doing this old-school approach, we accept the fact that we are living in a new reality, and we transition to an audit that does not begin at the beginning of the current feature or current release development, which doesn't end at the release.
+[00:02:00.000 --> 00:02:06.100] which lasts all over, all over, for all development, for all releases.
+[00:02:07.120 --> 00:02:13.280] And it is extended to the parts that we're usually never covered with audits.
+[00:02:13.460 --> 00:02:17.460] They might have been covered with bounties or something like that, but not with audits.
+[00:02:18.060 --> 00:02:20.340] Okay, so how do we achieve that?
+[00:02:20.560 --> 00:02:26.100] Good news is that frontier models these days, especially over the last year,
+[00:02:26.540 --> 00:02:31.940] became so powerful that you basically don't need to do much.
+[00:02:34.480 --> 00:02:37.040] And they will do most of the habit.
+[00:02:37.620 --> 00:02:42.200] So the main question now is, do we even need to do something?
+[00:02:43.020 --> 00:02:50.760] Maybe the approach to evergreen security is opening up your LLL or your agent of choice,
+[00:02:51.500 --> 00:02:56.800] typing in something like that, clicking enter, and hoping for the results.
+[00:02:57.440 --> 00:03:00.000] Well, unfortunately, it wouldn't.
+[00:03:00.000 --> 00:03:05.900] not work like that. But I have to admit that even by doing that at the Frontier model,
+[00:03:05.900 --> 00:03:11.860] you will already get a pretty good result. But still not enough. We can easily go a few
+[00:03:11.860 --> 00:03:19.900] steps ahead of that. So, introducing LIDO Lens, the LIDO's approach to evergreen security.
+[00:03:20.460 --> 00:03:26.340] And to understand what Lens is, how it works, and how we tackle the things above just asking
+[00:03:26.340 --> 00:03:33.580] to make no mistakes and buy no bugs, we start with a core idea of this approach. And the
+[00:03:33.580 --> 00:03:39.800] core idea is basically a three-step thing. So, first of all, you need your agents to create
+[00:03:39.800 --> 00:03:46.600] a dossier about the project. And not just about the project itself, but about its surroundings,
+[00:03:47.020 --> 00:03:53.120] integrations, over and over and over again. So, you feed the majority of the information
+[00:03:53.120 --> 00:04:00.000] or all of the information that you have. And that specifically tasks agents to organize this
+[00:04:00.000 --> 00:04:05.840] data into a reliable database and this is a typical approach because i believe most of you
+[00:04:05.840 --> 00:04:12.080] do it for your repos right you have this knowledge base that makes it easier for agents to interact
+[00:04:12.080 --> 00:04:19.600] okay so the first step 3g obvious the second one is a little bit more nuanced and we will talk
+[00:04:19.600 --> 00:04:27.280] about it in a second how to utilize this this knowledge base to achieve sustainable and
+[00:04:27.280 --> 00:04:34.000] predictable results and the final thing that we need to wrap it up all into some readable actionable
+[00:04:34.000 --> 00:04:40.800] report okay let's have a close look at these steps so first of all again with us here i would not stop
+[00:04:40.800 --> 00:04:46.000] here for long it's pretty simple it's just a knowledge base regarding your project and refer
+[00:04:46.000 --> 00:04:51.120] to regarding all of the side projects of the connections and integrations and stuff like that
+[00:04:51.120 --> 00:04:54.000] again if you do this job every day nothing to cover here
+[00:04:55.680 --> 00:05:00.000] though the second thing is more interesting imagine you already have this knowledge that
+[00:05:00.000 --> 00:05:06.040] base. And we go back to this, do the audit make no mistakes? Well, in this list tab,
+[00:05:06.200 --> 00:05:10.760] the result will be better because you have the structured knowledge base that agent can
+[00:05:10.760 --> 00:05:16.160] already use. However, the depth and the coverage of the result will be pretty unpredictable.
+[00:05:16.420 --> 00:05:21.860] So it might go like that, or like that, or whatever other result. But what we really
+[00:05:21.860 --> 00:05:29.720] want is we want something like that. And to achieve that, we select special agents like
+[00:05:29.720 --> 00:05:36.620] distinct agents, and we task them with a very limited scope to start from a very limited
+[00:05:36.620 --> 00:05:44.620] point, so that during one iteration or during one session of agent research, it can reach
+[00:05:44.620 --> 00:05:50.760] deep enough within the specified area, so that there will be as few blind spots as possible.
+[00:05:50.900 --> 00:05:56.000] And then you repeat the process. For sure, most of your agents might reach out to the same
+[00:05:56.000 --> 00:06:00.000] or to take final points or findings from different startups.
+[00:06:00.000 --> 00:06:07.000] And this is not a problem, we will figure it out at the last step, which is figuring out how to make a report.
+[00:06:07.000 --> 00:06:15.000] And here, again, imagine we did two previous steps, so we have this here, and we have results of this focused area research.
+[00:06:15.000 --> 00:06:24.000] Now the task is, how do we form a report out of that, so that we first of all not end up with something like this, just two findings.
+[00:06:24.000 --> 00:06:33.000] 100% confirmed with three proofs of concept and stuff like that, but the problem is that we are missing a lot of other things that might have been important,
+[00:06:33.000 --> 00:06:37.000] but we kicked them out because we were afraid of the noise.
+[00:06:37.000 --> 00:06:45.000] The opposite side of the spectrum is, well, let's take a look at everything that at least distantly resembles something real.
+[00:06:45.000 --> 00:06:53.000] And then we end up with a pile of nonsense, while the real findings are somewhere in between these two approaches.
+[00:06:53.000 --> 00:07:00.000] And the key to achieve this point is to add this missing point.
+[00:07:00.000 --> 00:07:04.240] part that is missing in the agents, which is human intuition and human input.
+[00:07:04.240 --> 00:07:09.920] So to do that, our first few runs might indeed produce a lot of findings.
+[00:07:09.920 --> 00:07:16.180] So we start with this excessive findings thing, but then we do a human-guided triage.
+[00:07:16.180 --> 00:07:21.900] We assign severities, we assign sequences, we're saying this should definitely be fixed,
+[00:07:21.900 --> 00:07:22.900] keep track of it.
+[00:07:22.900 --> 00:07:29.240] This, well, it's an absolute nonsense, throw it away and go to this category, and this
+[00:07:29.240 --> 00:07:33.960] is an accepted risk, okay, we do know that this is a real finding, but please stop showing
+[00:07:33.960 --> 00:07:38.380] it like every five minutes or in a hundred thousand different forms.
+[00:07:38.380 --> 00:07:44.080] Okay, so that was the description of the core idea, like core principles, and as you can
+[00:07:44.080 --> 00:07:49.700] see, each and every one of you can easily, easily implement these principles just by asking
+[00:07:49.700 --> 00:07:52.200] your agents to build something like that.
+[00:07:52.200 --> 00:07:53.200] Cool.
+[00:07:53.200 --> 00:07:58.480] Now let's take a look at the actual engine and how we implement these principles in practice
+[00:07:58.480 --> 00:08:00.000] and what our mother
+[00:08:00.000 --> 00:08:20.880] other traits that you might be interested in. And here, the key idea that we're going to be utilizing is that context matters. If we take these first principles, these basic ideas, straight as I explain that, it will work for, I don't know, a small product, maybe a small DeFi application.
+[00:08:20.880 --> 00:08:37.560] But as soon as you move to the scale of LIDA or Aave or any other major DeFi application, you will never fit all that you need, like all of the context about the project integration and stuff. And that's into context window of even the most advanced model.
+[00:08:37.560 --> 00:09:00.000] So, the idea is that we're going to be filling in this context in a dynamic way. But what's going to be in this context? Well, first of all, remember we talked about triaging, about giving LLMs this additional input about what matters, what not, and what's absolute doctrine. So, we will keep that. And we will keep findings even further, because
+[00:09:00.000 --> 00:09:05.440] on each and every iteration we will recheck things that were discovered before we will even
+[00:09:05.440 --> 00:09:11.360] give another look to the things that were previously acknowledged but now got some additional
+[00:09:11.360 --> 00:09:17.360] information so the findings will leave with the project and even in between branches so that it
+[00:09:17.360 --> 00:09:25.760] will add this preciseness to the output of the results next for sure we will precisely collect
+[00:09:25.760 --> 00:09:32.560] this dossier thing by putting basically everything that you everything that we have the more you give the
+[00:09:32.560 --> 00:09:38.960] more you have the better just do not forget to ask them to ask your large language model to make it
+[00:09:38.960 --> 00:09:46.080] neat to arrange it in folders and compress so that it's useful but again the more information you have
+[00:09:46.080 --> 00:09:51.280] the more input you have especially sources that are not obvious like for example for lida it was very
+[00:09:51.280 --> 00:10:00.000] useful to run this uh ai audits with the inputs from the research form so this is definitely not the thing where you
+[00:10:00.000 --> 00:10:05.440] are looking day by day. As an auditor, you usually look at what specification has been
+[00:10:05.440 --> 00:10:10.560] provided by the customer, okay, what's specified in the documentation, what are the comments
+[00:10:10.560 --> 00:10:15.500] to the code. But there is more to it. There are governance proposals, there are research
+[00:10:15.500 --> 00:10:21.120] proposals, there are even tweets by contributors that might matter here. So all of this context
+[00:10:21.120 --> 00:10:28.420] might actually be added to make your audit better. Now, we do need to build a map. And
+[00:10:28.420 --> 00:10:34.260] as you can see on this map, out of all of the things that we initially put as the context,
+[00:10:34.260 --> 00:10:39.540] not everything matters. So for example, in this example, for Stomps, code swap integration
+[00:10:39.540 --> 00:10:44.340] does not matter. It's not involved. However, it's very important for the other parts of the
+[00:10:44.340 --> 00:10:51.340] world. Same goes for Chainlink. While, like, agent for governance and STD as the token itself
+[00:10:51.340 --> 00:10:56.840] is really important. So we keep that within a context, we get rid of the others. And as
+[00:10:56.840 --> 00:11:00.000] And as you can see, our context window, by the way,
+[00:11:00.000 --> 00:11:29.980] more and more full, but we are not done yet. The next thing that we are looking at, and this is also important, we are not just looking at the production branch or the next 3Ds getting prepared. No. Because running this AI audit is that cheap, we can do it on every branch or like multiple branches at a time to get our input as fast as possible before it goes to bug-bought, before it goes anywhere, like it might be just you as a developer.
+[00:11:30.000 --> 00:11:59.980] And your tool. Okay, so we put that into context window as well. And finally, I know that now large language models are insanely good at using each and every tool, escaping from the environment, blah, blah, blah, blah, blah. However, if you already have a tool set ready, why not to let the model know about which tool set you have, and again, save a bit of tokens and make it a little bit more precise and avoid these weird inventions where, I don't know, to copy file you need a file.
+[00:12:00.000 --> 00:12:15.000] And as we reach the point where we can no longer put stuff into context, like even the stuff needed, we can go one step ahead.
+[00:12:15.000 --> 00:12:22.000] And as agents, okay, that was the initial context, that was the things that we thought mattered.
+[00:12:22.000 --> 00:12:31.000] But now, within the focus areas that you are working, repeat the exercise and keep only stuff that matters at this exact iteration.
+[00:12:31.000 --> 00:12:42.000] And that will help you to, again, have enough space within a context window while maintaining the deepest possible depth of the research.
+[00:12:42.000 --> 00:12:46.000] And for sure, there should always be a next task.
+[00:12:46.000 --> 00:12:57.000] So this process runs in iterations, because the more iterations you do, like on each and every iteration, on each and every launch of this focused research, you gather new information.
+[00:12:57.000 --> 00:13:00.000] And this information serves as an input for the network.
+[00:13:00.000 --> 00:13:06.460] next iteration and so on and so forth. And as we observed ourselves, like the first rounds
+[00:13:06.460 --> 00:13:12.820] of Lens were exciting, not good enough, it was exciting. We've got like a bunch of interesting
+[00:13:12.820 --> 00:13:19.000] findings. But the more it has been evolving, the more data it has been producing, the more
+[00:13:19.000 --> 00:13:24.980] precise it became, the more mature it became. And reading findings from Lens at the beginning
+[00:13:24.980 --> 00:13:29.920] was exciting, but it was like, oh, this is wrong. But okay, you got the idea right, but it's
+[00:13:29.920 --> 00:13:35.100] terrible to read. Now it's like reading a top tier report from the auditors, which is well
+[00:13:35.100 --> 00:13:41.840] framed, well explained, and goes well, well deep with, again, reasoning why it's an issue
+[00:13:41.840 --> 00:13:48.240] and how it can be fixed. Now, what can be the trigger for you to rerun the audit? Imagine
+[00:13:48.240 --> 00:13:54.160] that, okay, the project is, I don't know, eloquent, your agents are satisfied with all of the focus
+[00:13:54.160 --> 00:14:00.000] areas that have been discovered and recovered. Well, the two main triggers here.
+[00:14:00.000 --> 00:14:06.920] is either changes to your code, so you merge an important PR, well, okay, your agents can
+[00:14:06.920 --> 00:14:11.760] wake up with that, they can scan the GIF, they can determine again which focus area should
+[00:14:11.760 --> 00:14:18.480] be reinvestigated and reach your findings. And the other cool thing, and this is what
+[00:14:18.480 --> 00:14:22.920] we are using frequently, is whenever someone boasts, oh, that's a brand new model going
+[00:14:22.920 --> 00:14:28.600] out there, super cool, it can, I don't know, find who was your grand granddad just by looking
+[00:14:28.600 --> 00:14:34.660] with your face, then you attach this thing to your harness, and you do that. And again,
+[00:14:34.940 --> 00:14:39.500] the great thing that I like here is that all of these approaches, they are applicable to
+[00:14:39.500 --> 00:14:45.180] any tier model. The differences are minimal, like the way how you interact, and that would
+[00:14:45.180 --> 00:14:51.800] be very noticeable. The principles work, no matter if it's open AI, anthropic, deep sea,
+[00:14:51.980 --> 00:14:57.080] whatever, you can use it out there. Moving up next, and we are, by the way, reaching the
+[00:14:57.200 --> 00:15:00.000] I don't point so bear with me.
+[00:15:00.000 --> 00:15:26.000] And this one I like, this one I really like. So we determined the scope of focus areas. Like, as human, when the plan is determined, you follow the plan, you reach the end of the plan, you set aside. You greet yourself like, what a bad, I reached the whole plan. But for LLM, LLM never gets time. So it will be a waste not to make it work, especially if your subscription is time-based rather than explicitly token-based.
+[00:15:26.000 --> 00:15:51.000] So why not to make your agent ask more questions? Why not to make your agent hesitate about whether you did enough? And again, the more input you have, the more findings, the more reports or like what bounty reports you have to the contacts, the more reasons your agent has to start hesitating about this or that, to start asking this or that question and reinvestigating it.
+[00:15:51.000 --> 00:16:00.000] So even when the basic coverage is done, tell your agent to look for another question that he, being an auditor, would want to ask you.
+[00:16:00.000 --> 00:16:07.000] or something like that. And it will enrich your research even further and will make your AI report even better.
+[00:16:07.000 --> 00:16:13.000] So, enough with the principles. I'm already tired of myself.
+[00:16:13.000 --> 00:16:19.000] Now let's talk two examples of what Lance actually taught without a single point of human intervention.
+[00:16:19.000 --> 00:16:27.000] So right now Lance is running in a fully automated mode and the only thing Sergey does is update the subscription to a brand new model when it goes up.
+[00:16:27.000 --> 00:16:34.000] No, I mean, for you. So the first thing is the Gloss Builder onboarding issue.
+[00:16:34.000 --> 00:16:41.000] As you all know, Web3DM hardcore was about to get a hoodie and payment and it got delayed because of a different reason, not because of that.
+[00:16:41.000 --> 00:16:46.000] But luckily, because of the delay, we were able to convince four developers to fix that.
+[00:16:46.000 --> 00:16:53.000] And the issue is, on one hand, very simple. On the other hand, you would never think about it, like, out of nowhere.
+[00:16:53.000 --> 00:17:00.000] So when you deposit, when you make a deposit to a validator, only the first deposit is fully checked, the rest are just considered.
+[00:17:00.000 --> 00:17:14.000] But the invariant here is that no matter whether your deposit is the first in the line or the second or whatever, there should be a validator eventually on the consensus layer.
+[00:17:14.000 --> 00:17:26.000] Like even if someone attacked you and created a validator before you with different parameters, this validator would still have the same public key so you can rely on the fact that eventually some validator with this public key would appear.
+[00:17:26.000 --> 00:17:44.000] But when they did this one-time thing for onboarding builders through the validator queue, they did it the way that if your validator deposit is front-run by a builder deposit, then your validator deposit will be credited to a builder and validator would never appear.
+[00:17:44.000 --> 00:18:00.000] So this is very great stuff. This is an obvious thing that we were able to discover only via LANs and we were very much criticised by core developers that "hey, we have so many devlets, why you discovered it that late?"
+[00:18:00.000 --> 00:18:17.520] discovered that. And all things still ends. The other thing I like even more, because it shows why the context around the protocol also matters, and why it matters that you do these runs, not once, not twice, but on a constant basis.
+[00:18:17.520 --> 00:18:36.000] So, the problem is relatively simple, but it's a very, very good example to show you. So, the LIDO governance, cross-chain governance, on its own, has zero issues. It has been audited, the code is perfectly fine, it has been deployed like two or three years ago. No issues whatsoever.
+[00:18:36.000 --> 00:19:00.000] And you would never touch that. Like, in a normal situation, it would sit there and you would be confident that everything is fine. But the external dependency on the interviewing side had changed, and Lance caught this thing on the code that has been audited and still has no issues, like, for three years. But because external dependency changed, AI was able to caught that. Again, with the traditional audit flow, you will never know.
+[00:19:00.000 --> 00:19:04.420] go to this topic because why would you? And there's only luck that you can hope for to
+[00:19:04.420 --> 00:19:11.980] find such a thing. So these were two coolest examples and I will stop here. Finally, why
+[00:19:11.980 --> 00:19:18.120] should you, all of you, for your product or project and whatever, build your own solution?
+[00:19:18.500 --> 00:19:23.240] Why aren't we just saying, oh, we are open sourcing LAMs, just go take it, it's available
+[00:19:23.240 --> 00:19:29.800] for everyone. Well, because it will be useless. The thing that matters lives right here.
+[00:19:30.480 --> 00:19:37.260] It's in your brain. Because you are the person who knows your project best. You know the weak
+[00:19:37.260 --> 00:19:42.280] spots. You know the context around it. You know the scope. You know what matters, what
+[00:19:42.280 --> 00:19:48.280] don't. You know the previous history. And all of the stuff that I explained is actually easier
+[00:19:48.280 --> 00:19:54.980] to code with Asia than for me, than it was for me to describe. You can just take my slides
+[00:19:54.980 --> 00:20:00.000] for the recording of this video. Feed it to your large language model. And within each
+[00:20:00.000 --> 00:20:07.160] you can build your own system and the key component here will be not the system itself, the system is cell phone.
+[00:20:07.160 --> 00:20:12.660] The key component will be the information and the input that you will give to this system.
+[00:20:12.660 --> 00:20:17.880] And with that in place, your system will be run, it will not cost you much, trust me,
+[00:20:17.880 --> 00:20:23.140] you can run it under like $200 subscription easily if it's not a tremendously large project.
+[00:20:23.140 --> 00:20:26.780] But the output that you get out of it is priceless.
+[00:20:27.780 --> 00:20:37.100] So, find things yourself, find it early, before Bounty report, before they explore it.
+[00:20:37.100 --> 00:20:41.980] Go and build your own audit that never ends. Thank you.
+[00:20:49.900 --> 00:20:53.340] Do we have any questions for those people?
+[00:20:53.340 --> 00:20:55.560] I was not expecting that.
+[00:20:56.120 --> 00:20:56.740] Ah, okay.
+[00:20:56.940 --> 00:20:57.160] Okay.
+[00:20:59.560 --> 00:21:00.000] Okay.
+[00:21:00.000 --> 00:21:02.000] Ok, hand.
+[00:21:03.000 --> 00:21:05.000] They all came over at the same time.
+[00:21:08.000 --> 00:21:26.000] I'm curious about, you mentioned that one of the filters in this huge noise of detections was the human filtering reaction, right?
+[00:21:26.000 --> 00:21:33.000] And that is, in some of my experience, sometimes it is kind of the mighty terror for that.
+[00:21:33.000 --> 00:21:48.000] Because it's this assumption that a human will be able to decide unilaterally that, or by a group which creates this infinite loop of conversations and reality etc.
+[00:21:48.000 --> 00:21:52.000] This is not really ever going to happen.
+[00:21:52.000 --> 00:22:00.000] Or this doesn't apply to us because we are on change or not of change or whatever, or the other way.
+[00:22:00.000 --> 00:22:19.000] I usually go to this really old policy or this really old method of adding policy as code on CICP pipelines to sort of complement that triage and not just simply say decide yourself as a human, right?
+[00:22:19.000 --> 00:22:26.000] This is my recommendation as a system to avoid dynamics. What was your experience around that?
+[00:22:26.000 --> 00:22:29.000] Yeah, that's a very good question. Thank you very much.
+[00:22:30.000 --> 00:22:39.000] So the approach itself, like the basic one, where you simply say that, okay, this one is acknowledged, might indeed be too reckless.
+[00:22:39.000 --> 00:22:46.000] That this finding might stay acknowledged forever, no one will ever revisit that, and it might hide some issues.
+[00:22:46.000 --> 00:22:55.000] That's one side of the thing. The other side is, again, not trusting human at all, or like asking for a second opinion, like who would you ask for a second opinion?
+[00:22:55.000 --> 00:23:00.000] The best case scenario, you can ask a second human for a second human.
+[00:23:00.000 --> 00:23:14.400] How we maintain balance here is the thing that we mentioned that all of the findings, even those marked as acknowledged, are frequently revisited, basically on every route that at least very touches this finding.
+[00:23:14.400 --> 00:23:30.100] And as soon as the agent sees that, okay, we have this finding, and this finding has been acknowledged, now we stumbled upon a thing that looks similar, but has additional details, or some assumption has been changed.
+[00:23:30.100 --> 00:23:39.800] So if something is like not apples to apples with this finding, it will be a new finding, or like this one will be updated, and it will pop up again for re-triage.
+[00:23:39.800 --> 00:23:48.300] I admit that it might not be the best solution here, and the best solution is again to build a very robust triage system.
+[00:23:48.300 --> 00:24:00.000] I'm not quite sure if there is a tool available for that, I mean you can choose whatever you want, but our approach here is to pop this findings back up as soon as our
+[00:24:00.000 --> 00:24:07.840] agent is not sure that the previous resolution was right or is still actual and by doing that
+[00:24:09.440 --> 00:24:14.960] again i will say that maybe some very very low severity findings were marked as acknowledged
+[00:24:14.960 --> 00:24:20.080] that reported as bug bounty that might have been like two or three over the last half year
+[00:24:20.080 --> 00:24:24.480] so there is a problem with that and you should be careful about that about who triages that
+[00:24:25.040 --> 00:24:29.280] but at the same time there has been many findings that were initially marked as
+[00:24:29.280 --> 00:24:34.320] acknowledged but after an update after additional run with additional information
+[00:24:34.320 --> 00:24:38.800] this time is popped up again and we reassess them and we fix them
+[00:24:41.280 --> 00:24:46.880] great thank you uh we have time for one more question uh and then we can forward
+[00:24:46.880 --> 00:24:51.760] them to the dema after the keynote setup so uh who is first
+[00:24:54.320 --> 00:25:00.000] okay i will go to you because you've got the the nice event swag
+[00:25:00.000 --> 00:25:29.980] so I have to say that was a pretty incredible presentation I'm left wondering for teams that are on the building side other than the security side how do you make sense of the volume of the findings right because I think that agents are really good at spitting out a lot of things and then you need to have a validation pipeline and maybe a group of concepts etc
+[00:25:30.000 --> 00:25:58.240] to kind of narrow things down so how would you think about that if you're in a protocol team yeah so I am leading the protocol like part of the protocol team the safety protocol part and yes it takes time it doesn't take that much time as you expect it to take the first the very first iteration is hard as I mentioned you can
+[00:25:58.240 --> 00:26:00.000] Amen.
+[00:26:00.000 --> 00:26:05.680] like adjust the null so that for the very first iteration it will not like spill all of the findings
+[00:26:05.680 --> 00:26:11.440] possible and then you can adjust it back to add more and more later but the usual approach here
+[00:26:12.240 --> 00:26:19.040] in my teams is that each and every developer is responsible for a bunch of applications and there
+[00:26:19.040 --> 00:26:25.120] is like a two hour a week routine which are pre-reserved where the developer is ready to
+[00:26:25.120 --> 00:26:32.160] spend time on triage and stuff so usually if first of all we achieve the point where the severity is
+[00:26:32.160 --> 00:26:37.600] defined in a pretty good way so everything like higher than medium like higher critical is getting
+[00:26:37.600 --> 00:26:45.280] triaged as soon as it arrives the rest of the stuff like medium low and below can sit there for a while
+[00:26:45.280 --> 00:26:51.120] because we are running this not just in the production code but mostly on the code that we
+[00:26:51.120 --> 00:27:00.000] are developing right now where we have time to fix that it's this two hour routine a week usually is enough to make great
+[00:27:00.000 --> 00:27:04.320] progress. And again, the more information you feed into the system, there are only so many
+[00:27:04.320 --> 00:27:10.800] findings that can be in the code in general. So after a few weeks of maybe using this whole two
+[00:27:10.800 --> 00:27:15.920] hours, you will end up in a situation where you need like 15 minutes away. Unless you are rolling
+[00:27:15.920 --> 00:27:22.080] out something massively new, and there you will need again to repeat the process or two weeks of
+[00:27:22.080 --> 00:27:27.600] intense work than 15 minutes away. I'm not saying that it's going to be like the case for everyone,
+[00:27:27.600 --> 00:27:29.520] But I'm saying this is what we have in practice.

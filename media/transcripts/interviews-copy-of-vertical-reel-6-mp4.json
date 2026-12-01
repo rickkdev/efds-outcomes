@@ -1,0 +1,89 @@
+{
+  "source": {
+    "group": "interviews",
+    "id": "1ciMVdKLICdU_Ya5rXsS0mQxJwn_KFcCo",
+    "name": "Copy of Vertical reel 6.mp4",
+    "bytes": 607442566,
+    "url": "https://drive.google.com/file/d/1ciMVdKLICdU_Ya5rXsS0mQxJwn_KFcCo/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 79.551565,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 79.551565,
+      "segments": 13
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 4880,
+      "text": "what's up i'm austin griffith i'm here at the ethereum forward defense summit in mumbai we're"
+    },
+    {
+      "startMs": 4880,
+      "endMs": 10160,
+      "text": "talking security we're talking ai we're talking the future we've got pablo and zerox rajiv here"
+    },
+    {
+      "startMs": 10160,
+      "endMs": 17460,
+      "text": "pablo how you doing what are you discovering in here very good very good so my my take about"
+    },
+    {
+      "startMs": 17460,
+      "endMs": 24240,
+      "text": "security and what's happening is that companies realize that they have been hacked not the day"
+    },
+    {
+      "startMs": 24240,
+      "endMs": 32060,
+      "text": "they were hacked but the day that the attacker decided to cash out and many companies and many"
+    },
+    {
+      "startMs": 32060,
+      "endMs": 39800,
+      "text": "people are in this precise moment compromised and the attacker is right now moving laterally"
+    },
+    {
+      "startMs": 39800,
+      "endMs": 46780,
+      "text": "understanding where they are escalating privileges and the day that they find where the money is and"
+    },
+    {
+      "startMs": 46780,
+      "endMs": 52740,
+      "text": "they decide that it's a moment they cash out but we should consider we should all start considering"
+    },
+    {
+      "startMs": 52740,
+      "endMs": 59240,
+      "text": "that we have something that is at this already compromised one laptop one email account one"
+    },
+    {
+      "startMs": 59240,
+      "endMs": 67240,
+      "text": "server one api key one seed phrase something is already compromised for sure you are the opsec guy"
+    },
+    {
+      "startMs": 67240,
+      "endMs": 72540,
+      "text": "and you're saying basically people's opsec is already rugged so you have to just make that"
+    },
+    {
+      "startMs": 72540,
+      "endMs": 76600,
+      "text": "consideration when you're connecting your hardware wallet to your computer you should assume the"
+    },
+    {
+      "startMs": 76600,
+      "endMs": 79280,
+      "text": "computer is already compromised and that's how they work right"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "slug": "developer-tooling",
+      "group": "presentations",
+      "filename": "C7650.MP4",
+      "drive_id": "1WdaJ81M0e-ujQCb6FgVArurQ3lYeThzg",
+      "size": 3020102647,
+      "start": 30,
+      "duration": 25,
+      "outputs": {
+        "video": "assets/media/presentation-developer-tooling.mp4",
+        "poster": "assets/media/presentation-developer-tooling-poster.jpg",
+        "preview": "assets/media/presentation-developer-tooling-preview.mp4"
+      }
+    },
+    {
+      "slug": "opsec",
+      "group": "presentations",
+      "filename": "C7655.MP4",
+      "drive_id": "1tFjRInzBKf1oDy8Ahk2opK0VTcBGfVXy",
+      "size": 4630756747,
+      "start": 59,
+      "duration": 25,
+      "outputs": {
+        "video": "assets/media/presentation-opsec.mp4",
+        "poster": "assets/media/presentation-opsec-poster.jpg",
+        "preview": "assets/media/presentation-opsec-preview.mp4"
+      }
+    },
+    {
+      "slug": "formal-verification",
+      "group": "presentations",
+      "filename": "C7653.MP4",
+      "drive_id": "1aiA2hljE2BUmmJ_Dk7zPSNbWcNi0Z72x",
+      "size": 6778287869,
+      "start": 66,
+      "duration": 25,
+      "outputs": {
+        "video": "assets/media/presentation-formal-verification.mp4",
+        "poster": "assets/media/presentation-formal-verification-poster.jpg",
+        "preview": "assets/media/presentation-formal-verification-preview.mp4"
+      }
+    },
+    {
+      "slug": "ai-security",
+      "group": "presentations",
+      "filename": "C7654.MP4",
+      "drive_id": "1fcBmCsjeHRVdx1M6NTId52xErpqVRfWj",
+      "size": 3691205023,
+      "start": 55,
+      "duration": 25,
+      "outputs": {
+        "video": "assets/media/presentation-ai-security.mp4",
+        "poster": "assets/media/presentation-ai-security-poster.jpg",
+        "preview": "assets/media/presentation-ai-security-preview.mp4"
+      }
+    },
+    {
+      "slug": "wallet-security",
+      "group": "presentations",
+      "filename": "C7649.MP4",
+      "drive_id": "1HBWq58_4AcP_p9Ift6Wtubxs-fGJkJB5",
+      "size": 2013449023,
+      "start": 78,
+      "duration": 25,
+      "outputs": {
+        "video": "assets/media/presentation-wallet-security.mp4",
+        "poster": "assets/media/presentation-wallet-security-poster.jpg",
+        "preview": "assets/media/presentation-wallet-security-preview.mp4"
+      }
+    },
+    {
+      "slug": "future-threats",
+      "group": "presentations",
+      "filename": "C7651.MP4",
+      "drive_id": "18lt5E9PMLLmKqEH2qrwzSeC0YKv6YlyL",
+      "size": 5637411789,
+      "start": 45,
+      "duration": 25,
+      "outputs": {
+        "video": "assets/media/presentation-future-threats.mp4",
+        "poster": "assets/media/presentation-future-threats-poster.jpg",
+        "preview": "assets/media/presentation-future-threats-preview.mp4"
+      }
+    },
+    {
+      "slug": "bug-bounties",
+      "group": "presentations",
+      "filename": "C7656.MP4",
+      "drive_id": "1mnToZQwKRkGxfZeaEQ7Xew8sRUF7EvSp",
+      "size": 6241404537,
+      "start": 94,
+      "duration": 25,
+      "outputs": {
+        "video": "assets/media/presentation-bug-bounties.mp4",
+        "poster": "assets/media/presentation-bug-bounties-poster.jpg",
+        "preview": "assets/media/presentation-bug-bounties-preview.mp4"
+      }
+    },
+    {
+      "slug": "C7538",
+      "group": "broll",
+      "filename": "C7538.MP4",
+      "drive_id": "19TXbQiAJcMfJ8tycN9wBE21N6MQuB3CR",
+      "size": 201473405,
+      "start": 0,
+      "duration": 6,
+      "outputs": {
+        "video": "assets/media/broll-C7538.mp4"
+      }
+    },
+    {
+      "slug": "C7584",
+      "group": "broll",
+      "filename": "C7584.MP4",
+      "drive_id": "1em4eitIVBLoRMlZ3AwIgcyjzRdSfdkHG",
+      "size": 201473281,
+      "start": 0,
+      "duration": 6,
+      "outputs": {
+        "video": "assets/media/broll-C7584.mp4"
+      }
+    },
+    {
+      "slug": "C7601",
+      "group": "broll",
+      "filename": "C7601.MP4",
+      "drive_id": "1-NXlDpy_SedsODtZU1Lb5_vOnbw6RobC",
+      "size": 268583529,
+      "start": 0,
+      "duration": 6,
+      "outputs": {
+        "video": "assets/media/broll-C7601.mp4"
+      }
+    },
+    {
+      "slug": "C7631",
+      "group": "broll",
+      "filename": "C7631.MP4",
+      "drive_id": "1RFuxeQ5j7-Qon_2JK5-ngMHETGnrTwmq",
+      "size": 134363157,
+      "start": 0,
+      "duration": 6,
+      "outputs": {
+        "video": "assets/media/broll-C7631.mp4"
+      }
+    },
+    {
+      "slug": "C0045",
+      "group": "broll",
+      "filename": "C0045.MP4",
+      "drive_id": "1PJ04FY1J9tV50qUfYdjhAXw4NXSHV-Q-",
+      "size": 268583270,
+      "start": 0,
+      "duration": 6,
+      "outputs": {
+        "video": "assets/media/broll-C0045.mp4"
+      }
+    },
+    {
+      "slug": "C7558",
+      "group": "broll",
+      "filename": "C7558.MP4",
+      "drive_id": "1LwxpMerNrdUhWuuUW8wUFI2eFBffE9kX",
+      "size": 201472719,
+      "start": 0,
+      "duration": 6,
+      "outputs": {
+        "video": "assets/media/broll-C7558.mp4"
+      }
+    }
+  ]
+}

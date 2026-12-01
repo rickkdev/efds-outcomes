@@ -1,0 +1,226 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.460
+So, we have actually a very important challenge and maybe if you follow the situation in the last few months,
+
+00:00:08.460 --> 00:00:18.540
+we've heard of formal verification, which sounds like this very magical solution to, instead of having to be able to test only in a few cases,
+
+00:00:18.540 --> 00:00:25.800
+allow you to verify that your code is actually summed, compared to sort of verification, for every possible input.
+
+00:00:25.800 --> 00:00:36.800
+So, it sounds like the ground, and the idea, the challenge was, how can we make this accessible, so that everybody actually benefits from it, while making it secure.
+
+00:00:36.800 --> 00:00:47.100
+And clearly, that's not the case right now, because, well, if you look at the news, it seems that the CDs, the hats, they are not stopping right now.
+
+00:00:47.100 --> 00:00:53.000
+Even though formal verification is getting more popular, they are actually getting way more votes, way more hats.
+
+00:00:53.000 --> 00:00:57.000
+So, how do we think that?
+
+00:00:57.000 --> 00:01:00.000
+First, we try to look into, what are the challenges?
+
+00:01:00.000 --> 00:01:06.000
+what are the reasons why a formal education plan is not used yet.
+
+00:01:06.000 --> 00:01:14.000
+We came to the conclusion that the biggest problem, if there was one thing that we controlled during this session,
+
+00:01:14.000 --> 00:01:18.000
+was how to trust the specification.
+
+00:01:18.000 --> 00:01:24.000
+How can we make sure that our specifications are enough and they actually protect us?
+
+00:01:24.000 --> 00:01:34.000
+But it turned out that it was actually too big of a challenge for us, so we decided to split it in two points.
+
+00:01:34.000 --> 00:01:42.000
+First one, how do you come up with specifications that are as good as you can possibly do?
+
+00:01:42.000 --> 00:01:50.000
+And secondly, given existing specifications, maybe given specifications from an existing marketer or from another team,
+
+00:01:50.000 --> 00:01:56.000
+how can you make sure that it is correct and how can you improve it, maybe?
+
+00:01:56.000 --> 00:02:00.000
+How can the criteria make sure that that works?
+
+00:02:00.000 --> 00:02:12.000
+So what was done by the first group of the world producing, creating this new specification, and then Palatine is going to show you the result of that second group.
+
+00:02:14.000 --> 00:02:26.000
+So, what this group designed is a cycle, a series of steps that we could follow to produce this high quality specification,
+
+00:02:26.000 --> 00:02:36.000
+while at the same time building it in a way that is forward-thinking, that takes into a common effect that the AI motors are getting better.
+
+00:02:37.000 --> 00:02:49.000
+And it is already applicable now that the idea is that in 2027, when the AI gets much smarter, it will still be relevant and it will actually be better.
+
+00:02:50.000 --> 00:03:00.000
+Right now, the way you will follow this method is you will have an existing product that is known as maybe 70% or so, that's it, the definition.
+
+00:03:00.000 --> 00:03:04.740
+to come up with human-readable specification.
+
+00:03:04.740 --> 00:03:07.760
+What we use in human-readable specification,
+
+00:03:07.760 --> 00:03:09.920
+this is actually why it's .
+
+00:03:09.920 --> 00:03:13.620
+There are different levels of the readability for instance.
+
+00:03:13.620 --> 00:03:16.660
+And the idea of this step is to start with something
+
+00:03:16.660 --> 00:03:20.240
+that is very high level, so some construct
+
+00:03:20.240 --> 00:03:21.480
+about your program.
+
+00:03:21.480 --> 00:03:22.720
+Let's say your program is actually
+
+00:03:22.720 --> 00:03:25.040
+a smart contract, like a manual platform.
+
+00:03:25.040 --> 00:03:28.040
+And the highest level specification you could give
+
+00:03:28.040 --> 00:03:33.100
+is I want my user in the deposit money to not use it.
+
+00:03:33.100 --> 00:03:35.120
+I don't want people to use money.
+
+00:03:35.120 --> 00:03:39.480
+That's very high level and that's very human-friendly.
+
+00:03:39.480 --> 00:03:40.920
+But you won't stop there.
+
+00:03:40.920 --> 00:03:43.960
+You will try to go lower level and lower level
+
+00:03:43.960 --> 00:03:48.660
+until you achieve some list of invariants
+
+00:03:48.660 --> 00:03:51.560
+still in your natural language.
+
+00:03:51.560 --> 00:03:56.480
+Like, OK, what if there is some amount of money
+
+00:03:56.480 --> 00:03:58.020
+in this one contract?
+
+00:03:58.020 --> 00:04:00.000
+And that is the positive.
+
+00:04:00.000 --> 00:04:11.200
+always backed by some amount of token that is of higher or equivalent value, and actually
+
+00:04:11.200 --> 00:04:18.140
+if the value of token doesn't move, then etc. etc. that you will decompose a very high
+
+00:04:18.140 --> 00:04:25.040
+problem in a set of simpler problems. Once you have that, and you understand it as a
+
+00:04:25.040 --> 00:04:31.800
+complicated man, you will formalize it. And that is something where AI can help, but for
+
+00:04:31.800 --> 00:04:36.600
+now, you still have to trust human, you still have to use human actually to validate the
+
+00:04:36.600 --> 00:04:44.960
+transformation and ensure that this transformation from human specification to BINFOR, CBA, or
+
+00:04:44.960 --> 00:04:52.000
+any formal specification of which is simple. And when you have that, when you have this
+
+00:04:52.000 --> 00:05:00.000
+very low specification, well, it's time to start interology and try to improve it. And then,
+
+00:05:00.000 --> 00:05:06.000
+external review. But that is actually your challenge about that.
+
+00:05:06.000 --> 00:05:18.000
+Good, thank you so much from us. So again, what is the Slack? The Slack is basically a human, readable text that describes your system, like Skype, etc.
+
+00:05:18.000 --> 00:05:28.000
+So you can understand it. And in the event of AI, this is super important because AI becomes increasingly good at everything we know this.
+
+00:05:28.000 --> 00:05:35.000
+But describing what this system should do, this is basically still the task that we as humans have to do.
+
+00:05:35.000 --> 00:05:43.000
+So we first have to understand what is a good spec and the three ideas we came up with.
+
+00:05:43.000 --> 00:05:52.000
+It has to be simple to understand. It has to be complete. It should cover all bases. No bugs, obviously.
+
+00:05:52.000 --> 00:06:00.000
+And we should not overlap it. So like better to have more warning than the variable.
+
+00:06:00.000 --> 00:06:09.000
+and we came up with a process that teams can use to internally check their specs
+
+00:06:09.000 --> 00:06:19.000
+for example we had mutation testing where you could do implementation testing
+
+00:06:19.000 --> 00:06:26.000
+and basically run this huge array of limitations against your specs and check what makes
+
+00:06:26.000 --> 00:06:34.000
+or we came up with something we called RIT which is recursive invariant negating testing
+
+00:06:34.000 --> 00:06:39.000
+especially you negate one invariant and then test it and you get another and so on
+
+00:06:39.000 --> 00:06:49.000
+yeah and the third one is actually very interesting which is teams can also categorize the specs
+
+00:06:49.000 --> 00:07:00.000
+usually you have base specs like this wall or what's the other one deposit or transfer
+
+00:07:00.000 --> 00:07:14.000
+and we could deduce from this that it would be very beneficial to, like this is how we actually have standard specs, like for example transfer deposit functions.
+
+00:07:14.000 --> 00:07:26.000
+These are things that every protocol uses and we have a huge database on the top of smart contracts, protocols.
+
+00:07:26.000 --> 00:07:36.000
+They already have, many of them have fast tests with invariants, we have hacks, we have protocols that died, we have protocols that were hacked and then fixed.
+
+00:07:36.000 --> 00:07:46.000
+So we have a before and after of the invariants and implementations, like huge data, and now it becomes feasible to actually create building blocks.
+
+00:07:46.000 --> 00:07:50.000
+Another question is, are these building blocks composable?
+
+00:07:50.000 --> 00:08:00.000
+Like if we have like a fraud block and a transfer block and we have another block, like with the specs for the fraud block, still would, it's an overpression.
+
+00:08:00.000 --> 00:08:09.000
+And I have to say that Tuna's did a crazy good job in moderating this, like wow, how deep can you go in 2 hours?
+
+00:08:09.000 --> 00:08:15.000
+So yeah, with the, basically like, you guided us to actually go into this new problem.
+
+00:08:15.000 --> 00:08:25.000
+So yeah, with the invention of AI, or maybe HAI, formally education instrumented for, yeah, security on blockchain.
+
+00:08:25.000 --> 00:08:32.000
+So, actually we want to end with this cooperation that's really the steel of Specbox.
+
+00:08:32.000 --> 00:08:33.000
+Thank you, Thomas.

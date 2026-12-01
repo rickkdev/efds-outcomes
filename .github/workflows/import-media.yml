@@ -1,0 +1,90 @@
+name: Import website media
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Complete recordings or existing short highlights
+        type: choice
+        options: [full, highlights]
+        default: full
+      group:
+        description: Sources to process (interviews and keynotes require full mode)
+        type: choice
+        options: [all, presentations, interviews, broll, keynotes]
+        default: all
+      only:
+        description: Optional single Drive ID, filename stem or highlight slug
+        type: string
+        default: ''
+      force:
+        description: Rebuild verified existing outputs
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: media-import-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install media tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install -r scripts/media-requirements.txt
+      - name: Import selected recordings
+        id: import
+        env:
+          GOOGLE_DRIVE_CREDENTIALS_JSON: ${{ secrets.GDRIVE_CREDENTIALS_JSON }}
+          IMPORT_MODE: ${{ inputs.mode }}
+          IMPORT_GROUP: ${{ inputs.group }}
+          IMPORT_ONLY: ${{ inputs.only }}
+          IMPORT_FORCE: ${{ inputs.force }}
+        shell: bash
+        run: |
+          args=(--mode "$IMPORT_MODE" --group "$IMPORT_GROUP" --temp-dir "$RUNNER_TEMP")
+          if [[ -n "$IMPORT_ONLY" ]]; then args+=(--only "$IMPORT_ONLY"); fi
+          if [[ "$IMPORT_FORCE" == "true" ]]; then args+=(--force); fi
+          python scripts/import-media.py "${args[@]}"
+      - name: Retain processed outputs and catalog
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: website-media-${{ github.run_id }}-${{ github.run_attempt }}
+          if-no-files-found: error
+          path: |
+            assets/media/full/**/*.mp4
+            assets/media/full/**/*.jpg
+            assets/media/video-catalog.json
+            assets/media/presentation-*.mp4
+            assets/media/presentation-*-poster.jpg
+            assets/media/broll-*.mp4
+            assets/media/import-report.json
+      - name: Push reviewable media branch
+        if: success()
+        env:
+          MEDIA_BRANCH: media-import/${{ github.run_id }}-${{ github.run_attempt }}
+        shell: bash
+        run: |
+          git switch -c "$MEDIA_BRANCH"
+          mapfile -d '' files < <(find assets/media -type f \( -name '*.mp4' -o -name '*.jpg' -o -name '*.json' \) ! -path '*/.*/*' -print0)
+          if (( ${#files[@]} == 0 )); then
+            echo 'No processed media or catalog found.' >&2
+            exit 1
+          fi
+          git add -- "${files[@]}"
+          if git diff --cached --quiet; then
+            echo 'All selected media already present; no branch needed.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import complete website media and readiness catalog'
+          git push origin "HEAD:refs/heads/$MEDIA_BRANCH"

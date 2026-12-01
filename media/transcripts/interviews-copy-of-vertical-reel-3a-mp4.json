@@ -1,0 +1,74 @@
+{
+  "source": {
+    "group": "interviews",
+    "id": "1O9aWLmlGpWCA3xvOeSHOSwdl9Ao5ARf7",
+    "name": "Copy of Vertical reel 3A.mp4",
+    "bytes": 257564768,
+    "url": "https://drive.google.com/file/d/1O9aWLmlGpWCA3xvOeSHOSwdl9Ao5ARf7/view?usp=drivesdk"
+  },
+  "audioFormat": "Drive playback format 140 (AAC)",
+  "durationSeconds": 34.017234,
+  "model": "whisper.cpp large-v3-turbo",
+  "language": "en",
+  "automaticTranscript": true,
+  "complete": true,
+  "chunks": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 34.017234,
+      "segments": 10
+    }
+  ],
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 1240,
+      "text": "What do you got, how it takes for us?"
+    },
+    {
+      "startMs": 1240,
+      "endMs": 4940,
+      "text": "Yeah, you know, you've probably read the tweet from Binance that's on 7702,"
+    },
+    {
+      "startMs": 5160,
+      "endMs": 7260,
+      "text": "and I think that's one of the topics that we're discussing."
+    },
+    {
+      "startMs": 7440,
+      "endMs": 13820,
+      "text": "Basically, 7702 was trying to capture as much as possible of the benefits of smart accounts into EOAs,"
+    },
+    {
+      "startMs": 13880,
+      "endMs": 17100,
+      "text": "but what it didn't capture is one of the key values for security,"
+    },
+    {
+      "startMs": 17300,
+      "endMs": 20760,
+      "text": "which is the ability to have spending policies, rate limits, those types of things."
+    },
+    {
+      "startMs": 21280,
+      "endMs": 23380,
+      "text": "So, unfortunately, 7702 is not adequate for this,"
+    },
+    {
+      "startMs": 23460,
+      "endMs": 27200,
+      "text": "because it still allows, like, revocation of delegation at any time,"
+    },
+    {
+      "startMs": 27200,
+      "endMs": 31640,
+      "text": "and so we're trying to figure out how can we expand this in a way where it doesn't have this flow"
+    },
+    {
+      "startMs": 31640,
+      "endMs": 33760,
+      "text": "and we can actually have spending policies for EOAs."
+    }
+  ]
+}
